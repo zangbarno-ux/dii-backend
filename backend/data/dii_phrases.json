@@ -1,0 +1,6834 @@
+[
+  {
+    "theme": "",
+    "dii": "",
+    "francais": "Une maison ronde nʼest pas difficile à construire",
+    "audio": "phrase_1001.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Mari de ma sœur aînée",
+    "dii": "yaģ wəə̧",
+    "audio": "phrase_1002.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Mari de ma sœur aînée",
+    "dii": "yaģ wəə̧",
+    "audio": "phrase_1003.wav"
+  },
+  {
+    "theme": "",
+    "francais": "frère cadet d'un homme, sœur cadette d'une femme",
+    "dii": "dag saŋ̧́́",
+    "audio": "phrase_1004.wav"
+  },
+  {
+    "theme": "",
+    "francais": "nôtre frère/sœur",
+    "dii": "dà bà sàn",
+    "audio": "phrase_1005.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Mon frère aîné, ma sœur aînée",
+    "dii": "dàn nìì",
+    "audio": "phrase_1006.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Son frère aîné, sa sœur aînée",
+    "dii": "dàà nìì",
+    "audio": "phrase_1007.wav"
+  },
+  {
+    "theme": "",
+    "francais": "frère aîné d'un homme, sœur aînée d'une femme",
+    "dii": "dàg nii",
+    "audio": "phrase_1008.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Ils disent que c'est leur sœur",
+    "dii": "Vʉ o ̧̀bà dà bì kȩȩ́ȩ́",
+    "audio": "phrase_1009.wav"
+  },
+  {
+    "theme": "",
+    "francais": "sœur aînée d'un homme (ou d'une femme)",
+    "dii": "dàdáá",
+    "audio": "phrase_1010.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Notre sœur",
+    "dii": "Dà bà ví kȩȩ́",
+    "audio": "phrase_1011.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Nous disons que c'est notre sœur",
+    "dii": "Ba o ̧̀ví bà dà bà ví kȩȩ́ȩ́",
+    "audio": "phrase_1012.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Notre",
+    "dii": "bàà",
+    "audio": "phrase_1013.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Je dis que c'est ma sœur",
+    "dii": "Mí o ̧̀bà dàn kȩȩ́ȩ́",
+    "audio": "phrase_1014.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Mon ami",
+    "dii": "Dàn gbòò",
+    "audio": "phrase_1015.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Votre ami",
+    "dii": "Dà ví gbòò",
+    "audio": "phrase_1016.wav"
+  },
+  {
+    "theme": "",
+    "francais": "votre",
+    "dii": "ví",
+    "audio": "phrase_1017.wav"
+  },
+  {
+    "theme": "",
+    "francais": "votre sœur",
+    "dii": "Dà ví kȩȩ́",
+    "audio": "phrase_1018.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Vous dites que c'est votre sœur",
+    "dii": "Ví o ̧̀bà dà ví kȩȩ́ȩ́",
+    "audio": "phrase_1019.wav"
+  },
+  {
+    "theme": "",
+    "francais": "mère du père/ de la mère ; grande-mére",
+    "dii": "àʼá",
+    "audio": "phrase_1020.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Adultère avec la femme d'autrui",
+    "dii": "ɓáa",
+    "audio": "phrase_1021.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Adultère",
+    "dii": "ɓáa",
+    "audio": "phrase_1022.wav"
+  },
+  {
+    "theme": "",
+    "francais": "tante maternelle (sœur cadette de votre mère)",
+    "dii": "nà saŋ̧́́",
+    "audio": "phrase_1023.wav"
+  },
+  {
+    "theme": "",
+    "francais": "sœur aînée de la mère d'un homme ou d'une femme",
+    "dii": "nàʼá nii",
+    "audio": "phrase_1024.wav"
+  },
+  {
+    "theme": "",
+    "francais": "sa belle-sœur",
+    "dii": "yaà̧ ̧̀faa̧",
+    "audio": "phrase_1025.wav"
+  },
+  {
+    "theme": "",
+    "francais": "ma belle-sœur",
+    "dii": "yaņ̀ faa̧",
+    "audio": "phrase_1026.wav"
+  },
+  {
+    "theme": "",
+    "francais": "notre",
+    "dii": "bàà",
+    "audio": "phrase_1027.wav"
+  },
+  {
+    "theme": "",
+    "francais": "leur",
+    "dii": "vòò",
+    "audio": "phrase_1028.wav"
+  },
+  {
+    "theme": "",
+    "francais": "On dit que la sœur aînée va venir",
+    "dii": "Vʉ o ̧̀dàdáá bàn yaa dɨlɨ́",
+    "audio": "phrase_1029.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il vient à pied",
+    "dii": "Yaa kan doo",
+    "audio": "phrase_1030.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Village par village",
+    "dii": "Kaa kan kaa",
+    "audio": "phrase_1031.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Tous les ans, toujours",
+    "dii": "Veʼ kan veʼ",
+    "audio": "phrase_1032.wav"
+  },
+  {
+    "theme": "",
+    "francais": "naissance",
+    "dii": "haa̧̧",
+    "audio": "phrase_1033.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Grande sœur a déjà donné naissance",
+    "dii": "Dàdáá lɛ ̀waa sʉʼ́ʉ́",
+    "audio": "phrase_1034.wav"
+  },
+  {
+    "theme": "",
+    "francais": "dure",
+    "dii": "néé",
+    "audio": "phrase_1035.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il endurcit son sœur",
+    "dii": "Nèe zoó̧ ̧́ wòò",
+    "audio": "phrase_1036.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Je donne des arachides à Papa dans la calebasse",
+    "dii": "Mí pʉ ́bàʼá aà̧m̧̀ ɗàggɨ́",
+    "audio": "phrase_1037.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Ils le mangent seulement avec leur famille",
+    "dii": "Vʉ láń hȩn ya som̧̀ vòòlɨ́",
+    "audio": "phrase_1038.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Mon mari",
+    "dii": "Wəə̧́ņ́",
+    "audio": "phrase_1039.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Ton mari",
+    "dii": "Wəə̧́ḿ̧",
+    "audio": "phrase_1040.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Mariage",
+    "dii": "wəə̧ ̧éélɨ́",
+    "audio": "phrase_1041.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Chef",
+    "dii": "gbanàà",
+    "audio": "phrase_1042.wav"
+  },
+  {
+    "theme": "",
+    "francais": "mon voisin",
+    "dii": "Dàn",
+    "audio": "phrase_1043.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Le mil de mon voisin reste intact",
+    "dii": "Tʉd́ ɨ ́dàn tóó wòò mbàà mbóʼ",
+    "audio": "phrase_1044.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Où vas-tu avec ta grosse tête ?",
+    "dii": "Mɔ ́gàŋ̀ yúú làà tɛĺá?",
+    "audio": "phrase_1045.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Commencement de la saison sèche",
+    "dii": "Zoʼ̧́oḑ",
+    "audio": "phrase_1046.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Ses cheveux sont comme ceux des esprits de l'eau",
+    "dii": "Yúú huʼ̧́ mbàà móo ɨ ́hȩn mam wòò nɔ",
+    "audio": "phrase_1047.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Rase",
+    "dii": "níí",
+    "audio": "phrase_1048.wav"
+  },
+  {
+    "theme": "",
+    "francais": "rase la tête",
+    "dii": "níí yúú",
+    "audio": "phrase_1049.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Un œil pour un œil",
+    "dii": "Nɔɔ́ ́kan nɔɔ́",
+    "audio": "phrase_1050.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il sort pour voir la danse",
+    "dii": "Vúd ho ̧̀nɔɔ́ ́nábbɨ́",
+    "audio": "phrase_1051.wav"
+  },
+  {
+    "theme": "",
+    "francais": "boucle d'oreille",
+    "dii": "laʼ tɔǵ",
+    "audio": "phrase_1052.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Celui qui n'écoute pas se lavera le visage avec du sang",
+    "dii": "Ò̧ kìn ní, ún nɔɔ́ ́kan mɛmmè",
+    "audio": "phrase_1053.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il obéit",
+    "dii": "Kì tɔǵ",
+    "audio": "phrase_1054.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il parle des propos concordants",
+    "dii": "Mòò yaģ dágá",
+    "audio": "phrase_1055.wav"
+  },
+  {
+    "theme": "",
+    "francais": "la langue dii",
+    "dii": "yaģ dìì",
+    "audio": "phrase_1056.wav"
+  },
+  {
+    "theme": "",
+    "francais": "grossesse",
+    "dii": "haģ",
+    "audio": "phrase_1057.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Elle est enceinte",
+    "dii": "Dɨ haģ silí",
+    "audio": "phrase_1058.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Soyez le bienvenu !",
+    "dii": "Doo víí nu",
+    "audio": "phrase_1059.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il est très fatigué",
+    "dii": "Taà̧ ̧̀mbàà lɛǹ̀",
+    "audio": "phrase_1060.wav"
+  },
+  {
+    "theme": "",
+    "francais": "très fatiguée",
+    "dii": "Taà̧ ̧̀mbàà lɛǹ̀",
+    "audio": "phrase_1061.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Jour et nuit",
+    "dii": "Vìd kan zaģ́a̧",
+    "audio": "phrase_1062.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Le ciel est noir.",
+    "dii": "Beʼ vií̧ ̧",
+    "audio": "phrase_1063.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Je dis que je suis allé à la forêt",
+    "dii": "Mí o ̧̀bà biǹ làà kɔd̀dɨ́",
+    "audio": "phrase_1064.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Tu dis que tu es allé à la forêt",
+    "dii": "Mɔ ́o ̧̀bà biǹ làà kɔd̀dɨ́",
+    "audio": "phrase_1065.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Papa dit qu'il est allé à la forêt",
+    "dii": "Bàʼá o ̧̀bà biǹ làà kɔd̀dɨ́",
+    "audio": "phrase_1066.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Nous disons que nous sommes allés à la forêt",
+    "dii": "Vɔ ́o ̧̀bà biǹ làà kɔd̀dɨ́",
+    "audio": "phrase_1067.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Nous disons que nous sommes allés à la forêt (variante)",
+    "dii": "Ba o ̧̀ví bà biǹ làà kɔd̀dɨ́",
+    "audio": "phrase_1068.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Vous dites que vous êtes allés à la forêt",
+    "dii": "Ví o ̧̀bà biǹ làà kɔd̀dɨ́",
+    "audio": "phrase_1069.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Ils disent qu'ils sont allés à la forêt",
+    "dii": "Vʉ o ̧̀bà biǹ làà kɔd̀dɨ́",
+    "audio": "phrase_1070.wav"
+  },
+  {
+    "theme": "",
+    "francais": "La saison des pluies a commencé",
+    "dii": "Mam hií̧ģ pɛ sʉʼ́ʉ́",
+    "audio": "phrase_1071.wav"
+  },
+  {
+    "theme": "",
+    "francais": "La saison sèche est arrivée",
+    "dii": "Gaag pɛ sʉʼ́ʉ́",
+    "audio": "phrase_1072.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Je veux aller au village",
+    "dii": "Mí hií̧ ̧́bi làà kaalɨ́",
+    "audio": "phrase_1073.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Tu veux aller au village",
+    "dii": "Mɔ ́hií̧ ̧́bi làà kaalɨ́",
+    "audio": "phrase_1074.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Papa veut aller au village",
+    "dii": "Bàʼá hií̧ ̧́bi làà kaalɨ́",
+    "audio": "phrase_1075.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Nous voulons aller au village",
+    "dii": "Ba hií̧ ̧́bi làà kaalɨ́",
+    "audio": "phrase_1076.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Vous voulez aller au village",
+    "dii": "Ví hií̧ ̧́bi làà kaalɨ́",
+    "audio": "phrase_1077.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Âne s'est levé",
+    "dii": "Wamndè lúú dɔg̀",
+    "audio": "phrase_1078.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Une fois mordu d'un serpent, on craint même une corde",
+    "dii": "Bɨɨg ka nɔŋ̀ ̀ba tée, ba ho ̧̀zaŋ ndɔg̀gʉ́",
+    "audio": "phrase_1079.wav"
+  },
+  {
+    "theme": "",
+    "francais": "L'éléphant voit que son anus est large, donc il ose avaler des noix de palmier",
+    "dii": "Bàl ho ̧̀̀ vbíi wòò nèè o,̧́ ka yóʼ vàg má nɔ",
+    "audio": "phrase_1080.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Les termites mangent le bois",
+    "dii": "Ndɨǹdɨɨ̀ ̀vʉ zʉŋ̀ ̀la\"ɨ̀",
+    "audio": "phrase_1081.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Ce n'est pas ma volonté",
+    "dii": "Hií̧ļ́i ̧́míí pɛĺɨ",
+    "audio": "phrase_1082.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Tu me raseras toute la tête, tu prendras de l'ocre, tu me frotteras avec cela",
+    "dii": "À̧m̀ yʉǹ yúú ʼwààpád, mɔ ́ɓɛ ̀kèʼèd, mɔ ́kpóonà wʉlɨ",
+    "audio": "phrase_1083.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Elle lave son enfant",
+    "dii": "Woo waa wòò mam",
+    "audio": "phrase_1084.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il se baigne",
+    "dii": "Woo mammè",
+    "audio": "phrase_1085.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il se fait baptiser",
+    "dii": "Woo mam Tayɨɨɨ̀",
+    "audio": "phrase_1086.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Quand il a terminé à labourer son champ",
+    "dii": "Ya ka bàà bab wòò ʼwàa máa",
+    "audio": "phrase_1087.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il apprend à lire et à écrire",
+    "dii": "Kúgú zaŋdè",
+    "audio": "phrase_1088.wav"
+  },
+  {
+    "theme": "",
+    "francais": "L'enfant lui colle en pleurant sans relâche",
+    "dii": "Waa kaŋ̧́ ́sȩgȩ dùùwʉ mgbȩȩ́ḿgbȩȩ́",
+    "audio": "phrase_1089.wav"
+  },
+  {
+    "theme": "",
+    "francais": "bâton à préparer le couscous",
+    "dii": "tág",
+    "audio": "phrase_1090.wav"
+  },
+  {
+    "theme": "",
+    "francais": "avant-hier",
+    "dii": "Ká búu",
+    "audio": "phrase_1091.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Le matin arrive",
+    "dii": "Yaģ kaʼ̧̀am̧ tú",
+    "audio": "phrase_1092.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Mois après mois",
+    "dii": "Sȩȩ kan sȩȩ",
+    "audio": "phrase_1093.wav"
+  },
+  {
+    "theme": "",
+    "francais": "L'année passée",
+    "dii": "Ká vèè",
+    "audio": "phrase_1094.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il est dans/devant la maison",
+    "dii": "Dɨ lig tiŋ̧́́",
+    "audio": "phrase_1095.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il n'a jamais entendu",
+    "dii": "Mééɗà kìlí ní",
+    "audio": "phrase_1096.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il est ici",
+    "dii": "Dɨ yɛl̀ɨ́",
+    "audio": "phrase_1097.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Très très loin",
+    "dii": "Haá̧ ̧́pì zù",
+    "audio": "phrase_1098.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il est tout près",
+    "dii": "Dɨ bəʼ́ ndɔǵ",
+    "audio": "phrase_1099.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il va toujours de plus en plus loin",
+    "dii": "Làà tíŋ ́tíŋ́",
+    "audio": "phrase_1100.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il est dehors",
+    "dii": "Dɨ góó",
+    "audio": "phrase_1101.wav"
+  },
+  {
+    "theme": "",
+    "francais": "main gauche",
+    "dii": "nag kpáag",
+    "audio": "phrase_1102.wav"
+  },
+{
+    "theme": "",
+    "francais": "Il est derrière la maison",
+    "dii": "Dɨ ligí pigim",
+    "audio": "phrase_1103.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il est là derrière",
+    "dii": "Dɨ pigim",
+    "audio": "phrase_1104.wav"
+  },
+  {
+    "theme": "",
+    "francais": "main droite",
+    "dii": "nag nán",
+    "audio": "phrase_1105.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il est au milieu de la salle",
+    "dii": "Dɨ  saà̧m̧é ligi",
+    "audio": "phrase_1106.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Ils ont divisé (la chambre) juste au milieu",
+    "dii": "Vʉ dʉn zʉ̀ʉ ̀saà̧m̧é idú kəŋ̀́",
+    "audio": "phrase_1107.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il se tient tout droit devant le chef",
+    "dii": "Dii tíŋ́ gbanàà vòòlɨ ́ɓàb",
+    "audio": "phrase_1108.wav"
+  },
+  {
+    "theme": "",
+    "francais": "On lui donne un nom",
+    "dii": "Vʉ ʼyɛd́dʉ yéé",
+    "audio": "phrase_1109.wav"
+  },
+  {
+    "theme": "",
+    "francais": "l'outil de travail",
+    "dii": "hȩn baʼad kɔĺɨ́",
+    "audio": "phrase_1110.wav"
+  },
+  {
+    "theme": "",
+    "francais": "lieu pour s'asseoir",
+    "dii": "ya mbaalɨ́",
+    "audio": "phrase_1111.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Ce que les enfants font c'est jouer",
+    "dii": "Baʼad waa vòò wʉ fóólɨɨ́",
+    "audio": "phrase_1112.wav"
+  },
+  {
+    "theme": "",
+    "francais": "travail désagréable ou difficile",
+    "dii": "baʼad zaga",
+    "audio": "phrase_1113.wav"
+  },
+  {
+    "theme": "",
+    "francais": "collaborateur",
+    "dii": "dag baʼad",
+    "audio": "phrase_1114.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Mon collaborateur",
+    "dii": "Dàn baʼad",
+    "audio": "phrase_1115.wav"
+  },
+  {
+    "theme": "",
+    "francais": "en paix",
+    "dii": "kaʼ̧́aḑ",
+    "audio": "phrase_1116.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il fait la guerre",
+    "dii": "Lúú sɨɨ",
+    "audio": "phrase_1117.wav"
+  },
+  {
+    "theme": "",
+    "francais": "cœur d'homme",
+    "dii": "zoó̧ ̧́ nán",
+    "audio": "phrase_1118.wav"
+  },
+  {
+    "theme": "",
+    "francais": "cœur joyeux",
+    "dii": "zoó̧ ̧́ dȩ\"ȩ́",
+    "audio": "phrase_1119.wav"
+  },
+  {
+    "theme": "",
+    "francais": "tristesse",
+    "dii": "hò̧gom̧̀",
+    "audio": "phrase_1120.wav"
+  },
+  {
+    "theme": "",
+    "francais": "tristesse profonde",
+    "dii": "zoó̧ ̧́ aņ̀né",
+    "audio": "phrase_1121.wav"
+  },
+  {
+    "theme": "",
+    "francais": "angoisse, tristesse",
+    "dii": "zoó̧ ̧́ ndɔǵɔné",
+    "audio": "phrase_1122.wav"
+  },
+  {
+    "theme": "",
+    "francais": "inquiétude",
+    "dii": "zoó̧ ̧́ nàmné",
+    "audio": "phrase_1123.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Chien reste par terre en grande colère",
+    "dii": "Yaʼ̧̀aḑ̀ mbàà hágá kan kɔɔ̀g̀ faẁ̧̀ faf̧̀aà̧f̧̀a̧ẁ̀",
+    "audio": "phrase_1124.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il a peur",
+    "dii": "Dʉ́ʉ ́kɔǵɔ",
+    "audio": "phrase_1125.wav"
+  },
+  {
+    "theme": "",
+    "francais": "vraie parole",
+    "dii": "moo yȩń́",
+    "audio": "phrase_1126.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il ment",
+    "dii": "Kɔ ́vbád",
+    "audio": "phrase_1127.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il n'était pas pauvre",
+    "dii": "Gíḿ kɔńnɔ né",
+    "audio": "phrase_1128.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Il vient les mains vides",
+    "dii": "Yaa nag leená",
+    "audio": "phrase_1129.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Nu, torse nu",
+    "dii": "Foó̧ ̧́ leená",
+    "audio": "phrase_1130.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Sans valeur",
+    "dii": "Leená téʼ",
+    "audio": "phrase_1131.wav"
+  },
+  {
+    "theme": "",
+    "francais": "La panthère marche",
+    "dii": "Zág bàà ʼyȩm̀ ŋgəǹ̀ ŋgəǹ̀",
+    "audio": "phrase_1132.wav"
+  },
+  {
+    "theme": "",
+    "francais": "La maison s'écroule",
+    "dii": "Lig túḿ pìlìb",
+    "audio": "phrase_1133.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Le ciel est très haut",
+    "dii": "Beʼ mbàà zʉ̀ʉ ̀tɨv́bɨd́ zù",
+    "audio": "phrase_1134.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Très grand",
+    "dii": "gboò̧ ̧̀ nàʼà",
+    "audio": "phrase_1135.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Une maison ronde n'est pas difficile à construire",
+    "dii": "Lig kígi təə̀n yoò̧ļ̀ȩ ́né",
+    "audio": "phrase_1136.wav"
+  },
+  {
+    "theme": "",
+    "francais": "Maison rectangulaire",
+    "dii": "Lig mbɔɔ̀g",
+    "audio": "phrase_1137.wav"
+  },
+
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Yaģ kaʼ̧̀am̧ tú.",
+    "francais": "Le matin arrive (bonjour).",
+    "audio": "phrase_001.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Mɛǹ̀ sʉʼ́ʉ́.",
+    "francais": "Le soir est tombé (bonsoir).",
+    "audio": "phrase_002.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Úsókò, bàʼá.",
+    "francais": "Merci, père.",
+    "audio": "phrase_003.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Mí váʼam doo baʼadɨ̀.",
+    "francais": "Je te remercie pour le travail.",
+    "audio": "phrase_004.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Mí kéé gbɔm̀ sʉʼ́ʉ́.",
+    "francais": "Je te pardonne.",
+    "audio": "phrase_005.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Ba làà kaalɨ!",
+    "francais": "Allons au village ! (au revoir)",
+    "audio": "phrase_006.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Ááʼà, mí sɛń ní.",
+    "francais": "Non, je ne veux pas.",
+    "audio": "phrase_007.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Èè, ʼwáa yȩ̀.",
+    "francais": "Oui, c'est tout.",
+    "audio": "phrase_008.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Nàỳyʉ̀, gbanàà.",
+    "francais": "Oui, chef (réponse polie).",
+    "audio": "phrase_009.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Mɔ ́làà tɛĺá?",
+    "francais": "Où vas-tu ?",
+    "audio": "phrase_010.wav"
+  },
+  {
+    "theme": "Présentations et identité",
+    "dii": "Yéé míí nɔ Bàbà.",
+    "francais": "Mon nom est Baba.",
+    "audio": "phrase_011.wav"
+  },
+  {
+    "theme": "Présentations et identité",
+    "dii": "Nóo oļ̀á?",
+    "francais": "Qui dit cela ?",
+    "audio": "phrase_012.wav"
+  },
+  {
+    "theme": "Présentations et identité",
+    "dii": "Àgà à míi làà.",
+    "francais": "C'est moi qui dois aller.",
+    "audio": "phrase_013.wav"
+  },
+  {
+    "theme": "Présentations et identité",
+    "dii": "Àgà à mɔɔ́ làà.",
+    "francais": "C'est toi qui dois aller.",
+    "audio": "phrase_014.wav"
+  },
+  {
+    "theme": "Présentations et identité",
+    "dii": "Nán bà mín hò̧go̧ kaalɨ ́pèè, yaa dɨlɨ́.",
+    "francais": "L'homme que j'ai vu au village est venu.",
+    "audio": "phrase_015.wav"
+  },
+  {
+    "theme": "Présentations et identité",
+    "dii": "Vʉ kan Kàdià zig dágá.",
+    "francais": "Il est de la même famille que Kadia.",
+    "audio": "phrase_016.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Àn yée.",
+    "francais": "Mon grand-père.",
+    "audio": "phrase_017.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Làà àà yée vʉ vá\"ɨ́.",
+    "francais": "Il s'en va faire sa grande commission (euphémisme).",
+    "audio": "phrase_018.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "À̧n faa̧.",
+    "francais": "Ma belle-mère.",
+    "audio": "phrase_019.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Bàa nii kɔ́ baʼad kpȩk̀pȩȩ̀k̀pȩŋ̀̀.",
+    "francais": "Le frère aîné travaille rapidement.",
+    "audio": "phrase_020.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Dàà saŋ̧́.",
+    "francais": "Son frère cadet.",
+    "audio": "phrase_021.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Dàn kȩȩ́.",
+    "francais": "Ma sœur.",
+    "audio": "phrase_022.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Waa míí.",
+    "francais": "Mon enfant.",
+    "audio": "phrase_023.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Kȩȩ́ḿ.",
+    "francais": "Ta femme.",
+    "audio": "phrase_024.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Éen kȩȩ́né.",
+    "francais": "Il ne se marie pas.",
+    "audio": "phrase_025.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Dàn gbòò.",
+    "francais": "Mon ami.",
+    "audio": "phrase_026.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Dàm.",
+    "francais": "Ton voisin.",
+    "audio": "phrase_027.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Lig míí nu.",
+    "francais": "C'est ma maison.",
+    "audio": "phrase_028.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Waa ɗáá dɔg̀ aa̧ļȩ́.",
+    "francais": "L'enfant monte dans le grenier.",
+    "audio": "phrase_029.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Pág zʉ̀ʉ ̀aa̧ļȩ́.",
+    "francais": "Il entre en descendant dans le grenier.",
+    "audio": "phrase_030.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Vúd dɔg̀ aa̧ļȩ́.",
+    "francais": "Il sort du grenier.",
+    "audio": "phrase_031.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Sí zʉʉ aa̧ļȩ́.",
+    "francais": "Il descend du grenier.",
+    "audio": "phrase_032.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Séʼ díŋ.",
+    "francais": "Il construit une paillote.",
+    "audio": "phrase_033.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Tʉʼ́ yaģníim mgbàg.",
+    "francais": "Il ferme bien la porte.",
+    "audio": "phrase_034.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Mí lá mà.",
+    "francais": "J'ai déjà mangé.",
+    "audio": "phrase_035.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Nan yo ̧́dɔg̀ɔ wʉlɨ ́ mgbɔg̀ɔ ̀mgbɔg̀ɔ.̀",
+    "francais": "Le couscous bout là.",
+    "audio": "phrase_036.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Nàʼá búʼún gbág mà dəə̀ ̀dʉb wʉlɨ́.",
+    "francais": "Maman renverse un canari sur un autre et fait cuire les ignames dedans.",
+    "audio": "phrase_037.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Zɔ̀ tam̧̀.",
+    "francais": "Il fume.",
+    "audio": "phrase_038.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Ba ɓúú pȩń́, kʉ̀ʉ ̀pɛd ba hààlɨ́.",
+    "francais": "Si on est respectueux, la perdrix vous tombera sur la poitrine (proverbe).",
+    "audio": "phrase_039.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Goo̧m̧ ya ̧̀vʉ.",
+    "francais": "Ils ont faim.",
+    "audio": "phrase_040.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Haʼ̧ dòò sʉʼ́ʉ́.",
+    "francais": "Il est déjà ivre.",
+    "audio": "phrase_041.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "À̧am̧̀ sálɨ́.",
+    "francais": "Faire des sillons pour planter des arachides.",
+    "audio": "phrase_042.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Mɔ ́dɔǹ nag kúḿ nánánné.",
+    "francais": "Tu me fais entrer dans l'affaire (litt. huile).",
+    "audio": "phrase_043.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Dòò moo mbalɨ́.",
+    "francais": "Le vin 'de bonne conversation' = social.",
+    "audio": "phrase_044.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Kɔ ́dòò.",
+    "francais": "Il fait de la bière.",
+    "audio": "phrase_045.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Dòò vàg toò̧ ̧̀mbàà tuʼ̧tuʼ̧.",
+    "francais": "Le vin de palme a un bon goût.",
+    "audio": "phrase_046.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Bààsaņ́ kɔǵɔ ʉ́.",
+    "francais": "Il a bu de l'arki.",
+    "audio": "phrase_047.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Vʉ zɔ ̀mgbaá̧.",
+    "francais": "Ils boivent de la bière de mil.",
+    "audio": "phrase_048.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Saà̧m̧̀ vʉ ʼwɔ ́mbàà kəŋ́ḱəŋ́.",
+    "francais": "Les vêtements sont très secs.",
+    "audio": "phrase_049.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Gboʼ fȩmee.",
+    "francais": "Il se coiffe.",
+    "audio": "phrase_050.wav"
+  },
+
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Vaģ̀a ̧̀ doʼ̧̀.",
+    "francais": "Bracelet en or.",
+    "audio": "phrase_051.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Ta zaŋ silà.",
+    "francais": "Il noue la corde de ses pantalons.",
+    "audio": "phrase_052.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Hoo̧ ̧kɔǵɔ sʉʼ́ʉ́.",
+    "francais": "Il est devenu malade.",
+    "audio": "phrase_053.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Ndɔǵ səǵə ́sʉʼ́ʉ́.",
+    "francais": "La croûte (sur la plaie) s'enlève.",
+    "audio": "phrase_054.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Nɔm ʼwɔ ́sʉʼ́ʉ́.",
+    "francais": "Le cadavre devient rigide.",
+    "audio": "phrase_055.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Mɛm lɨǵ sàẁ sàẁ.",
+    "francais": "Le sang sort en jets.",
+    "audio": "phrase_056.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Màʼàd ka\"̧̀o̧ sʉʼ́ʉ.",
+    "francais": "Il est guéri de la variole.",
+    "audio": "phrase_057.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Hò̧gom̧̀ kɔǵɔ.",
+    "francais": "Il est triste.",
+    "audio": "phrase_058.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Sȩḿ́ kɔ ́Bàbàa̧m̧.",
+    "francais": "Lièvre a honte.",
+    "audio": "phrase_059.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Vʉ bɛɛ́ĺ kəə̧́ ̧́dàà kaalɨ́.",
+    "francais": "Ils sont très heureux et sans problème.",
+    "audio": "phrase_060.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Faʼ̧̀ kɔɔ̀g̀.",
+    "francais": "Il se fâche.",
+    "audio": "phrase_061.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Tayɨɨ hií̧ ̧́nán vʉ dammà.",
+    "francais": "Dieu aime les hommes beaucoup.",
+    "audio": "phrase_062.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Dii baʼad.",
+    "francais": "Il surveille le travail.",
+    "audio": "phrase_063.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Mí kɔd́ bàʼá baʼadɨ̀.",
+    "francais": "Je fais le travail pour Papa.",
+    "audio": "phrase_064.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Sà hoḑ́dɨ̀.",
+    "francais": "Il cultive le champ.",
+    "audio": "phrase_065.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Wə ̀ɗug buvbud.",
+    "francais": "Il part en courant.",
+    "audio": "phrase_066.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Bà tʉd́ saḿ̧́ kpəǵəd́.",
+    "francais": "Il a planté le mil très serré.",
+    "audio": "phrase_067.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Tʉd́ diidʉ babbɨ ́gbɨŋgbɨŋ kəd̀.",
+    "francais": "Le mil donne beaucoup de graines.",
+    "audio": "phrase_068.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ndàà bàʼà.",
+    "francais": "Taureau.",
+    "audio": "phrase_069.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ɓèè mbín.",
+    "francais": "Bouc.",
+    "audio": "phrase_070.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Nɔǵ pɛd̀ ba\"̧ȩ̀.",
+    "francais": "La poule pond un oeuf.",
+    "audio": "phrase_071.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Pʉ́g buulí.",
+    "francais": "Animal domestiqué.",
+    "audio": "phrase_072.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Mam dʉ ̀bàm̀.",
+    "francais": "La rivière déborde.",
+    "audio": "phrase_073.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Záģa ̧gbɔ ̀sʉʼ́ʉ.́",
+    "francais": "Le soleil se lève.",
+    "audio": "phrase_074.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Beʼ mbàà zʉ̀ʉ ̀tɨv́bɨd́ zù.",
+    "francais": "Le ciel est très haut.",
+    "audio": "phrase_075.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Dɨ gʉʉlɨ́.",
+    "francais": "Il est sur la montagne.",
+    "audio": "phrase_076.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Laʼ gboò̧ ̧̀.",
+    "francais": "Grand arbre.",
+    "audio": "phrase_077.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Hoḑ́ naʼ pɛ ̀tʉd́dɨ̀.",
+    "francais": "L'herbe grandit et étouffe le mil.",
+    "audio": "phrase_078.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Bàl ho ̧̀̀ vbíi wòò nèè o,̧́ ka yóʼ vàg má nɔ.",
+    "francais": "L'éléphant voit que son anus est large, donc il ose avaler des noix de palmier (proverbe).",
+    "audio": "phrase_079.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Zág màʼ hȩn bòò mbàà faỳ̧̀.",
+    "francais": "La panthère a attrapé qq'ch et les traces en restent.",
+    "audio": "phrase_080.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Kəə zəʼ́ 'iiyà, iiyà.'",
+    "francais": "Le lion rugit.",
+    "audio": "phrase_081.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Mbùù səŋ́ ́nɛŋ́́.",
+    "francais": "L'hyène croque des os.",
+    "audio": "phrase_082.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Bɨɨg yʉ ́fɛd́dɨ̀.",
+    "francais": "Le serpent mue.",
+    "audio": "phrase_083.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Kpoo dȩŋ̀̀ŋɔ kan nag pigim.",
+    "francais": "Le cynocéphale l'a frappé avec le dos de sa main = il a la malchance.",
+    "audio": "phrase_084.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Zèʼ dȩȩ̀ ̀mam lȩẃ̀ẃẃ.",
+    "francais": "Le poisson passe en laissant un sillage derrière lui.",
+    "audio": "phrase_085.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "À làà kaalɨ́.",
+    "francais": "Il doit aller au village.",
+    "audio": "phrase_086.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Vʉ dɔg̀ kaalɨ́.",
+    "francais": "Ils montent au village.",
+    "audio": "phrase_087.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Sí zʉʉ aa̧ļȩ́.",
+    "francais": "Il descend du grenier.",
+    "audio": "phrase_088.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Yaa̧̧là mam dəǹ̀.",
+    "francais": "Il passe à gué la rivière.",
+    "audio": "phrase_089.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Dɨ bəʼ́.",
+    "francais": "Il est près.",
+    "audio": "phrase_090.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Dɨ ɗìì.",
+    "francais": "Il est loin.",
+    "audio": "phrase_091.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Vʉ fȩȩm saà̧m̧̀ idú.",
+    "francais": "Ils t'achètent deux vêtements.",
+    "audio": "phrase_092.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Là gí hoo̧.",
+    "francais": "Il achète des médicaments pour soigner un malade.",
+    "audio": "phrase_093.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Ɓɛ ̀ɓòò.",
+    "francais": "Il prend un B.P. (bon pour).",
+    "audio": "phrase_094.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Pʉ ́ɓòò.",
+    "francais": "Il accorde un B.P.",
+    "audio": "phrase_095.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà vʉ o ̧̀bà à baà dɔg̀.",
+    "francais": "Le chef dit que c'est nous qui devons monter.",
+    "audio": "phrase_096.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà vʉ ɗàʼ moo.",
+    "francais": "Le chef parle.",
+    "audio": "phrase_097.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Vʉ sʉʉ̀ moo.",
+    "francais": "Ils perçoivent l'impôt.",
+    "audio": "phrase_098.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Tayɨɨ pʉ ́ba ví yúú moo àa mbàà ví kaʼ̧́aḑɨ.̀",
+    "francais": "Dieu nous donne une tête pour que nous vivions bien.",
+    "audio": "phrase_099.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Vʉ gaʼadʉ nag gam.",
+    "francais": "Ils le maudissent (en tapant la paume d'une main sur le dessus du poing de l'autre main).",
+    "audio": "phrase_100.wav"
+  },
+
+  {
+    "theme": "Métiers et artisanat",
+    "dii": "Naŋ kɔ ́hɨɨ.",
+    "francais": "Le forgeron travaille le fer.",
+    "audio": "phrase_101.wav"
+  },
+  {
+    "theme": "Métiers et artisanat",
+    "dii": "Tàʼ kpàà kɨ kìì la\"ɨ́.",
+    "francais": "Le chasseur se cache derrière l'arbre.",
+    "audio": "phrase_102.wav"
+  },
+  {
+    "theme": "Métiers et artisanat",
+    "dii": "Gbaŋ gam so\"̧̀o ̧kúḿ.",
+    "francais": "Le guérisseur applique de l'huile (médicament).",
+    "audio": "phrase_103.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Vʉ dɔd̀ doŋ̧̀.",
+    "francais": "Ils circoncisent.",
+    "audio": "phrase_104.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Bàʼá tʉ̀g kȩȩ́ ́.",
+    "francais": "Père donne la dot pour une épouse.",
+    "audio": "phrase_105.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Vʉ zí nɔm.",
+    "francais": "Ils examinent le cadavre (autopsie traditionnelle).",
+    "audio": "phrase_106.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Zí gɛŋ̀.",
+    "francais": "Il dit un proverbe.",
+    "audio": "phrase_107.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Mùumúunáa?",
+    "francais": "Est-ce un conte ?",
+    "audio": "phrase_108.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Vʉ lágá moo.",
+    "francais": "Ils chuchotent.",
+    "audio": "phrase_109.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Hààwʉ dʉg̀.",
+    "francais": "Il l'insulte.",
+    "audio": "phrase_110.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Kɔ ́zʉbbɨ̀.",
+    "francais": "Il est paresseux.",
+    "audio": "phrase_111.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Nán yȩ ̀nɛm̀ mbàà náʼ.",
+    "francais": "Cet homme est très avare.",
+    "audio": "phrase_112.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Kɔ ́láw.",
+    "francais": "Il est prétentieux.",
+    "audio": "phrase_113.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Bàbaà̧m̧ kɛ ̀ʉ́.",
+    "francais": "Lièvre est rusé.",
+    "audio": "phrase_114.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Saà̧m̧̀ wòò bú mbàà hèè.",
+    "francais": "Son habit est blanc.",
+    "audio": "phrase_115.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Vìd saʼ̧̀ dìì.",
+    "francais": "La nuit est noire.",
+    "audio": "phrase_116.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Nɔɔ́ ́wòò yȩȩ̀ ̀mbàà mgbàŋ̀.",
+    "francais": "Ses yeux sont rouges (de colère).",
+    "audio": "phrase_117.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Lig vòò mbàà kíginá.",
+    "francais": "Leur maison est ronde.",
+    "audio": "phrase_118.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Yɨǵ pɛ sʉʼ́ʉ́.",
+    "francais": "La saison des pluies a commencé.",
+    "audio": "phrase_119.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Gaag pɛ sʉʼ́ʉ́.",
+    "francais": "La saison sèche est arrivée.",
+    "audio": "phrase_120.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Zùm̀ waa pɛ sʉʼ́ʉ́.",
+    "francais": "Le premier mois (avril) est arrivé.",
+    "audio": "phrase_121.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Zoʼ̧́oḑ pɛ sʉʼ́ʉ́.",
+    "francais": "Le début de la saison sèche est arrivé.",
+    "audio": "phrase_122.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Waa dágá wòò.",
+    "francais": "Son fils unique.",
+    "audio": "phrase_123.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Dòʼ idʉ́.",
+    "francais": "Deux fois.",
+    "audio": "phrase_124.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Sʉǵ taa̧ņɔ́.",
+    "francais": "Cela fait trois en tout.",
+    "audio": "phrase_125.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Vʉ ʼwàa lig vʉ ʼwààpád.",
+    "francais": "Ils terminent toutes les maisons.",
+    "audio": "phrase_126.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Mɔ ́bi mòò nɛńná?",
+    "francais": "Qu'est-ce que tu veux dire ?",
+    "audio": "phrase_127.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Bà mɔń làà tɛĺá?",
+    "francais": "Où étais-tu ?",
+    "audio": "phrase_128.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Moo ȩǹ̀ pȩń́ mɔ ́làà kaalɨĺá?",
+    "francais": "Pourquoi es-tu allé au village ?",
+    "audio": "phrase_129.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Au secours! Yaʼ̧̀aḑ̀ mbàà dɔ ́ dɔg̀.",
+    "francais": "Au secours! Le chien arrive en courant.",
+    "audio": "phrase_130.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Gággʉ,́ bɨɨg dɨ hiņààlɨ́!",
+    "francais": "Attention, un serpent est sur le chemin !",
+    "audio": "phrase_131.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Màʼàd tàʼ bàʼá.",
+    "francais": "La variole a attaqué mon père.",
+    "audio": "phrase_132.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Vʉ mbàà mààg kan mààgɨ̀.",
+    "francais": "Ils sont entourés d'ennemis.",
+    "audio": "phrase_133.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Vʉ sòò toò̧ģ̀.",
+    "francais": "Ils cherchent la réconciliation.",
+    "audio": "phrase_134.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Gbanàà, mba hȩn!",
+    "francais": "Chef, tout-puissant ! (titre honorifique)",
+    "audio": "phrase_135.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Vʉ waà̧ ̧̀dɛǹ̀.",
+    "francais": "Ils jouent du tam-tam.",
+    "audio": "phrase_136.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Kpoļ̀oŋ̧ kɔ ́kəĺəĺəŋ́́ŋ́ŋ.́",
+    "francais": "La clochette sonne.",
+    "audio": "phrase_137.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Vʉ nàà náb.",
+    "francais": "Ils dansent.",
+    "audio": "phrase_138.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Vʉ kúgu zaŋdè.",
+    "francais": "Ils apprennent à l'école.",
+    "audio": "phrase_139.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Wasaŋ̧́ ́vʉ fóó.",
+    "francais": "Les enfants jouent.",
+    "audio": "phrase_140.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Nàʼá nèe waa wòò.",
+    "francais": "La mère éduque son enfant.",
+    "audio": "phrase_141.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Gboò̧ņ̀àà mbàà ligí.",
+    "francais": "Le vieillard est à la maison.",
+    "audio": "phrase_142.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Lig túḿ pìlìb.",
+    "francais": "La maison s'écroule.",
+    "audio": "phrase_143.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Dʉ̀ʉb̀ gbaà̧ ̧̀waá̧ ̧́ó̧.",
+    "francais": "Un certain arbre est tombé = le chef est mort (euphémisme).",
+    "audio": "phrase_144.wav"
+  },
+  {
+    "theme": "Actions courantes (suite)",
+    "dii": "Lúú ɗug.",
+    "francais": "Il part en courant.",
+    "audio": "phrase_145.wav"
+  },
+  {
+    "theme": "Actions courantes (suite)",
+    "dii": "Ndɛ̀ zoó̧.",
+    "francais": "Il patiente.",
+    "audio": "phrase_146.wav"
+  },
+  {
+    "theme": "Actions courantes (suite)",
+    "dii": "Vʉ hɨʼ́ɨ vɨd́ sàẁ sàẁ.",
+    "francais": "Ils rient de joie.",
+    "audio": "phrase_147.wav"
+  },
+  {
+    "theme": "Actions courantes (suite)",
+    "dii": "Nə nəmmè.",
+    "francais": "Il dort.",
+    "audio": "phrase_148.wav"
+  },
+  {
+    "theme": "Nature (suite)",
+    "dii": "Mɛd tɔ ̀hoḑ́dɨ́.",
+    "francais": "La rosée tombe sur les herbes.",
+    "audio": "phrase_149.wav"
+  },
+  {
+    "theme": "Nature (suite)",
+    "dii": "Sápéém pɛǹ né, haʼad nam né.",
+    "francais": "Si le vent ne souffle pas, les feuilles ne bougent pas (proverbe).",
+    "audio": "phrase_150.wav"
+  },
+  {
+    "theme": "Émotions (suite)",
+    "dii": "Yigid wòò sʉ dɔ ́waa ʼmàŋ̀.",
+    "francais": "Son âme s'est réincarnée dans un nouveau-né.",
+    "audio": "phrase_151.wav"
+  },
+  {
+    "theme": "Émotions (suite)",
+    "dii": "Moo yȩ ̀bàà ndɔǵɔn zoó̧ ̧́əģəḑ.",
+    "francais": "Cette affaire me fait très mal au cœur.",
+    "audio": "phrase_152.wav"
+  },
+  {
+    "theme": "Paroles (suite)",
+    "dii": "Mɔ ́yaģ too̧.",
+    "francais": "Tu parles avec des paroles douces (tu flattes).",
+    "audio": "phrase_153.wav"
+  },
+  {
+    "theme": "Paroles (suite)",
+    "dii": "Moo pàʼané wòò dʉʉ.",
+    "francais": "Son histoire est belle.",
+    "audio": "phrase_154.wav"
+  },
+  {
+    "theme": "Nourriture (suite)",
+    "dii": "Kpaá̧ ̧́ndín.",
+    "francais": "Il prend son petit déjeuner.",
+    "audio": "phrase_155.wav"
+  },
+  {
+    "theme": "Nourriture (suite)",
+    "dii": "Kúḿ dig nzəg dʉʉn dəń́ né.",
+    "francais": "L'huile de ricin est très sucrée.",
+    "audio": "phrase_156.wav"
+  },
+  {
+    "theme": "Maison (suite)",
+    "dii": "Wakȩȩ́ ́dɨ kísìǹ.",
+    "francais": "La femme est dans la cuisine.",
+    "audio": "phrase_157.wav"
+  },
+  {
+    "theme": "Maison (suite)",
+    "dii": "Waa fóó nàʼàm.",
+    "francais": "L'enfant joue dans la cour.",
+    "audio": "phrase_158.wav"
+  },
+  {
+    "theme": "Voyages",
+    "dii": "Vʉ ʼyȩḿ kaa tóólɨ́.",
+    "francais": "Ils voyagent vers un autre village.",
+    "audio": "phrase_159.wav"
+  },
+  {
+    "theme": "Voyages",
+    "dii": "Waa ɗáá nɛŋ́.",
+    "francais": "L'enfant monte dans la pirogue.",
+    "audio": "phrase_160.wav"
+  },
+  {
+    "theme": "Santé (suite)",
+    "dii": "Líd bàà lɛ ̀ʼməə́ʼ́məə́.́",
+    "francais": "Le pus sort un peu à la fois.",
+    "audio": "phrase_161.wav"
+  },
+  {
+    "theme": "Santé (suite)",
+    "dii": "Foó̧ ̧́bàʼá wòò yaʼ̧́aḑʉ.",
+    "francais": "Mon père se gratte.",
+    "audio": "phrase_162.wav"
+  },
+  {
+    "theme": "Animaux (suite)",
+    "dii": "Nààg hiý̧ ndòẁwɨ́.",
+    "francais": "La pintade est prise par le collet.",
+    "audio": "phrase_163.wav"
+  },
+  {
+    "theme": "Animaux (suite)",
+    "dii": "Gbɔkìì vəy yúú ligí kpúg.",
+    "francais": "Le pigeon heurte la toiture.",
+    "audio": "phrase_164.wav"
+  },
+  {
+    "theme": "Plantes",
+    "dii": "Vàg yo ̧́.",
+    "francais": "Le fruit du rônier est mûr.",
+    "audio": "phrase_165.wav"
+  },
+  {
+    "theme": "Plantes",
+    "dii": "Kɔb̀ lɛɛ́ḿ ɓʉ̀ʉ ̀.",
+    "francais": "Il y a beaucoup d'arbres kɔb̀.",
+    "audio": "phrase_166.wav"
+  },
+  {
+    "theme": "Outils",
+    "dii": "Bə́ggaa.",
+    "francais": "Une petite hache.",
+    "audio": "phrase_167.wav"
+  },
+  {
+    "theme": "Outils",
+    "dii": "Pag míí hàg mbàà həh́əd́.",
+    "francais": "Mon couteau est bien tranchant.",
+    "audio": "phrase_168.wav"
+  },
+  {
+    "theme": "Vêtements (suite)",
+    "dii": "Tɛǵɛ ́bàà vəə̀ ̀ doo láb láb.",
+    "francais": "Les sandales tapent les pieds.",
+    "audio": "phrase_169.wav"
+  },
+  {
+    "theme": "Vêtements (suite)",
+    "dii": "Saà̧m̧̀ wòò gáá mbàà həh̀əl̀ɨ.́",
+    "francais": "Son vêtement est brillant.",
+    "audio": "phrase_170.wav"
+  },
+  {
+    "theme": "Boissons (suite)",
+    "dii": "Dòò kííwʉ.",
+    "francais": "Le vin l'a rendu ivre.",
+    "audio": "phrase_171.wav"
+  },
+  {
+    "theme": "Boissons (suite)",
+    "dii": "Mam ʼwɔǹnɔ́.",
+    "francais": "J'ai soif.",
+    "audio": "phrase_172.wav"
+  },
+  {
+    "theme": "Travail (suite)",
+    "dii": "Baʼad waa vòò wʉ fóólɨɨ́. ̀",
+    "francais": "Ce que les enfants font c'est jouer.",
+    "audio": "phrase_173.wav"
+  },
+  {
+    "theme": "Travail (suite)",
+    "dii": "Kɔ ́foó̧ ̧́ wòò.",
+    "francais": "Il était sorcier (résultat de l'autopsie).",
+    "audio": "phrase_174.wav"
+  },
+  {
+    "theme": "Relations (suite)",
+    "dii": "Kɔ ́ɓáa.",
+    "francais": "Il commet l'adultère.",
+    "audio": "phrase_175.wav"
+  },
+  {
+    "theme": "Relations (suite)",
+    "dii": "Dag gbòò bàà lɨd́ sʉʼ́ʉ́.",
+    "francais": "Leur amitié est finie.",
+    "audio": "phrase_176.wav"
+  },
+  {
+    "theme": "Croyances (suite)",
+    "dii": "Yigid ɓɨd́ yaa.",
+    "francais": "Un mauvais esprit est venu.",
+    "audio": "phrase_177.wav"
+  },
+  {
+    "theme": "Croyances (suite)",
+    "dii": "Gam míí sɨɨ̀ ̀mbàà náʼ.",
+    "francais": "Mon médicament est très puissant.",
+    "audio": "phrase_178.wav"
+  },
+  {
+    "theme": "Qualités (suite)",
+    "dii": "Kan pɛḿ́ pɛĺɨ́.",
+    "francais": "Il est faible (sans force).",
+    "audio": "phrase_179.wav"
+  },
+  {
+    "theme": "Qualités (suite)",
+    "dii": "Vʉ mòò yɛǵ wòò.",
+    "francais": "Il a une bonne réputation.",
+    "audio": "phrase_180.wav"
+  },
+  {
+    "theme": "Couleurs (suite)",
+    "dii": "Saà̧m̧̀ wòò bɨɨg haʼadná.",
+    "francais": "Son habit est vert.",
+    "audio": "phrase_181.wav"
+  },
+  {
+    "theme": "Couleurs (suite)",
+    "dii": "Tʉd́ mbàà kèʼèd pùʼ.",
+    "francais": "Le mil est jaune.",
+    "audio": "phrase_182.wav"
+  },
+  {
+    "theme": "Temps (suite)",
+    "dii": "Báʼ kan báʼ.",
+    "francais": "Jour après jour.",
+    "audio": "phrase_183.wav"
+  },
+  {
+    "theme": "Temps (suite)",
+    "dii": "Vìd saʼ̧̀ sʉʼ́ʉ́.",
+    "francais": "La nuit est tombée.",
+    "audio": "phrase_184.wav"
+  },
+  {
+    "theme": "Nombres (suite)",
+    "dii": "Vʉ dɨ nɔńɔ́.",
+    "francais": "Ils sont cinq.",
+    "audio": "phrase_185.wav"
+  },
+  {
+    "theme": "Nombres (suite)",
+    "dii": "Dálà gúú.",
+    "francais": "Trente francs.",
+    "audio": "phrase_186.wav"
+  },
+  {
+    "theme": "Questions (suite)",
+    "dii": "Zàg ndɛǹ̀ná mɔń́ làà?",
+    "francais": "Quand partiras-tu ?",
+    "audio": "phrase_187.wav"
+  },
+  {
+    "theme": "Questions (suite)",
+    "dii": "Yàgaláa mɔ ́dɨláa?",
+    "francais": "Es-tu là à cette heure ?",
+    "audio": "phrase_188.wav"
+  },
+  {
+    "theme": "Urgences (suite)",
+    "dii": "Vee aņ hɔɔ̀ɔ̀.",
+    "francais": "Le feu brûle !",
+    "audio": "phrase_189.wav"
+  },
+  {
+    "theme": "Urgences (suite)",
+    "dii": "Nán ndɔǵ.",
+    "francais": "L'homme est blessé.",
+    "audio": "phrase_190.wav"
+  },
+  {
+    "theme": "Relations (suite)",
+    "dii": "Yéé wòò nɔ Bàbà.",
+    "francais": "Son nom est Baba.",
+    "audio": "phrase_191.wav"
+  },
+  {
+    "theme": "Relations (suite)",
+    "dii": "Wəə̧́ņ́.",
+    "francais": "Mon mari.",
+    "audio": "phrase_192.wav"
+  },
+  {
+    "theme": "Musique (suite)",
+    "dii": "Vʉ waà̧ ̧̀mbɔẃ́.",
+    "francais": "Ils sonnent le glas.",
+    "audio": "phrase_193.wav"
+  },
+  {
+    "theme": "Musique (suite)",
+    "dii": "Bèè yéé tuu.",
+    "francais": "Il chante un chant de triomphe.",
+    "audio": "phrase_194.wav"
+  },
+  {
+    "theme": "Enfance (suite)",
+    "dii": "Waa sɛɛ́g vʉ ɓʉ̀ʉ ̀mbàà náʼ.",
+    "francais": "Les orphelins sont nombreux.",
+    "audio": "phrase_195.wav"
+  },
+  {
+    "theme": "Enfance (suite)",
+    "dii": "Vʉ sam̧.",
+    "francais": "Ce sont des jumeaux.",
+    "audio": "phrase_196.wav"
+  },
+  {
+    "theme": "Vieillesse (suite)",
+    "dii": "Gboò̧ņ̀àà lá víd mbàà.",
+    "francais": "Le vieillard est assis.",
+    "audio": "phrase_197.wav"
+  },
+  {
+    "theme": "Vieillesse (suite)",
+    "dii": "Tʉ̀g kɔńnɔ.",
+    "francais": "Il a payé la dot.",
+    "audio": "phrase_198.wav"
+  },
+  {
+    "theme": "Actions diverses",
+    "dii": "Wàb waanáʼ.",
+    "francais": "Il saisit doucement.",
+    "audio": "phrase_199.wav"
+  },
+  {
+    "theme": "Actions diverses",
+    "dii": "Hȩn ka yəʼ̀ ba zoó̧ ̧́má nɔ.",
+    "francais": "Quelque chose qui fait presque pleurer.",
+    "audio": "phrase_200.wav"
+  },
+
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Yaģ kaʼ̧̀am̧, mɔ ́lan sáʼáa?",
+    "francais": "Bonjour, as-tu bien passé la nuit ?",
+    "audio": "phrase_201.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Mɛǹ̀ nán.",
+    "francais": "Bonsoir (réponse : que la soirée soit bonne).",
+    "audio": "phrase_202.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Bàʼá míí yaa dɨlɨ́.",
+    "francais": "Mon père est arrivé.",
+    "audio": "phrase_203.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Nàʼá wòò dɨ ligí.",
+    "francais": "Sa mère est à la maison.",
+    "audio": "phrase_204.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Waa míí dɔg̀ kaalɨ́.",
+    "francais": "Mon enfant est monté au village.",
+    "audio": "phrase_205.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Dàm yaa ho ̧̀mí.",
+    "francais": "Ton voisin est venu me voir.",
+    "audio": "phrase_206.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Lig vóó gboò̧ ̧̀.",
+    "francais": "Notre maison est grande.",
+    "audio": "phrase_207.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Yaģníim tʉʼ́ sʉʼ́ʉ́.",
+    "francais": "La porte est fermée.",
+    "audio": "phrase_208.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Waa fóó nàʼàm.",
+    "francais": "Les enfants jouent dans la cour.",
+    "audio": "phrase_209.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Ba lá hȩn ɓəə̀ ̀.",
+    "francais": "Mangeons aujourd'hui.",
+    "audio": "phrase_210.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Mɔ ́zɔ ̀mam haá̧ ̧́.",
+    "francais": "Bois vite de l'eau.",
+    "audio": "phrase_211.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Nàʼá dəə̀ ̀nan.",
+    "francais": "Maman prépare le couscous.",
+    "audio": "phrase_212.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Dòò wòò zɨg̀.",
+    "francais": "Son vin est doux.",
+    "audio": "phrase_213.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Bààsaņ́ kɔńnɔ sɨ ́né.",
+    "francais": "Il n'a pas encore bu d'arki.",
+    "audio": "phrase_214.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Saà̧m̧̀ wòò ʼmàŋ̀.",
+    "francais": "Son habit est neuf.",
+    "audio": "phrase_215.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Fȩmee wòò pɛĺɨ́.",
+    "francais": "Il n'a pas de chapeau.",
+    "audio": "phrase_216.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Hoo̧ ̧wòò yʉd sʉʼ́ʉ́.",
+    "francais": "Sa maladie est guérie.",
+    "audio": "phrase_217.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Nɔm pɛĺɨ́.",
+    "francais": "Il n'est pas mort.",
+    "audio": "phrase_218.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Zoó̧ ̧́míí pɛ sʉʼ́ʉ́.",
+    "francais": "Je suis calmé (mon cœur est tombé).",
+    "audio": "phrase_219.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Dʉ́ʉ ́kɔǵɔ mbàà náʼ.",
+    "francais": "Il a très peur.",
+    "audio": "phrase_220.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Baʼad yɛǵ.",
+    "francais": "Le travail est rapide.",
+    "audio": "phrase_221.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Lúú sʉʼ́ʉ́.",
+    "francais": "Il est parti.",
+    "audio": "phrase_222.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Bà dʉb babbɨ́.",
+    "francais": "Il plante des ignames au champ.",
+    "audio": "phrase_223.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ndàà vʉ ɓʉ̀ʉ ̀.",
+    "francais": "Les vaches sont nombreuses.",
+    "audio": "phrase_224.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Mam pɛ sʉʼ́ʉ́.",
+    "francais": "La pluie est tombée.",
+    "audio": "phrase_225.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Záģaļȩ ́pȩń́!",
+    "francais": "À l'après-midi !",
+    "audio": "phrase_226.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Zág dɨ hoḑ́dɨ́.",
+    "francais": "La panthère est dans la brousse.",
+    "audio": "phrase_227.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Mbùù kaŋ̧́́ vìd.",
+    "francais": "L'hyène crie la nuit.",
+    "audio": "phrase_228.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Vʉ yaa̧̧ mam dəǹ̀.",
+    "francais": "Ils traversent la rivière.",
+    "audio": "phrase_229.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Dɔg̀ gʉʉlɨ́.",
+    "francais": "Il monte sur la montagne.",
+    "audio": "phrase_230.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Mí fȩȩ̀ sɨɨdè.",
+    "francais": "J'accepte l'argent.",
+    "audio": "phrase_231.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Là gí hȩn lummí.",
+    "francais": "Il vend au marché.",
+    "audio": "phrase_232.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà kaḿ̧́.",
+    "francais": "Le chef est assis (en fonction).",
+    "audio": "phrase_233.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Vʉ sʉʉ́ lámbà.",
+    "francais": "Ils perçoivent l'impôt.",
+    "audio": "phrase_234.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Tayɨɨ too̧ḑ ba ví.",
+    "francais": "Dieu nous aime.",
+    "audio": "phrase_235.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Vʉ vàd gam.",
+    "francais": "Ils attachent le fétiche.",
+    "audio": "phrase_236.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Doŋ̧̀ dɔǹné.",
+    "francais": "La circoncision a eu lieu.",
+    "audio": "phrase_237.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Éé foó̧ ̧́wòò.",
+    "francais": "Il refuse de se marier.",
+    "audio": "phrase_238.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Mòò yaģ dágá.",
+    "francais": "Il parle d'une seule voix.",
+    "audio": "phrase_239.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Gɛŋ̀ zílí dʉʉ.",
+    "francais": "Le proverbe est bon.",
+    "audio": "phrase_240.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Zʉb kɔ ́vʉ.",
+    "francais": "Ils sont paresseux.",
+    "audio": "phrase_241.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Lʉǵʉd́ nàʼà.",
+    "francais": "Très long.",
+    "audio": "phrase_242.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Ví mbàà hèè kȩȩ̀d.",
+    "francais": "Vous êtes blancs !",
+    "audio": "phrase_243.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Hiņàà líí mbàà təǵ.",
+    "francais": "Le chemin est tout droit.",
+    "audio": "phrase_244.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Yɨǵ yɨǵ.",
+    "francais": "Pendant toute la saison des pluies.",
+    "audio": "phrase_245.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Báʼ gúú.",
+    "francais": "Six jours.",
+    "audio": "phrase_246.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Vʉ dɨ nɔńɔ́.",
+    "francais": "Ils sont cinq.",
+    "audio": "phrase_247.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Pʉ ́waanáʼ.",
+    "francais": "Donne un peu.",
+    "audio": "phrase_248.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Mɔ ́làà tɛĺá?",
+    "francais": "Où vas-tu ?",
+    "audio": "phrase_249.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Nɛńná mɔ ́kɔ ́?",
+    "francais": "Que fais-tu ?",
+    "audio": "phrase_250.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Au secours! Mí màʼ.",
+    "francais": "Au secours ! Attrape-moi.",
+    "audio": "phrase_251.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Vee aņ!",
+    "francais": "Au feu !",
+    "audio": "phrase_252.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Dag gbòò bàà ví vʉ.",
+    "francais": "Ce sont nos amis.",
+    "audio": "phrase_253.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Mààg wòò pɛĺɨ́.",
+    "francais": "Il n'a pas d'ennemi.",
+    "audio": "phrase_254.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Náb pɛ sʉʼ́ʉ́.",
+    "francais": "La danse a commencé.",
+    "audio": "phrase_255.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Dɛǹ̀ mòò.",
+    "francais": "Le tam-tam résonne.",
+    "audio": "phrase_256.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Waa vʉ kúgu zaŋdè.",
+    "francais": "Les enfants apprennent à l'école.",
+    "audio": "phrase_257.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Wasaŋ̧́ ́vʉ fóó sààlɨ́.",
+    "francais": "Les enfants jouent sur la place.",
+    "audio": "phrase_258.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Gboò̧ņ̀àà nə.",
+    "francais": "Le vieillard dort.",
+    "audio": "phrase_259.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nɔm wòò sʉʼ́ʉ́.",
+    "francais": "Il est mort.",
+    "audio": "phrase_260.wav"
+  },
+  {
+    "theme": "Actions courantes (suite)",
+    "dii": "Kɛ ̀ɗug vaŋná.",
+    "francais": "Cours vite !",
+    "audio": "phrase_261.wav"
+  },
+  {
+    "theme": "Actions courantes (suite)",
+    "dii": "Mam tə̀g.",
+    "francais": "L'eau tombe en gouttes.",
+    "audio": "phrase_262.wav"
+  },
+  {
+    "theme": "Métiers et artisanat",
+    "dii": "Naŋ tùù toŋ̧.",
+    "francais": "Le forgeron forge une houe.",
+    "audio": "phrase_263.wav"
+  },
+  {
+    "theme": "Métiers et artisanat",
+    "dii": "Tàʼ kpàà gʉ̀g pʉǵ.",
+    "francais": "Le chasseur vise l'animal.",
+    "audio": "phrase_264.wav"
+  },
+  {
+    "theme": "Plantes",
+    "dii": "Laʼ líid yo ̧́.",
+    "francais": "Le fruit de l'arbre est mûr.",
+    "audio": "phrase_265.wav"
+  },
+  {
+    "theme": "Plantes",
+    "dii": "Haʼad laʼ pɛ sʉʼ́ʉ́.",
+    "francais": "Les feuilles de l'arbre sont tombées.",
+    "audio": "phrase_266.wav"
+  },
+  {
+    "theme": "Outils",
+    "dii": "Pag mbɨʼɨ.",
+    "francais": "Le couteau est émoussé.",
+    "audio": "phrase_267.wav"
+  },
+  {
+    "theme": "Outils",
+    "dii": "Bə́g hàg.",
+    "francais": "La hache est tranchante.",
+    "audio": "phrase_268.wav"
+  },
+  {
+    "theme": "Vêtements (suite)",
+    "dii": "Saà̧m̧̀ wòò vɛd́.",
+    "francais": "Son habit est déchiré.",
+    "audio": "phrase_269.wav"
+  },
+  {
+    "theme": "Vêtements (suite)",
+    "dii": "Tɛǵɛ ́míí pɛĺɨ́.",
+    "francais": "Je n'ai pas de sandales.",
+    "audio": "phrase_270.wav"
+  },
+  {
+    "theme": "Boissons (suite)",
+    "dii": "Mam kaʼ̧̀.",
+    "francais": "L'eau est froide.",
+    "audio": "phrase_271.wav"
+  },
+  {
+    "theme": "Boissons (suite)",
+    "dii": "Dòò voó̧ ̧́.",
+    "francais": "Le vin est aigre.",
+    "audio": "phrase_272.wav"
+  },
+  {
+    "theme": "Travail (suite)",
+    "dii": "Baʼad təə̀ ̀.",
+    "francais": "Le travail est difficile.",
+    "audio": "phrase_273.wav"
+  },
+  {
+    "theme": "Travail (suite)",
+    "dii": "Mɔ ́kɔ ́baʼad yɛǵ.",
+    "francais": "Tu travailles vite.",
+    "audio": "phrase_274.wav"
+  },
+  {
+    "theme": "Relations (suite)",
+    "dii": "Dà bà gbòò yaa.",
+    "francais": "Notre ami est venu.",
+    "audio": "phrase_275.wav"
+  },
+  {
+    "theme": "Relations (suite)",
+    "dii": "Kɔ ́ɓáa sá.",
+    "francais": "Ne commets pas l'adultère.",
+    "audio": "phrase_276.wav"
+  },
+  {
+    "theme": "Croyances (suite)",
+    "dii": "Yigid wòò sʉd́ sʉʼ́ʉ́.",
+    "francais": "Son âme s'est envolée (il a perdu courage).",
+    "audio": "phrase_277.wav"
+  },
+  {
+    "theme": "Croyances (suite)",
+    "dii": "Vʉ pʉʼ́ gam.",
+    "francais": "Ils offrent un sacrifice.",
+    "audio": "phrase_278.wav"
+  },
+  {
+    "theme": "Qualités (suite)",
+    "dii": "Waa yȩ ̀dʉʉ.",
+    "francais": "Cet enfant est beau.",
+    "audio": "phrase_279.wav"
+  },
+  {
+    "theme": "Qualités (suite)",
+    "dii": "Hȩn ɓɨd́ kɔ ́sá.",
+    "francais": "Ne fais pas de mal.",
+    "audio": "phrase_280.wav"
+  },
+  {
+    "theme": "Couleurs (suite)",
+    "dii": "Nɔɔ́ ́wòò yȩȩ̀ ̀.",
+    "francais": "Ses yeux sont rouges.",
+    "audio": "phrase_281.wav"
+  },
+  {
+    "theme": "Couleurs (suite)",
+    "dii": "Koó̧ ̧́wòò dìì.",
+    "francais": "Sa peau est noire.",
+    "audio": "phrase_282.wav"
+  },
+  {
+    "theme": "Temps (suite)",
+    "dii": "Ɓəə̀ ̀báʼ nán.",
+    "francais": "Aujourd'hui est un bon jour.",
+    "audio": "phrase_283.wav"
+  },
+  {
+    "theme": "Temps (suite)",
+    "dii": "Yɔǵɔ ́míń làà.",
+    "francais": "J'irai demain.",
+    "audio": "phrase_284.wav"
+  },
+  {
+    "theme": "Nombres (suite)",
+    "dii": "Vʉ dɨ gúú.",
+    "francais": "Ils sont six.",
+    "audio": "phrase_285.wav"
+  },
+  {
+    "theme": "Nombres (suite)",
+    "dii": "Dálà taa̧ņɔ́.",
+    "francais": "Quinze francs.",
+    "audio": "phrase_286.wav"
+  },
+  {
+    "theme": "Questions (suite)",
+    "dii": "Yèe máa vʉń́ kɔ ́?",
+    "francais": "Que vont-ils faire ?",
+    "audio": "phrase_287.wav"
+  },
+  {
+    "theme": "Questions (suite)",
+    "dii": "Zàg ndɛǹ̀ná?",
+    "francais": "Quand ?",
+    "audio": "phrase_288.wav"
+  },
+  {
+    "theme": "Urgences (suite)",
+    "dii": "Màʼàd tàʼ vʉ.",
+    "francais": "La variole les a frappés.",
+    "audio": "phrase_289.wav"
+  },
+  {
+    "theme": "Urgences (suite)",
+    "dii": "Bɨɨg dɨ hiņààlɨ́!",
+    "francais": "Un serpent est sur le chemin !",
+    "audio": "phrase_290.wav"
+  },
+  {
+    "theme": "Relations (suite)",
+    "dii": "Wəə̧ ́ḿ̧ dɨ tɛĺá?",
+    "francais": "Où est ton mari ?",
+    "audio": "phrase_291.wav"
+  },
+  {
+    "theme": "Relations (suite)",
+    "dii": "Kȩȩ́ ́míí bùù sʉg̀ʉd̀.",
+    "francais": "Ma femme est dans sa période d'isolement.",
+    "audio": "phrase_292.wav"
+  },
+  {
+    "theme": "Musique (suite)",
+    "dii": "Gaʼ̧̀ nàà mòò.",
+    "francais": "La trompette du chef sonne.",
+    "audio": "phrase_293.wav"
+  },
+  {
+    "theme": "Musique (suite)",
+    "dii": "Yéé wòò dʉʉ.",
+    "francais": "Sa chanson est belle.",
+    "audio": "phrase_294.wav"
+  },
+  {
+    "theme": "Enfance (suite)",
+    "dii": "Waa sɛɛ́g dɨ ligí.",
+    "francais": "L'orphelin est à la maison.",
+    "audio": "phrase_295.wav"
+  },
+  {
+    "theme": "Enfance (suite)",
+    "dii": "Nèe waa wòò.",
+    "francais": "Il éduque son enfant.",
+    "audio": "phrase_296.wav"
+  },
+  {
+    "theme": "Vieillesse (suite)",
+    "dii": "Bàʼá gboò̧ ̧̀.",
+    "francais": "Père est vieux.",
+    "audio": "phrase_297.wav"
+  },
+  {
+    "theme": "Vieillesse (suite)",
+    "dii": "Tʉ̀g kɔńnɔ sʉʼ́ʉ́.",
+    "francais": "Il a déjà payé la dot.",
+    "audio": "phrase_298.wav"
+  },
+  {
+    "theme": "Actions diverses",
+    "dii": "Tàʼ ɗug haá̧ ̧́.",
+    "francais": "Il court vite.",
+    "audio": "phrase_299.wav"
+  },
+  {
+    "theme": "Actions diverses",
+    "dii": "Mí nùŋ̀ hȩn míí.",
+    "francais": "J'ai retrouvé ma chose.",
+    "audio": "phrase_300.wav"
+  },
+
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Àày, ʼwáa yȩ̀.",
+    "francais": "Oui, c'est tout.",
+    "audio": "phrase_301.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Áʼ! Mí kìn ní.",
+    "francais": "Ah ! Je n'entends pas.",
+    "audio": "phrase_302.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "À yée gboò̧ ̧̀míí nɔ.",
+    "francais": "C'est mon arrière-grand-père.",
+    "audio": "phrase_303.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "À̧a ̧̀faa̧.",
+    "francais": "Sa belle-mère.",
+    "audio": "phrase_304.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Àʼá gboò̧ ̧̀wòò nɔ.",
+    "francais": "C'est son arrière-grand-mère.",
+    "audio": "phrase_305.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Aa̧ ̧nàʼàm.",
+    "francais": "Le compartiment le plus grand d'un grenier.",
+    "audio": "phrase_306.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Aa̧̧ waa.",
+    "francais": "L'un des deux plus petits compartiments d'un grenier.",
+    "audio": "phrase_307.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "À̧am̧̀ hèè.",
+    "francais": "Espèce d'arachide.",
+    "audio": "phrase_308.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "À̧am̧̀ kin.",
+    "francais": "Pois d'angole.",
+    "audio": "phrase_309.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "À̧am̧̀ yȩȩ́ ́.",
+    "francais": "Espèce d'arachide.",
+    "audio": "phrase_310.wav"
+  },
+  {
+    "theme": "Objets et outils",
+    "dii": "Àddá míí pɛĺɨ́.",
+    "francais": "Je n'ai pas de machette.",
+    "audio": "phrase_311.wav"
+  },
+  {
+    "theme": "Objets et outils",
+    "dii": "Ákɔl̀ ̀tàʼ.",
+    "francais": "Le fusil a tiré.",
+    "audio": "phrase_312.wav"
+  },
+  {
+    "theme": "Objets et outils",
+    "dii": "Àkɔt̀i gboò̧ ̧̀.",
+    "francais": "Une grande malle.",
+    "audio": "phrase_313.wav"
+  },
+  {
+    "theme": "Temps et calendrier",
+    "dii": "Àlàd ɓəə̀ ̀.",
+    "francais": "Aujourd'hui c'est dimanche.",
+    "audio": "phrase_314.wav"
+  },
+  {
+    "theme": "Temps et calendrier",
+    "dii": "Àlàmììsà yɔǵɔ́.",
+    "francais": "Demain c'est jeudi.",
+    "audio": "phrase_315.wav"
+  },
+  {
+    "theme": "Temps et calendrier",
+    "dii": "Àltìnì bán.",
+    "francais": "Hier c'était lundi.",
+    "audio": "phrase_316.wav"
+  },
+  {
+    "theme": "Nature et animaux",
+    "dii": "Bàl gboò̧ ̧̀.",
+    "francais": "Un grand éléphant.",
+    "audio": "phrase_317.wav"
+  },
+  {
+    "theme": "Nature et animaux",
+    "dii": "Bàl vʉ ɓʉ̀ʉ ̀ kɔd̀dɨ́.",
+    "francais": "Les éléphants sont nombreux dans la forêt.",
+    "audio": "phrase_318.wav"
+  },
+  {
+    "theme": "Nature et animaux",
+    "dii": "Baŋ dɨ mam.",
+    "francais": "Le serpent est dans l'eau.",
+    "audio": "phrase_319.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Àzaņ̀à dʉʉ.",
+    "francais": "Le paradis est beau.",
+    "audio": "phrase_320.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Anábì ò̧ moo Tayɨɨ.",
+    "francais": "Le prophète annonce la parole de Dieu.",
+    "audio": "phrase_321.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Mí bɛɛ́ĺ mbàà náʼ.",
+    "francais": "Je suis très heureux.",
+    "audio": "phrase_322.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Hò̧gom̧̀ kɔǵɔ nàʼà.",
+    "francais": "Il est très triste.",
+    "audio": "phrase_323.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Bà tʉd́.",
+    "francais": "Il plante du mil.",
+    "audio": "phrase_324.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Waa baá̧ ̧.",
+    "francais": "L'enfant s'est égaré.",
+    "audio": "phrase_325.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Vʉ baà̧ņ waa.",
+    "francais": "Ils ont fait égarer l'enfant.",
+    "audio": "phrase_326.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Moo ɓɨd́.",
+    "francais": "Mauvaise parole.",
+    "audio": "phrase_327.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Nán dʉʉ.",
+    "francais": "Un homme bon.",
+    "audio": "phrase_328.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Ì ya bàgan hȩnnè.",
+    "francais": "Venez me bénir !",
+    "audio": "phrase_329.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Vʉ bágán moo.",
+    "francais": "Ils discutent l'affaire.",
+    "audio": "phrase_330.wav"
+  },
+  {
+    "theme": "Travail",
+    "dii": "Baʼad zaga.",
+    "francais": "Travail désagréable.",
+    "audio": "phrase_331.wav"
+  },
+  {
+    "theme": "Travail",
+    "dii": "Bàà kɔ́ hȩn.",
+    "francais": "Il travaille habituellement.",
+    "audio": "phrase_332.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Bàa lig yaa.",
+    "francais": "Le propriétaire est venu.",
+    "audio": "phrase_333.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Bàa sʉm séyyɨ ́ oḑ moo.",
+    "francais": "Le voyant a parlé.",
+    "audio": "phrase_334.wav"
+  },
+  {
+    "theme": "Contes et proverbes",
+    "dii": "Bab̧̀aà̧m̧ kɛ ̀ʉ́.",
+    "francais": "Lièvre est rusé.",
+    "audio": "phrase_335.wav"
+  },
+  {
+    "theme": "Contes et proverbes",
+    "dii": "Bàl ho ̧̀̀ vbíi wòò nèè o,̧́ ka yóʼ vàg má nɔ.",
+    "francais": "L'éléphant voit que son anus est large, donc il ose avaler des noix de palmier (proverbe).",
+    "audio": "phrase_336.wav"
+  },
+  {
+    "theme": "Santé",
+    "dii": "Bààsaņ́ kɔǵɔ ʉ́.",
+    "francais": "Il est ivre d'arki.",
+    "audio": "phrase_337.wav"
+  },
+  {
+    "theme": "Santé",
+    "dii": "Vʉ kɔ ́bàbtísima.",
+    "francais": "Ils baptisent.",
+    "audio": "phrase_338.wav"
+  },
+  {
+    "theme": "Vêtements",
+    "dii": "Búbúú wòò pɛĺɨ́.",
+    "francais": "Il n'a pas de chapeau.",
+    "audio": "phrase_339.wav"
+  },
+  {
+    "theme": "Vêtements",
+    "dii": "Bùbùgum hɔŋ́́ dùù vʉ.",
+    "francais": "Le crapaud les suit en sautant.",
+    "audio": "phrase_340.wav"
+  },
+  {
+    "theme": "Boissons",
+    "dii": "Mí zɔ ̀bààsaņ́.",
+    "francais": "Je bois de l'arki.",
+    "audio": "phrase_341.wav"
+  },
+  {
+    "theme": "Boissons",
+    "dii": "Dòò wòò zɨg̀.",
+    "francais": "Son vin est doux.",
+    "audio": "phrase_342.wav"
+  },
+  {
+    "theme": "Agriculture",
+    "dii": "Bàad pɛ sʉʼ́ʉ́.",
+    "francais": "Le temps de planter est arrivé.",
+    "audio": "phrase_343.wav"
+  },
+  {
+    "theme": "Agriculture",
+    "dii": "Bab wòò gboò̧ ̧̀.",
+    "francais": "Son champ est grand.",
+    "audio": "phrase_344.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "Ɓàà nɔɔ́ ́təə́d.",
+    "francais": "Un panier à grands trous.",
+    "audio": "phrase_345.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "Ɓààg yaa.",
+    "francais": "Le quémandeur est venu.",
+    "audio": "phrase_346.wav"
+  },
+  {
+    "theme": "Musique",
+    "dii": "Kpəəgəd́ dàà lá koņ́́ mbàà ɓálág ɓálág.",
+    "francais": "La tortue mange les champignons avec un petit bruit.",
+    "audio": "phrase_347.wav"
+  },
+  {
+    "theme": "Musique",
+    "dii": "Mí gbɔ ̀laʼ ʼyɛg̀ɛl̀ɨ́ ɓán.",
+    "francais": "Je jette le bois contre une pierre.",
+    "audio": "phrase_348.wav"
+  },
+  {
+    "theme": "Élevage",
+    "dii": "Ɓèè fii.",
+    "francais": "Une chèvre femelle.",
+    "audio": "phrase_349.wav"
+  },
+  {
+    "theme": "Élevage",
+    "dii": "Ɓèè mbín gboò̧ ̧̀.",
+    "francais": "Un grand bouc.",
+    "audio": "phrase_350.wav"
+  },
+  {
+    "theme": "Forgerons",
+    "dii": "Ɓú háddɨ̀.",
+    "francais": "Il travaille la terre avec une pioche.",
+    "audio": "phrase_351.wav"
+  },
+  {
+    "theme": "Forgerons",
+    "dii": "Ɓùgùd zʉm.",
+    "francais": "Il écrase la farine dans ses paumes.",
+    "audio": "phrase_352.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Kɛ ̀ɓúy.",
+    "francais": "Il fait un piège.",
+    "audio": "phrase_353.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Vʉ tʉ́ʉ ́dùg.",
+    "francais": "Ils tendent un piège.",
+    "audio": "phrase_354.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Kɔd̀ zè\"ɨ ̀.",
+    "francais": "Il pêche à la digue.",
+    "audio": "phrase_355.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Vʉ tʉ́ʉ ́kȩgȩ.",
+    "francais": "Ils tendent le filet de pêche.",
+    "audio": "phrase_356.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Dəə̀ ̀gàtóo.",
+    "francais": "Elle fait un gâteau.",
+    "audio": "phrase_357.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Zɔ̀ daŋ.",
+    "francais": "Il boit de la bouillie.",
+    "audio": "phrase_358.wav"
+  },
+  {
+    "theme": "Corps humain",
+    "dii": "Bəgəm míí ndɔǵɔ.",
+    "francais": "Mon épaule me fait mal.",
+    "audio": "phrase_359.wav"
+  },
+  {
+    "theme": "Corps humain",
+    "dii": "Waa yȩ ̀ʼyɛń bəŕəv́bəd́ né.",
+    "francais": "Cet enfant n'a pas de bon sens.",
+    "audio": "phrase_360.wav"
+  },
+  {
+    "theme": "Maladies",
+    "dii": "Ɓɛd́ kɔǵɔ.",
+    "francais": "Il a un ulcère.",
+    "audio": "phrase_361.wav"
+  },
+  {
+    "theme": "Maladies",
+    "dii": "Gbòhòò kɔǵɔ.",
+    "francais": "Il est épileptique.",
+    "audio": "phrase_362.wav"
+  },
+  {
+    "theme": "Funérailles",
+    "dii": "Vʉ kɛ ̀bɛɛ́ǵ.",
+    "francais": "Ils creusent la tombe.",
+    "audio": "phrase_363.wav"
+  },
+  {
+    "theme": "Funérailles",
+    "dii": "Nɔm wòò sʉʼ́ʉ́.",
+    "francais": "Il est mort.",
+    "audio": "phrase_364.wav"
+  },
+  {
+    "theme": "Mariage",
+    "dii": "Vʉ éé foó̧ ̧́vòò.",
+    "francais": "Ils refusent de se marier.",
+    "audio": "phrase_365.wav"
+  },
+  {
+    "theme": "Mariage",
+    "dii": "Tʉ̀g wòò kɔńnɔ.",
+    "francais": "Il a payé sa dot.",
+    "audio": "phrase_366.wav"
+  },
+  {
+    "theme": "Naissance",
+    "dii": "Wakȩȩ́ ́haa̧ņ waa.",
+    "francais": "La femme a accouché.",
+    "audio": "phrase_367.wav"
+  },
+  {
+    "theme": "Naissance",
+    "dii": "Síd waa wòò.",
+    "francais": "Elle a mis un enfant au monde.",
+    "audio": "phrase_368.wav"
+  },
+  {
+    "theme": "Éducation",
+    "dii": "Waa vʉ kúgu zaŋdè.",
+    "francais": "Les enfants apprennent à l'école.",
+    "audio": "phrase_369.wav"
+  },
+  {
+    "theme": "Éducation",
+    "dii": "Mí záŋ́gà dèbtèrè.",
+    "francais": "Je lis un livre.",
+    "audio": "phrase_370.wav"
+  },
+  {
+    "theme": "Commerce",
+    "dii": "Mí fȩȩ̀ saà̧m̧̀.",
+    "francais": "J'achète un habit.",
+    "audio": "phrase_371.wav"
+  },
+  {
+    "theme": "Commerce",
+    "dii": "Là gí hȩn.",
+    "francais": "Il vend quelque chose.",
+    "audio": "phrase_372.wav"
+  },
+  {
+    "theme": "Argent",
+    "dii": "Sɨɨdè míí pɛĺɨ́.",
+    "francais": "Je n'ai pas d'argent.",
+    "audio": "phrase_373.wav"
+  },
+  {
+    "theme": "Argent",
+    "dii": "Dálà gúú.",
+    "francais": "Trente francs.",
+    "audio": "phrase_374.wav"
+  },
+  {
+    "theme": "Voyage",
+    "dii": "Mí ʼyȩḿ kaalɨ́.",
+    "francais": "Je vais au village.",
+    "audio": "phrase_375.wav"
+  },
+  {
+    "theme": "Voyage",
+    "dii": "Lúú gúba.",
+    "francais": "Lève-toi !",
+    "audio": "phrase_376.wav"
+  },
+  {
+    "theme": "Transport",
+    "dii": "Màtúwà yaa.",
+    "francais": "La voiture est venue.",
+    "audio": "phrase_377.wav"
+  },
+  {
+    "theme": "Transport",
+    "dii": "Gíŕgí ɓáʼ.",
+    "francais": "Le train.",
+    "audio": "phrase_378.wav"
+  },
+  {
+    "theme": "Guerre",
+    "dii": "Vʉ lúú sɨɨ.",
+    "francais": "Ils font la guerre.",
+    "audio": "phrase_379.wav"
+  },
+  {
+    "theme": "Guerre",
+    "dii": "Táa tɔǵ.",
+    "francais": "Lance pour la chasse.",
+    "audio": "phrase_380.wav"
+  },
+  {
+    "theme": "Paix",
+    "dii": "Kaʼ̧́aḑ dɨ.",
+    "francais": "La paix règne.",
+    "audio": "phrase_381.wav"
+  },
+  {
+    "theme": "Paix",
+    "dii": "Vʉ toņ̀.",
+    "francais": "Ils sont réconciliés.",
+    "audio": "phrase_382.wav"
+  },
+  {
+    "theme": "Forgeron",
+    "dii": "Naŋ tùù toŋ̧.",
+    "francais": "Le forgeron forge une houe.",
+    "audio": "phrase_383.wav"
+  },
+  {
+    "theme": "Forgeron",
+    "dii": "Kpaá̧ ̧ndín.",
+    "francais": "Il prend son petit déjeuner.",
+    "audio": "phrase_384.wav"
+  },
+  {
+    "theme": "Potier",
+    "dii": "Wakȩȩ́ ́yoò̧ ̧̀gbág.",
+    "francais": "La femme fabrique une marmite.",
+    "audio": "phrase_385.wav"
+  },
+  {
+    "theme": "Tisserand",
+    "dii": "Wakȩȩ́ ́tȩȩ̀ ̀saà̧m̧̀.",
+    "francais": "La femme tisse un pagne.",
+    "audio": "phrase_386.wav"
+  },
+  {
+    "theme": "Vannerie",
+    "dii": "Vʉ kì zaŋ.",
+    "francais": "Ils tressent une corde.",
+    "audio": "phrase_387.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Vʉ yoò̧ ̧̀lig ʼmàŋ̀.",
+    "francais": "Ils construisent une nouvelle maison.",
+    "audio": "phrase_388.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Sɔg̀ lig.",
+    "francais": "Il crépi la maison.",
+    "audio": "phrase_389.wav"
+  },
+  {
+    "theme": "Couture",
+    "dii": "Wakȩȩ́ ́sà saà̧m̧̀.",
+    "francais": "La femme coud un habit.",
+    "audio": "phrase_390.wav"
+  },
+  {
+    "theme": "Corde",
+    "dii": "Zaŋ gəy.",
+    "francais": "La corde est cassée.",
+    "audio": "phrase_391.wav"
+  },
+  {
+    "theme": "Calebasse",
+    "dii": "ɗàg ʼwoy.",
+    "francais": "La calebasse s'est cassée.",
+    "audio": "phrase_392.wav"
+  },
+  {
+    "theme": "Eau",
+    "dii": "Mam lɨǵ.",
+    "francais": "L'eau coule.",
+    "audio": "phrase_393.wav"
+  },
+  {
+    "theme": "Feu",
+    "dii": "Vee aņ.",
+    "francais": "Le feu brûle.",
+    "audio": "phrase_394.wav"
+  },
+  {
+    "theme": "Vent",
+    "dii": "Sápéém pɛ̀.",
+    "francais": "Le vent souffle.",
+    "audio": "phrase_395.wav"
+  },
+  {
+    "theme": "Pluie",
+    "dii": "Mam naŋŋɔ́.",
+    "francais": "Il pleut.",
+    "audio": "phrase_396.wav"
+  },
+  {
+    "theme": "Soleil",
+    "dii": "Záģa ̧yèʼ.",
+    "francais": "Le soleil se lève.",
+    "audio": "phrase_397.wav"
+  },
+  {
+    "theme": "Lune",
+    "dii": "Sȩȩ ʼmàŋ̀.",
+    "francais": "Nouvelle lune.",
+    "audio": "phrase_398.wav"
+  },
+  {
+    "theme": "Étoiles",
+    "dii": "Zoo waa gáá.",
+    "francais": "L'étoile brille.",
+    "audio": "phrase_399.wav"
+  },
+  {
+    "theme": "Ciel",
+    "dii": "Beʼ tú.",
+    "francais": "Le ciel est clair.",
+    "audio": "phrase_400.wav"
+  },
+  
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Mɔ ́làà tɛĺá?",
+    "francais": "Où vas-tu ?",
+    "audio": "phrase_401.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Úsókò, nàʼá.",
+    "francais": "Merci, maman.",
+    "audio": "phrase_402.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Bàʼ míí yaa.",
+    "francais": "Mon père est venu.",
+    "audio": "phrase_403.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Nàʼ wòò dɨ ligí.",
+    "francais": "Sa mère est à la maison.",
+    "audio": "phrase_404.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Waa vʉ fóó sààlɨ́.",
+    "francais": "Les enfants jouent sur la place.",
+    "audio": "phrase_405.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Dàn gbòò yaa ho ̧̀mí.",
+    "francais": "Mon ami est venu me voir.",
+    "audio": "phrase_406.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Lig vóó gboò̧ ̧̀.",
+    "francais": "Notre maison est grande.",
+    "audio": "phrase_407.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Díŋ wòò túḿ.",
+    "francais": "Sa paillote s'est écroulée.",
+    "audio": "phrase_408.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Ba lá hȩn ɓəə̀ ̀.",
+    "francais": "Mangeons aujourd'hui.",
+    "audio": "phrase_409.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Nan yo ̧́.",
+    "francais": "Le couscous est cuit.",
+    "audio": "phrase_410.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Goo̧m̧ kpòò vʉ.",
+    "francais": "Ils ont faim.",
+    "audio": "phrase_411.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Dòò wòò toò̧ ̧̀.",
+    "francais": "Son vin est bon.",
+    "audio": "phrase_412.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Mam kaʼ̧̀.",
+    "francais": "L'eau est froide.",
+    "audio": "phrase_413.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Saà̧m̧̀ wòò ʼmàŋ̀.",
+    "francais": "Son habit est neuf.",
+    "audio": "phrase_414.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Vaģ̀a ̧̀nag míí pɛĺɨ́.",
+    "francais": "Je n'ai pas de bracelet.",
+    "audio": "phrase_415.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Hoo̧ ̧kɔǵɔ.",
+    "francais": "Il est malade.",
+    "audio": "phrase_416.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Ndɔǵ wòò yʉd.",
+    "francais": "Sa plaie est guérie.",
+    "audio": "phrase_417.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Zoó̧ ̧́wòò dȩ\"ȩ ́.",
+    "francais": "Il est joyeux.",
+    "audio": "phrase_418.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Sȩḿ́ kɔǵɔ.",
+    "francais": "Il a honte.",
+    "audio": "phrase_419.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Baʼad wòò lɨd́.",
+    "francais": "Son travail est gâté.",
+    "audio": "phrase_420.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Mɔ ́kɔ ́hȩn?",
+    "francais": "Que fais-tu ?",
+    "audio": "phrase_421.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Tʉd́ yo ̧́.",
+    "francais": "Le mil est mûr.",
+    "audio": "phrase_422.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ndàà vʉ làà mammé.",
+    "francais": "Les vaches vont à l'eau.",
+    "audio": "phrase_423.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Mam lɨǵ ɓɔŋ́ ́ɓɔŋ́́.",
+    "francais": "L'eau coule sur des rochers.",
+    "audio": "phrase_424.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Gʉʉ gboò̧ ̧̀.",
+    "francais": "Une grande montagne.",
+    "audio": "phrase_425.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Kəə dàà zəʼ́ iiyà.",
+    "francais": "Le lion rugit.",
+    "audio": "phrase_426.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Zág màʼ ɓèè.",
+    "francais": "La panthère a attrapé une chèvre.",
+    "audio": "phrase_427.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Mí làà lum.",
+    "francais": "Je vais au marché.",
+    "audio": "phrase_428.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Vʉ yaa̧̧ poņ̀̀.",
+    "francais": "Ils traversent la Bénoué.",
+    "audio": "phrase_429.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Sɔǵ wòò təə̀ ̀.",
+    "francais": "Son prix est élevé.",
+    "audio": "phrase_430.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Mí ɓɛ ̀ɓòò.",
+    "francais": "Je prends un bon pour.",
+    "audio": "phrase_431.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà ɗàʼ moo.",
+    "francais": "Le chef a parlé.",
+    "audio": "phrase_432.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Nàà wòò ɓʉ̀ʉ ̀.",
+    "francais": "Ses richesses sont nombreuses.",
+    "audio": "phrase_433.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Tayɨɨ so\"̧̀o ̧kúḿ.",
+    "francais": "Dieu l'a oint (choisi).",
+    "audio": "phrase_434.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Vʉ pʉʼ́ gam.",
+    "francais": "Ils offrent un sacrifice.",
+    "audio": "phrase_435.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Doŋ̧̀ dɔǹné.",
+    "francais": "La circoncision a eu lieu.",
+    "audio": "phrase_436.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Tʉ̀g wòò kɔńnɔ.",
+    "francais": "Sa dot est payée.",
+    "audio": "phrase_437.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Moo wòò dʉʉ.",
+    "francais": "Sa parole est bonne.",
+    "audio": "phrase_438.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Gɛŋ̀ wòò zílí.",
+    "francais": "C'est un proverbe.",
+    "audio": "phrase_439.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Waa yȩ ̀zʉb.",
+    "francais": "Cet enfant est paresseux.",
+    "audio": "phrase_440.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Nán yȩ ̀kɛ ̀ʉ́.",
+    "francais": "Cet homme est rusé.",
+    "audio": "phrase_441.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Saà̧m̧̀ wòò dìì.",
+    "francais": "Son habit est noir.",
+    "audio": "phrase_442.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Lig vòò kíginá.",
+    "francais": "Leur maison est ronde.",
+    "audio": "phrase_443.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Yɨǵ pɛ sʉʼ́ʉ́.",
+    "francais": "La saison des pluies est arrivée.",
+    "audio": "phrase_444.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Gaag tú sʉʼ́ʉ́.",
+    "francais": "La saison sèche est arrivée.",
+    "audio": "phrase_445.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Vʉ dɨ nɔńɔ́.",
+    "francais": "Ils sont cinq.",
+    "audio": "phrase_446.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Dálà gúú.",
+    "francais": "Trente francs.",
+    "audio": "phrase_447.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Nɛńná mɔ ́kɔ ́?",
+    "francais": "Que fais-tu ?",
+    "audio": "phrase_448.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Waa vʉ làà tɛĺá?",
+    "francais": "Où vont les enfants ?",
+    "audio": "phrase_449.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Au secours! Mí waá̧ ̧́.",
+    "francais": "Au secours ! Je tombe.",
+    "audio": "phrase_450.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Vee aņ ligí.",
+    "francais": "Le feu brûle la maison.",
+    "audio": "phrase_451.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Dag gbòò bàà ví vʉ.",
+    "francais": "Ce sont nos amis.",
+    "audio": "phrase_452.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Mààg wòò yaa.",
+    "francais": "Son ennemi est venu.",
+    "audio": "phrase_453.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Dɛǹ̀ mòò.",
+    "francais": "Le tam-tam résonne.",
+    "audio": "phrase_454.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Vʉ nàà náb.",
+    "francais": "Ils dansent.",
+    "audio": "phrase_455.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Waa vʉ kúgu zaŋdè.",
+    "francais": "Les enfants apprennent à l'école.",
+    "audio": "phrase_456.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Wasaŋ̧́ ́vʉ fóó.",
+    "francais": "Les enfants jouent.",
+    "audio": "phrase_457.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nán gboò̧ ̧̀ dɨ ligí.",
+    "francais": "Le vieil homme est à la maison.",
+    "audio": "phrase_458.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nɔm wòò sʉʼ́ʉ́.",
+    "francais": "Il est mort.",
+    "audio": "phrase_459.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Kɛ ̀ɗug!",
+    "francais": "Cours !",
+    "audio": "phrase_460.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Ùd sʉʼ́ʉ́.",
+    "francais": "Il est couché.",
+    "audio": "phrase_461.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Naŋ tùù toŋ̧.",
+    "francais": "Le forgeron forge une houe.",
+    "audio": "phrase_462.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Tàʼ kpàà làà hoģ́.",
+    "francais": "Le chasseur va en brousse.",
+    "audio": "phrase_463.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Pag míí hàg.",
+    "francais": "Mon couteau est tranchant.",
+    "audio": "phrase_464.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Bə́g wòò gəy.",
+    "francais": "Sa hache est cassée.",
+    "audio": "phrase_465.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "ɗàg wòò hiʼ̧̀.",
+    "francais": "Sa calebasse est pleine.",
+    "audio": "phrase_466.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "Gbág ʼwoy.",
+    "francais": "La marmite est cassée.",
+    "audio": "phrase_467.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Nan yo ̧́.",
+    "francais": "Le couscous est cuit.",
+    "audio": "phrase_468.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Dəə̀ ̀nan.",
+    "francais": "Elle prépare le couscous.",
+    "audio": "phrase_469.wav"
+  },
+  {
+    "theme": "Coutumes",
+    "dii": "Sìg wayée dɨ taa̧ņɔ́.",
+    "francais": "Le chiffre tabou des hommes est trois.",
+    "audio": "phrase_470.wav"
+  },
+  {
+    "theme": "Coutumes",
+    "dii": "Hȩn yȩ ̀kɨb́.",
+    "francais": "Cette chose est tabou.",
+    "audio": "phrase_471.wav"
+  },
+  {
+    "theme": "Proverbes",
+    "dii": "Bàl ho ̧̀̀ vbíi wòò nèè o,̧́ ka yóʼ vàg má nɔ.",
+    "francais": "L'éléphant voit que son anus est large, donc il ose avaler des noix de palmier.",
+    "audio": "phrase_472.wav"
+  },
+  {
+    "theme": "Proverbes",
+    "dii": "Ba dɔg̀ pȩń́, kʉ̀ʉ ̀pɛd ba hààlɨ́.",
+    "francais": "Si on est respectueux, la perdrix vous tombera sur la poitrine.",
+    "audio": "phrase_473.wav"
+  },
+  {
+    "theme": "Contes",
+    "dii": "Bab̧̀aà̧m̧ kɛ ̀ʉ́.",
+    "francais": "Lièvre est rusé.",
+    "audio": "phrase_474.wav"
+  },
+  {
+    "theme": "Contes",
+    "dii": "Kpəəgəd́ màʼ hiņàà.",
+    "francais": "Tortue prend le chemin.",
+    "audio": "phrase_475.wav"
+  },
+  {
+    "theme": "Devinettes",
+    "dii": "Yaģ̀aỳ̧aģ́a ̧́! Gàlàm̀.",
+    "francais": "Devinette ! Réponse.",
+    "audio": "phrase_476.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Tàʼ kpàà màʼ pʉǵ.",
+    "francais": "Le chasseur a attrapé un animal.",
+    "audio": "phrase_477.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Làà hoģ́ kəə̧́ļ́ȩ́.",
+    "francais": "Il est allé chasser.",
+    "audio": "phrase_478.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Vʉ kɔd̀ mammè.",
+    "francais": "Ils pêchent.",
+    "audio": "phrase_479.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Zèʼ ɓʉ̀ʉ ̀.",
+    "francais": "Les poissons sont nombreux.",
+    "audio": "phrase_480.wav"
+  },
+  {
+    "theme": "Forge",
+    "dii": "Naŋ tùù sɨɨ́.",
+    "francais": "Le forgeron forge une flèche.",
+    "audio": "phrase_481.wav"
+  },
+  {
+    "theme": "Forge",
+    "dii": "Túg dɨ.",
+    "francais": "La forge est là.",
+    "audio": "phrase_482.wav"
+  },
+  {
+    "theme": "Poterie",
+    "dii": "Wakȩȩ́ ́yoò̧ ̧̀gbág.",
+    "francais": "La femme fabrique une marmite.",
+    "audio": "phrase_483.wav"
+  },
+  {
+    "theme": "Tissage",
+    "dii": "Wakȩȩ́ ́tȩȩ̀ ̀saà̧m̧̀.",
+    "francais": "La femme tisse un pagne.",
+    "audio": "phrase_484.wav"
+  },
+  {
+    "theme": "Vannerie",
+    "dii": "Vʉ tȩȩ̀ ̀ɓàà.",
+    "francais": "Ils tressent des paniers.",
+    "audio": "phrase_485.wav"
+  },
+  {
+    "theme": "Couture",
+    "dii": "Vʉ sà saà̧m̧̀.",
+    "francais": "Ils cousent des habits.",
+    "audio": "phrase_486.wav"
+  },
+  {
+    "theme": "Corderie",
+    "dii": "Vʉ kì zaŋ.",
+    "francais": "Ils tressent des cordes.",
+    "audio": "phrase_487.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Vʉ yoò̧ ̧̀lig.",
+    "francais": "Ils construisent une maison.",
+    "audio": "phrase_488.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Sɔg̀ lig.",
+    "francais": "Il crépi la maison.",
+    "audio": "phrase_489.wav"
+  },
+  {
+    "theme": "Calebasses",
+    "dii": "ɗàg wòò gəy.",
+    "francais": "Sa calebasse est cassée.",
+    "audio": "phrase_490.wav"
+  },
+  {
+    "theme": "Eau",
+    "dii": "Mam pɛĺɨ́.",
+    "francais": "Il n'y a pas d'eau.",
+    "audio": "phrase_491.wav"
+  },
+  {
+    "theme": "Feu",
+    "dii": "Vee káb.",
+    "francais": "Le feu s'allume.",
+    "audio": "phrase_492.wav"
+  },
+  {
+    "theme": "Vent",
+    "dii": "Sápéém gboò̧ ̧̀.",
+    "francais": "Un grand vent.",
+    "audio": "phrase_493.wav"
+  },
+  {
+    "theme": "Pluie",
+    "dii": "Mam naŋŋɔ́.",
+    "francais": "Il pleut.",
+    "audio": "phrase_494.wav"
+  },
+  {
+    "theme": "Soleil",
+    "dii": "Záģa ̧pì.",
+    "francais": "Le soleil est chaud.",
+    "audio": "phrase_495.wav"
+  },
+  {
+    "theme": "Lune",
+    "dii": "Sȩȩ tú.",
+    "francais": "La lune brille.",
+    "audio": "phrase_496.wav"
+  },
+  {
+    "theme": "Étoiles",
+    "dii": "Zoo waa ɓʉ̀ʉ ̀.",
+    "francais": "Les étoiles sont nombreuses.",
+    "audio": "phrase_497.wav"
+  },
+  {
+    "theme": "Ciel",
+    "dii": "Beʼ vií̧ ̧.",
+    "francais": "Le ciel est noir (nuageux).",
+    "audio": "phrase_498.wav"
+  },
+  {
+    "theme": "Montagne",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_499.wav"
+  },
+  {
+    "theme": "Rivière",
+    "dii": "Zìŋ ̀lɨǵ.",
+    "francais": "La rivière coule.",
+    "audio": "phrase_500.wav"
+  },
+
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Yaģ kaʼ̧̀am̧, mɔ ́lan sáʼáa?",
+    "francais": "Bonjour, as-tu bien passé la nuit ?",
+    "audio": "phrase_501.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Úsókò, gbanàà.",
+    "francais": "Merci, chef.",
+    "audio": "phrase_502.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Àn yée gboò̧ ̧̀.",
+    "francais": "Mon arrière-grand-père.",
+    "audio": "phrase_503.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Àʼá wòò nɔ.",
+    "francais": "C'est sa grand-mère.",
+    "audio": "phrase_504.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Paa̧ ̧míí yaa.",
+    "francais": "Mon oncle (frère de ma mère) est venu.",
+    "audio": "phrase_505.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Kísìǹ vóó gboò̧ ̧̀.",
+    "francais": "Notre cuisine est grande.",
+    "audio": "phrase_506.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Dəə mam wòò sú.",
+    "francais": "Son puits est profond.",
+    "audio": "phrase_507.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Kúḿ wòò pɛĺɨ́.",
+    "francais": "Il n'y a pas d'huile.",
+    "audio": "phrase_508.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Hʉʼ yo ̧́.",
+    "francais": "Les haricots sont cuits.",
+    "audio": "phrase_509.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Mgbaá̧ toò̧ ̧̀.",
+    "francais": "La bière de mil est bonne.",
+    "audio": "phrase_510.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Dòò vàg zɨg̀.",
+    "francais": "Le vin de palme est doux.",
+    "audio": "phrase_511.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Saà̧m̧̀ wòò dìì.",
+    "francais": "Son habit est noir.",
+    "audio": "phrase_512.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Fȩmee wòò pɛĺɨ́.",
+    "francais": "Il n'a pas de chapeau.",
+    "audio": "phrase_513.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Núʼ míí ndɔǵɔ.",
+    "francais": "J'ai mal aux dents.",
+    "audio": "phrase_514.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Zoó̧ ̧́wòò pɛ.",
+    "francais": "Il est calmé.",
+    "audio": "phrase_515.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Kɔɔ̀g̀ kɔǵɔ.",
+    "francais": "Il est en colère.",
+    "audio": "phrase_516.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Dʉ́ʉ ́kɔǵɔ mbàà náʼ.",
+    "francais": "Il a très peur.",
+    "audio": "phrase_517.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Baʼad wòò lɨd́.",
+    "francais": "Son travail est gâté.",
+    "audio": "phrase_518.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Waa vʉ fóó.",
+    "francais": "Les enfants jouent.",
+    "audio": "phrase_519.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Tʉd́ dii.",
+    "francais": "Le mil donne beaucoup.",
+    "audio": "phrase_520.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ɓèè vʉ ɓʉ̀ʉ ̀.",
+    "francais": "Les chèvres sont nombreuses.",
+    "audio": "phrase_521.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Hoḑ́ dùg.",
+    "francais": "L'herbe pousse.",
+    "audio": "phrase_522.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_523.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Mbùù səŋ́ ́nɛŋ́́.",
+    "francais": "L'hyène croque des os.",
+    "audio": "phrase_524.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Bɨɨg dɨ hiņààlɨ́.",
+    "francais": "Un serpent est sur le chemin.",
+    "audio": "phrase_525.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Mí làà kaalɨ́.",
+    "francais": "Je vais au village.",
+    "audio": "phrase_526.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Vʉ yaa̧̧ mam.",
+    "francais": "Ils traversent l'eau.",
+    "audio": "phrase_527.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Mí fȩȩ̀ sɨɨdè.",
+    "francais": "J'accepte l'argent.",
+    "audio": "phrase_528.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Sɔǵ wòò təə̀ ̀.",
+    "francais": "Son prix est élevé.",
+    "audio": "phrase_529.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà kaḿ̧́.",
+    "francais": "Le chef est assis (en fonction).",
+    "audio": "phrase_530.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Nàà wòò ɓʉ̀ʉ ̀.",
+    "francais": "Ses richesses sont nombreuses.",
+    "audio": "phrase_531.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Tayɨɨ too̧ḑ ba ví.",
+    "francais": "Dieu nous aime.",
+    "audio": "phrase_532.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Vʉ pʉʼ́ gam.",
+    "francais": "Ils offrent un sacrifice.",
+    "audio": "phrase_533.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Doŋ̧̀ dɔǹné.",
+    "francais": "La circoncision a eu lieu.",
+    "audio": "phrase_534.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Tʉ̀g kɔńnɔ.",
+    "francais": "Il a payé la dot.",
+    "audio": "phrase_535.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Moo wòò dʉʉ.",
+    "francais": "Sa parole est bonne.",
+    "audio": "phrase_536.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Gɛŋ̀ zílí.",
+    "francais": "C'est un proverbe.",
+    "audio": "phrase_537.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Waa yȩ ̀zʉb.",
+    "francais": "Cet enfant est paresseux.",
+    "audio": "phrase_538.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Nán yȩ ̀kɛ ̀ʉ́.",
+    "francais": "Cet homme est rusé.",
+    "audio": "phrase_539.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Saà̧m̧̀ wòò hèè.",
+    "francais": "Son habit est blanc.",
+    "audio": "phrase_540.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Lig vòò kíginá.",
+    "francais": "Leur maison est ronde.",
+    "audio": "phrase_541.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Yɨǵ pɛ sʉʼ́ʉ́.",
+    "francais": "La saison des pluies est arrivée.",
+    "audio": "phrase_542.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Gaag pɛ sʉʼ́ʉ́.",
+    "francais": "La saison sèche est arrivée.",
+    "audio": "phrase_543.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Vʉ dɨ nɔńɔ́.",
+    "francais": "Ils sont cinq.",
+    "audio": "phrase_544.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Dálà gúú.",
+    "francais": "Trente francs.",
+    "audio": "phrase_545.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Nɛńná mɔ ́kɔ ́?",
+    "francais": "Que fais-tu ?",
+    "audio": "phrase_546.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Waa vʉ làà tɛĺá?",
+    "francais": "Où vont les enfants ?",
+    "audio": "phrase_547.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Au secours! Mí màʼ.",
+    "francais": "Au secours ! Attrape-moi.",
+    "audio": "phrase_548.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Vee aņ ligí.",
+    "francais": "Le feu brûle la maison.",
+    "audio": "phrase_549.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Dag gbòò bàà ví vʉ.",
+    "francais": "Ce sont nos amis.",
+    "audio": "phrase_550.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Mààg wòò yaa.",
+    "francais": "Son ennemi est venu.",
+    "audio": "phrase_551.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Dɛǹ̀ mòò.",
+    "francais": "Le tam-tam résonne.",
+    "audio": "phrase_552.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Vʉ nàà náb.",
+    "francais": "Ils dansent.",
+    "audio": "phrase_553.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Waa vʉ kúgu zaŋdè.",
+    "francais": "Les enfants apprennent à l'école.",
+    "audio": "phrase_554.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Wasaŋ̧́ ́vʉ fóó.",
+    "francais": "Les enfants jouent.",
+    "audio": "phrase_555.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nán gboò̧ ̧̀ dɨ ligí.",
+    "francais": "Le vieil homme est à la maison.",
+    "audio": "phrase_556.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nɔm wòò sʉʼ́ʉ́.",
+    "francais": "Il est mort.",
+    "audio": "phrase_557.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Kɛ ̀ɗug!",
+    "francais": "Cours !",
+    "audio": "phrase_558.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Ùd sʉʼ́ʉ́.",
+    "francais": "Il est couché.",
+    "audio": "phrase_559.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Naŋ tùù toŋ̧.",
+    "francais": "Le forgeron forge une houe.",
+    "audio": "phrase_560.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Tàʼ kpàà làà hoģ́.",
+    "francais": "Le chasseur va en brousse.",
+    "audio": "phrase_561.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Pag míí hàg.",
+    "francais": "Mon couteau est tranchant.",
+    "audio": "phrase_562.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Bə́g wòò gəy.",
+    "francais": "Sa hache est cassée.",
+    "audio": "phrase_563.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "ɗàg wòò hiʼ̧̀.",
+    "francais": "Sa calebasse est pleine.",
+    "audio": "phrase_564.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "Gbág ʼwoy.",
+    "francais": "La marmite est cassée.",
+    "audio": "phrase_565.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Nan yo ̧́.",
+    "francais": "Le couscous est cuit.",
+    "audio": "phrase_566.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Dəə̀ ̀nan.",
+    "francais": "Elle prépare le couscous.",
+    "audio": "phrase_567.wav"
+  },
+  {
+    "theme": "Coutumes",
+    "dii": "Sìg wayée dɨ taa̧ņɔ́.",
+    "francais": "Le chiffre tabou des hommes est trois.",
+    "audio": "phrase_568.wav"
+  },
+  {
+    "theme": "Coutumes",
+    "dii": "Hȩn yȩ ̀kɨb́.",
+    "francais": "Cette chose est tabou.",
+    "audio": "phrase_569.wav"
+  },
+  {
+    "theme": "Proverbes",
+    "dii": "Bàl yóʼ vàg.",
+    "francais": "L'éléphant avale le palmier (proverbe).",
+    "audio": "phrase_570.wav"
+  },
+  {
+    "theme": "Proverbes",
+    "dii": "Ba dɔg̀ pȩń́, kʉ̀ʉ ̀pɛd ba hààlɨ́.",
+    "francais": "Si on est respectueux, la perdrix vous tombera sur la poitrine.",
+    "audio": "phrase_571.wav"
+  },
+  {
+    "theme": "Contes",
+    "dii": "Bab̧̀aà̧m̧ kɛ ̀ʉ́.",
+    "francais": "Lièvre est rusé.",
+    "audio": "phrase_572.wav"
+  },
+  {
+    "theme": "Contes",
+    "dii": "Kpəəgəd́ màʼ hiņàà.",
+    "francais": "Tortue prend le chemin.",
+    "audio": "phrase_573.wav"
+  },
+  {
+    "theme": "Devinettes",
+    "dii": "Yaģ̀aỳ̧aģ́a ̧́! Gàlàm̀.",
+    "francais": "Devinette ! Réponse.",
+    "audio": "phrase_574.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Tàʼ kpàà màʼ pʉǵ.",
+    "francais": "Le chasseur a attrapé un animal.",
+    "audio": "phrase_575.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Làà hoģ́ kəə̧́ļ́ȩ́.",
+    "francais": "Il est allé chasser.",
+    "audio": "phrase_576.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Vʉ kɔd̀ mammè.",
+    "francais": "Ils pêchent.",
+    "audio": "phrase_577.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Zèʼ ɓʉ̀ʉ ̀.",
+    "francais": "Les poissons sont nombreux.",
+    "audio": "phrase_578.wav"
+  },
+  {
+    "theme": "Forge",
+    "dii": "Naŋ tùù sɨɨ́.",
+    "francais": "Le forgeron forge une flèche.",
+    "audio": "phrase_579.wav"
+  },
+  {
+    "theme": "Forge",
+    "dii": "Túg dɨ.",
+    "francais": "La forge est là.",
+    "audio": "phrase_580.wav"
+  },
+  {
+    "theme": "Poterie",
+    "dii": "Wakȩȩ́ ́yoò̧ ̧̀gbág.",
+    "francais": "La femme fabrique une marmite.",
+    "audio": "phrase_581.wav"
+  },
+  {
+    "theme": "Tissage",
+    "dii": "Wakȩȩ́ ́tȩȩ̀ ̀saà̧m̧̀.",
+    "francais": "La femme tisse un pagne.",
+    "audio": "phrase_582.wav"
+  },
+  {
+    "theme": "Vannerie",
+    "dii": "Vʉ tȩȩ̀ ̀ɓàà.",
+    "francais": "Ils tressent des paniers.",
+    "audio": "phrase_583.wav"
+  },
+  {
+    "theme": "Couture",
+    "dii": "Vʉ sà saà̧m̧̀.",
+    "francais": "Ils cousent des habits.",
+    "audio": "phrase_584.wav"
+  },
+  {
+    "theme": "Corderie",
+    "dii": "Vʉ kì zaŋ.",
+    "francais": "Ils tressent des cordes.",
+    "audio": "phrase_585.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Vʉ yoò̧ ̧̀lig.",
+    "francais": "Ils construisent une maison.",
+    "audio": "phrase_586.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Sɔg̀ lig.",
+    "francais": "Il crépi la maison.",
+    "audio": "phrase_587.wav"
+  },
+  {
+    "theme": "Calebasses",
+    "dii": "ɗàg wòò gəy.",
+    "francais": "Sa calebasse est cassée.",
+    "audio": "phrase_588.wav"
+  },
+  {
+    "theme": "Eau",
+    "dii": "Mam pɛĺɨ́.",
+    "francais": "Il n'y a pas d'eau.",
+    "audio": "phrase_589.wav"
+  },
+  {
+    "theme": "Feu",
+    "dii": "Vee káb.",
+    "francais": "Le feu s'allume.",
+    "audio": "phrase_590.wav"
+  },
+  {
+    "theme": "Vent",
+    "dii": "Sápéém gboò̧ ̧̀.",
+    "francais": "Un grand vent.",
+    "audio": "phrase_591.wav"
+  },
+  {
+    "theme": "Pluie",
+    "dii": "Mam naŋŋɔ́.",
+    "francais": "Il pleut.",
+    "audio": "phrase_592.wav"
+  },
+  {
+    "theme": "Soleil",
+    "dii": "Záģa ̧pì.",
+    "francais": "Le soleil est chaud.",
+    "audio": "phrase_593.wav"
+  },
+  {
+    "theme": "Lune",
+    "dii": "Sȩȩ tú.",
+    "francais": "La lune brille.",
+    "audio": "phrase_594.wav"
+  },
+  {
+    "theme": "Étoiles",
+    "dii": "Zoo waa ɓʉ̀ʉ ̀.",
+    "francais": "Les étoiles sont nombreuses.",
+    "audio": "phrase_595.wav"
+  },
+  {
+    "theme": "Ciel",
+    "dii": "Beʼ vií̧ ̧.",
+    "francais": "Le ciel est noir (nuageux).",
+    "audio": "phrase_596.wav"
+  },
+  {
+    "theme": "Montagne",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_597.wav"
+  },
+  {
+    "theme": "Rivière",
+    "dii": "Zìŋ ̀lɨǵ.",
+    "francais": "La rivière coule.",
+    "audio": "phrase_598.wav"
+  },
+  {
+    "theme": "Forêt",
+    "dii": "Kɔd̀ gboò̧ ̧̀.",
+    "francais": "Une grande forêt.",
+    "audio": "phrase_599.wav"
+  },
+  {
+    "theme": "Brousse",
+    "dii": "Hoḑ́ aņ.",
+    "francais": "La brousse brûle.",
+    "audio": "phrase_600.wav"
+  },
+  
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Yaģ kaʼ̧̀am̧ tú pəʼ̧̀.",
+    "francais": "Le matin se lève tôt.",
+    "audio": "phrase_601.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Úsókò, wakȩȩ́.",
+    "francais": "Merci, madame.",
+    "audio": "phrase_602.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Bàʼá míí làà kaalɨ́.",
+    "francais": "Mon père va au village.",
+    "audio": "phrase_603.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Nàʼá wòò dəə̀ ̀nan.",
+    "francais": "Sa mère prépare le couscous.",
+    "audio": "phrase_604.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Waa wòò kaŋ̧́́.",
+    "francais": "Son enfant pleure.",
+    "audio": "phrase_605.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Aa̧ ̧waa hiʼ̧̀ kan tʉd́.",
+    "francais": "Le petit grenier est plein de mil.",
+    "audio": "phrase_606.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Nàʼàm kəə̀ sʉʼ́ʉ́.",
+    "francais": "La cour est balayée.",
+    "audio": "phrase_607.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Tʉd́ bà babbɨ́.",
+    "francais": "Le mil est planté au champ.",
+    "audio": "phrase_608.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "À̧am̧̀ zàg hágá.",
+    "francais": "Les arachides rampent par terre.",
+    "audio": "phrase_609.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Dòò wòò kííwʉ.",
+    "francais": "Son vin l'a enivré.",
+    "audio": "phrase_610.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Mam təg̀əd ɗàg.",
+    "francais": "L'eau remplit la calebasse goutte à goutte.",
+    "audio": "phrase_611.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Saà̧m̧̀ wòò tȩȩ̀ ̀.",
+    "francais": "Son habit est tissé.",
+    "audio": "phrase_612.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Zaŋ wòò gín.",
+    "francais": "Sa corde est nouée.",
+    "audio": "phrase_613.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Hoo̧ ̧wòò kaʼ̧̀.",
+    "francais": "Sa maladie s'est calmée.",
+    "audio": "phrase_614.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Zoó̧ ̧́wòò nàm.",
+    "francais": "Il est inquiet.",
+    "audio": "phrase_615.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Vʉ bɛɛ́ĺ nàʼà.",
+    "francais": "Ils sont très heureux.",
+    "audio": "phrase_616.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Hò̧gom̧̀ kɔǵɔ nàʼà.",
+    "francais": "Il est très triste.",
+    "audio": "phrase_617.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Baʼad wòò ʼwáa.",
+    "francais": "Son travail est fini.",
+    "audio": "phrase_618.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Lúú gúba!",
+    "francais": "Lève-toi !",
+    "audio": "phrase_619.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Bà dʉb babbɨ́.",
+    "francais": "Il plante des ignames au champ.",
+    "audio": "phrase_620.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ndàà vʉ làà mammé.",
+    "francais": "Les vaches vont à l'eau.",
+    "audio": "phrase_621.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Mam zʉ̀ʉ ̀.",
+    "francais": "L'eau est haute (inondation).",
+    "audio": "phrase_622.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Záģa ̧ɨg.",
+    "francais": "Le soleil baisse.",
+    "audio": "phrase_623.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Zág gbɔ ̀ɓèè.",
+    "francais": "La panthère a attaqué une chèvre.",
+    "audio": "phrase_624.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Bɨɨg nɔŋ̀ ̀nán.",
+    "francais": "Le serpent a mordu un homme.",
+    "audio": "phrase_625.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Mí làà kɔd̀dɨ́.",
+    "francais": "Je vais dans la forêt.",
+    "audio": "phrase_626.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Vʉ yaa̧̧ hiņàà.",
+    "francais": "Ils traversent la route.",
+    "audio": "phrase_627.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Mí fȩȩ̀ ndàà.",
+    "francais": "J'achète un boeuf.",
+    "audio": "phrase_628.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Là gí aà̧m̧̀.",
+    "francais": "Il vend des arachides.",
+    "audio": "phrase_629.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà vʉ sʉg̀.",
+    "francais": "Les chefs se réunissent.",
+    "audio": "phrase_630.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Vʉ sʉʉ́ lámbà.",
+    "francais": "Ils perçoivent l'impôt.",
+    "audio": "phrase_631.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Tayɨɨ kɔ ́ba ví.",
+    "francais": "Dieu prend soin de nous.",
+    "audio": "phrase_632.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Yigid wòò sʉd́.",
+    "francais": "Son âme s'est envolée.",
+    "audio": "phrase_633.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Doŋ̧̀ dɔ ́sʉʼ́ʉ́.",
+    "francais": "La circoncision a commencé.",
+    "audio": "phrase_634.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Tʉ̀g wòò ɓʉ̀ʉ ̀.",
+    "francais": "Sa dot est importante.",
+    "audio": "phrase_635.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Moo wòò kii.",
+    "francais": "Sa parole se répand.",
+    "audio": "phrase_636.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Gɛŋ̀ yȩ ̀dʉʉ.",
+    "francais": "Ce proverbe est bon.",
+    "audio": "phrase_637.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Zʉb kɔ ́vʉ.",
+    "francais": "Ils sont paresseux.",
+    "audio": "phrase_638.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Nán yȩ ̀kɛ ̀.",
+    "francais": "Cet homme est rusé.",
+    "audio": "phrase_639.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Saà̧m̧̀ wòò hèè.",
+    "francais": "Son habit est blanc.",
+    "audio": "phrase_640.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Lig vòò kíginá.",
+    "francais": "Leur maison est ronde.",
+    "audio": "phrase_641.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Yɨǵ yɨǵ.",
+    "francais": "Pendant toute la saison des pluies.",
+    "audio": "phrase_642.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Gaag tú.",
+    "francais": "La saison sèche commence.",
+    "audio": "phrase_643.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Waa dágá wòò.",
+    "francais": "Son fils unique.",
+    "audio": "phrase_644.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Vʉ dɨ idʉ́.",
+    "francais": "Ils sont deux.",
+    "audio": "phrase_645.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Nɛńná mɔ ́kɔ ́?",
+    "francais": "Que fais-tu ?",
+    "audio": "phrase_646.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Bà mɔń làà tɛĺá?",
+    "francais": "Où étais-tu ?",
+    "audio": "phrase_647.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Au secours! Bɨɨg dɨ!",
+    "francais": "Au secours ! Un serpent !",
+    "audio": "phrase_648.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Vee aņ!",
+    "francais": "Le feu brûle !",
+    "audio": "phrase_649.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Dag gbòò bàà vʉ yaa.",
+    "francais": "Leurs amis sont venus.",
+    "audio": "phrase_650.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Mààg wòò pɛĺɨ́.",
+    "francais": "Il n'a pas d'ennemi.",
+    "audio": "phrase_651.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Dɛǹ̀ mòò mbàà náʼ.",
+    "francais": "Le tam-tam résonne fort.",
+    "audio": "phrase_652.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Náb pɛ sʉʼ́ʉ́.",
+    "francais": "La danse a commencé.",
+    "audio": "phrase_653.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Waa vʉ kúgu bíńda.",
+    "francais": "Les enfants apprennent à écrire.",
+    "audio": "phrase_654.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Wasaŋ̧́ ́vʉ fóó sààlɨ́.",
+    "francais": "Les enfants jouent sur la place.",
+    "audio": "phrase_655.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Gboò̧ņ̀àà dɨ ligí.",
+    "francais": "Le vieillard est à la maison.",
+    "audio": "phrase_656.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nɔm wòò sʉʼ́ʉ́.",
+    "francais": "Il est mort.",
+    "audio": "phrase_657.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Vʉ kɛ ̀ɗug.",
+    "francais": "Ils courent.",
+    "audio": "phrase_658.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Ùd kan kȩȩ́.",
+    "francais": "Il couche avec sa femme.",
+    "audio": "phrase_659.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Naŋ dɨ túgí.",
+    "francais": "Le forgeron est à la forge.",
+    "audio": "phrase_660.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Tàʼ kpàà màʼ pʉǵ.",
+    "francais": "Le chasseur a attrapé du gibier.",
+    "audio": "phrase_661.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Pag wòò mbɨʼɨ.",
+    "francais": "Son couteau est émoussé.",
+    "audio": "phrase_662.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Bə́g wòò gəy.",
+    "francais": "Sa hache est cassée.",
+    "audio": "phrase_663.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "ɗàg wòò ʼwoy.",
+    "francais": "Sa calebasse est cassée.",
+    "audio": "phrase_664.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "Gbág hiʼ̧̀ kan nan.",
+    "francais": "La marmite est pleine de couscous.",
+    "audio": "phrase_665.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Wiʼ yo ̧́.",
+    "francais": "La sauce est cuite.",
+    "audio": "phrase_666.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Dəə̀ ̀dʉb.",
+    "francais": "Elle cuit des ignames.",
+    "audio": "phrase_667.wav"
+  },
+  {
+    "theme": "Coutumes",
+    "dii": "Sìg wakȩȩ́ dɨ ndadʉ́.",
+    "francais": "Le chiffre tabou des femmes est quatre.",
+    "audio": "phrase_668.wav"
+  },
+  {
+    "theme": "Proverbes",
+    "dii": "Bàl yóʼ vàg.",
+    "francais": "L'éléphant avale le palmier (proverbe).",
+    "audio": "phrase_669.wav"
+  },
+  {
+    "theme": "Contes",
+    "dii": "Mbùù səŋ́ ́nɛŋ́́.",
+    "francais": "L'hyène croque les os (dans le conte).",
+    "audio": "phrase_670.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Tàʼ kpàà kɨ kìì la\"ɨ́.",
+    "francais": "Le chasseur se cache derrière l'arbre.",
+    "audio": "phrase_671.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Vʉ kɔd̀ zèʼ kan nɔɔ.",
+    "francais": "Ils pêchent avec du poison.",
+    "audio": "phrase_672.wav"
+  },
+  {
+    "theme": "Forge",
+    "dii": "Naŋ tùù táa.",
+    "francais": "Le forgeron forge une lance.",
+    "audio": "phrase_673.wav"
+  },
+  {
+    "theme": "Poterie",
+    "dii": "Wakȩȩ́ ́yoò̧ ̧̀gbág kan hád.",
+    "francais": "La femme fabrique une marmite en terre.",
+    "audio": "phrase_674.wav"
+  },
+  {
+    "theme": "Tissage",
+    "dii": "Wakȩȩ́ ́tȩȩ̀ ̀saà̧m̧̀ kan sùgud.",
+    "francais": "La femme tisse un pagne en coton.",
+    "audio": "phrase_675.wav"
+  },
+  {
+    "theme": "Vannerie",
+    "dii": "Vʉ tȩȩ̀ ̀ɓàà kan hoḑ́.",
+    "francais": "Ils tressent des paniers avec de l'herbe.",
+    "audio": "phrase_676.wav"
+  },
+  {
+    "theme": "Couture",
+    "dii": "Wakȩȩ́ ́sà saà̧m̧̀ kan baʼtàà.",
+    "francais": "La femme coud un habit avec une aiguille.",
+    "audio": "phrase_677.wav"
+  },
+  {
+    "theme": "Corderie",
+    "dii": "Vʉ kì zaŋ kan hoḑ́.",
+    "francais": "Ils tressent une corde avec de l'herbe.",
+    "audio": "phrase_678.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Vʉ yoò̧ ̧̀lig kan hád.",
+    "francais": "Ils construisent une maison en terre.",
+    "audio": "phrase_679.wav"
+  },
+  {
+    "theme": "Eau",
+    "dii": "Mam dəə.",
+    "francais": "L'eau du puits.",
+    "audio": "phrase_680.wav"
+  },
+  {
+    "theme": "Feu",
+    "dii": "Vee túg.",
+    "francais": "Le feu de la forge.",
+    "audio": "phrase_681.wav"
+  },
+  {
+    "theme": "Vent",
+    "dii": "Sápéém kpà wiʼ.",
+    "francais": "Le vent a renversé les légumes.",
+    "audio": "phrase_682.wav"
+  },
+  {
+    "theme": "Pluie",
+    "dii": "Mam hɛd́dʉ́.",
+    "francais": "Il bruine.",
+    "audio": "phrase_683.wav"
+  },
+  {
+    "theme": "Soleil",
+    "dii": "Záģa ̧dɔ ́.",
+    "francais": "Le soleil se couche.",
+    "audio": "phrase_684.wav"
+  },
+  {
+    "theme": "Lune",
+    "dii": "Sȩȩ kɛ ̀ɗug.",
+    "francais": "Le mois passe vite.",
+    "audio": "phrase_685.wav"
+  },
+  {
+    "theme": "Étoiles",
+    "dii": "Zoo waa gáá.",
+    "francais": "Les étoiles brillent.",
+    "audio": "phrase_686.wav"
+  },
+  {
+    "theme": "Ciel",
+    "dii": "Beʼ tú kəĺəŋ́.",
+    "francais": "Le ciel est clair.",
+    "audio": "phrase_687.wav"
+  },
+  {
+    "theme": "Montagne",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_688.wav"
+  },
+  {
+    "theme": "Rivière",
+    "dii": "Zìŋ ̀zʉʉ.",
+    "francais": "La rivière déborde.",
+    "audio": "phrase_689.wav"
+  },
+  {
+    "theme": "Forêt",
+    "dii": "Kɔd̀ saá̧.",
+    "francais": "La forêt dense.",
+    "audio": "phrase_690.wav"
+  },
+  {
+    "theme": "Brousse",
+    "dii": "Hoḑ́ vàd.",
+    "francais": "La brousse est épaisse.",
+    "audio": "phrase_691.wav"
+  },
+  {
+    "theme": "Insectes",
+    "dii": "Nɔǹɔb́ vʉ toó̧ņ́ dùù.",
+    "francais": "Les fourmis marchent en file indienne.",
+    "audio": "phrase_692.wav"
+  },
+  {
+    "theme": "Insectes",
+    "dii": "Vam vʉ ɓʉ̀ʉ ̀.",
+    "francais": "Les mouches sont nombreuses.",
+    "audio": "phrase_693.wav"
+  },
+  {
+    "theme": "Oiseaux",
+    "dii": "Nɔǵ vʉ doy.",
+    "francais": "Les oiseaux se dispersent.",
+    "audio": "phrase_694.wav"
+  },
+  {
+    "theme": "Oiseaux",
+    "dii": "Nààg hiý̧ ndòẁwɨ́.",
+    "francais": "La pintade est prise au piège.",
+    "audio": "phrase_695.wav"
+  },
+  {
+    "theme": "Poissons",
+    "dii": "Zèʼ dȩȩ̀ ̀mam.",
+    "francais": "Le poisson nage.",
+    "audio": "phrase_696.wav"
+  },
+  {
+    "theme": "Arbres",
+    "dii": "Laʼ líid yo ̧́.",
+    "francais": "Le fruit de l'arbre est mûr.",
+    "audio": "phrase_697.wav"
+  },
+  {
+    "theme": "Plantes cultivées",
+    "dii": "Dʉb tíib.",
+    "francais": "Igname de première récolte.",
+    "audio": "phrase_698.wav"
+  },
+  {
+    "theme": "Cueillette",
+    "dii": "Hà haʼad.",
+    "francais": "Il cueille des feuilles.",
+    "audio": "phrase_699.wav"
+  },
+  {
+    "theme": "Champignons",
+    "dii": "Koņ́́ bɛ ̀.",
+    "francais": "Le champignon pousse.",
+    "audio": "phrase_700.wav"
+  },
+  
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Mɛǹ̀ nán.",
+    "francais": "Bonsoir (que la soirée soit bonne).",
+    "audio": "phrase_701.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Úsókò, wayée.",
+    "francais": "Merci, monsieur.",
+    "audio": "phrase_702.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Dàn saŋ̧́ ́yaa.",
+    "francais": "Mon frère cadet est venu.",
+    "audio": "phrase_703.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Dàà kȩȩ́ ́dɨ ligí.",
+    "francais": "Sa sœur est à la maison.",
+    "audio": "phrase_704.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Yaģníim tʉʼ́ sʉʼ́ʉ́.",
+    "francais": "La porte est fermée.",
+    "audio": "phrase_705.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Fɛǹɛɛ́tər̀ ̀kùu.",
+    "francais": "Ouvre la fenêtre.",
+    "audio": "phrase_706.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Zɔ̀ dòò.",
+    "francais": "Bois du vin.",
+    "audio": "phrase_707.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Kúḿ dig.",
+    "francais": "Huile de ricin.",
+    "audio": "phrase_708.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Mgbaá̧ toò̧ ̧̀.",
+    "francais": "La bière de mil est bonne.",
+    "audio": "phrase_709.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Bààsaņ́ kɔǵɔ ʉ́.",
+    "francais": "Il a bu de l'alcool.",
+    "audio": "phrase_710.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Saà̧m̧̀ wòò zúd.",
+    "francais": "Son habit a des franges.",
+    "audio": "phrase_711.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Vaģ̀a ̧̀nag míí.",
+    "francais": "Mon bracelet.",
+    "audio": "phrase_712.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Mìg wòò ndɔǵɔ.",
+    "francais": "Son nez lui fait mal.",
+    "audio": "phrase_713.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Doo wòò gəy.",
+    "francais": "Sa jambe est cassée.",
+    "audio": "phrase_714.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Kɔɔ̀g̀ kɔǵɔ nàʼà.",
+    "francais": "Il est très en colère.",
+    "audio": "phrase_715.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Zoó̧ ̧́wòò too̧ ̧.",
+    "francais": "Il est généreux.",
+    "audio": "phrase_716.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Baʼad zaga.",
+    "francais": "Travail d'incirconcis (difficile).",
+    "audio": "phrase_717.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Vʉ kɔ ́baʼad.",
+    "francais": "Ils travaillent.",
+    "audio": "phrase_718.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Bà tʉd́.",
+    "francais": "Il plante le mil.",
+    "audio": "phrase_719.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ndàà bàʼà.",
+    "francais": "Taureau.",
+    "audio": "phrase_720.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Hoḑ́ aņ.",
+    "francais": "L'herbe brûle.",
+    "audio": "phrase_721.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Gʉʉ dɨ.",
+    "francais": "La montagne est là.",
+    "audio": "phrase_722.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Bàl gboò̧ ̧̀.",
+    "francais": "Un grand éléphant.",
+    "audio": "phrase_723.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Kəə zəʼ́.",
+    "francais": "Le lion rugit.",
+    "audio": "phrase_724.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Mí làà hoģ́ó̧.",
+    "francais": "Je vais en brousse.",
+    "audio": "phrase_725.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Vʉ yaa̧̧ poņ̀̀.",
+    "francais": "Ils traversent la Bénoué.",
+    "audio": "phrase_726.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Mí fȩȩ̀ ɓèè.",
+    "francais": "J'achète une chèvre.",
+    "audio": "phrase_727.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Là gí tʉd́.",
+    "francais": "Il vend du mil.",
+    "audio": "phrase_728.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà vʉ sʉg̀.",
+    "francais": "Les chefs se réunissent.",
+    "audio": "phrase_729.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Nàà wòò pɛĺɨ́.",
+    "francais": "Il n'a pas de richesse.",
+    "audio": "phrase_730.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Tayɨɨ kɔ ́ba ví.",
+    "francais": "Dieu prend soin de nous.",
+    "audio": "phrase_731.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Vʉ pʉʼ́ gam.",
+    "francais": "Ils offrent un sacrifice.",
+    "audio": "phrase_732.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Doŋ̧̀ dɔ ́sʉʼ́ʉ́.",
+    "francais": "La circoncision a commencé.",
+    "audio": "phrase_733.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Tʉ̀g wòò ɓʉ̀ʉ ̀.",
+    "francais": "Sa dot est importante.",
+    "audio": "phrase_734.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Moo wòò dʉʉ.",
+    "francais": "Sa parole est bonne.",
+    "audio": "phrase_735.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Gɛŋ̀ yȩ ̀dʉʉ.",
+    "francais": "Ce proverbe est bon.",
+    "audio": "phrase_736.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Zʉb kɔ ́vʉ.",
+    "francais": "Ils sont paresseux.",
+    "audio": "phrase_737.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Nán yȩ ̀kɛ ̀.",
+    "francais": "Cet homme est rusé.",
+    "audio": "phrase_738.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Saà̧m̧̀ wòò hèè.",
+    "francais": "Son habit est blanc.",
+    "audio": "phrase_739.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Lig vòò kíginá.",
+    "francais": "Leur maison est ronde.",
+    "audio": "phrase_740.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Yɨǵ yɨǵ.",
+    "francais": "Pendant toute la saison des pluies.",
+    "audio": "phrase_741.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Gaag tú.",
+    "francais": "La saison sèche commence.",
+    "audio": "phrase_742.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Waa dágá wòò.",
+    "francais": "Son fils unique.",
+    "audio": "phrase_743.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Vʉ dɨ idʉ́.",
+    "francais": "Ils sont deux.",
+    "audio": "phrase_744.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Nɛńná mɔ ́kɔ ́?",
+    "francais": "Que fais-tu ?",
+    "audio": "phrase_745.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Bà mɔń làà tɛĺá?",
+    "francais": "Où étais-tu ?",
+    "audio": "phrase_746.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Au secours! Bɨɨg dɨ!",
+    "francais": "Au secours ! Un serpent !",
+    "audio": "phrase_747.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Vee aņ!",
+    "francais": "Le feu brûle !",
+    "audio": "phrase_748.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Dag gbòò bàà vʉ yaa.",
+    "francais": "Leurs amis sont venus.",
+    "audio": "phrase_749.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Mààg wòò pɛĺɨ́.",
+    "francais": "Il n'a pas d'ennemi.",
+    "audio": "phrase_750.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Dɛǹ̀ mòò mbàà náʼ.",
+    "francais": "Le tam-tam résonne fort.",
+    "audio": "phrase_751.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Náb pɛ sʉʼ́ʉ́.",
+    "francais": "La danse a commencé.",
+    "audio": "phrase_752.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Waa vʉ kúgu bíńda.",
+    "francais": "Les enfants apprennent à écrire.",
+    "audio": "phrase_753.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Wasaŋ̧́ ́vʉ fóó sààlɨ́.",
+    "francais": "Les enfants jouent sur la place.",
+    "audio": "phrase_754.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Gboò̧ņ̀àà dɨ ligí.",
+    "francais": "Le vieillard est à la maison.",
+    "audio": "phrase_755.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nɔm wòò sʉʼ́ʉ́.",
+    "francais": "Il est mort.",
+    "audio": "phrase_756.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Vʉ kɛ ̀ɗug.",
+    "francais": "Ils courent.",
+    "audio": "phrase_757.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Ùd kan kȩȩ́.",
+    "francais": "Il couche avec sa femme.",
+    "audio": "phrase_758.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Naŋ dɨ túgí.",
+    "francais": "Le forgeron est à la forge.",
+    "audio": "phrase_759.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Tàʼ kpàà màʼ pʉǵ.",
+    "francais": "Le chasseur a attrapé du gibier.",
+    "audio": "phrase_760.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Pag wòò mbɨʼɨ.",
+    "francais": "Son couteau est émoussé.",
+    "audio": "phrase_761.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Bə́g wòò gəy.",
+    "francais": "Sa hache est cassée.",
+    "audio": "phrase_762.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "ɗàg wòò ʼwoy.",
+    "francais": "Sa calebasse est cassée.",
+    "audio": "phrase_763.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "Gbág hiʼ̧̀ kan nan.",
+    "francais": "La marmite est pleine de couscous.",
+    "audio": "phrase_764.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Wiʼ yo ̧́.",
+    "francais": "La sauce est cuite.",
+    "audio": "phrase_765.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Dəə̀ ̀dʉb.",
+    "francais": "Elle cuit des ignames.",
+    "audio": "phrase_766.wav"
+  },
+  {
+    "theme": "Coutumes",
+    "dii": "Sìg wakȩȩ́ dɨ ndadʉ́.",
+    "francais": "Le chiffre tabou des femmes est quatre.",
+    "audio": "phrase_767.wav"
+  },
+  {
+    "theme": "Proverbes",
+    "dii": "Bàl yóʼ vàg.",
+    "francais": "L'éléphant avale le palmier (proverbe).",
+    "audio": "phrase_768.wav"
+  },
+  {
+    "theme": "Contes",
+    "dii": "Mbùù səŋ́ ́nɛŋ́́.",
+    "francais": "L'hyène croque les os (dans le conte).",
+    "audio": "phrase_769.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Tàʼ kpàà kɨ kìì la\"ɨ́.",
+    "francais": "Le chasseur se cache derrière l'arbre.",
+    "audio": "phrase_770.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Vʉ kɔd̀ zèʼ kan nɔɔ.",
+    "francais": "Ils pêchent avec du poison.",
+    "audio": "phrase_771.wav"
+  },
+  {
+    "theme": "Forge",
+    "dii": "Naŋ tùù táa.",
+    "francais": "Le forgeron forge une lance.",
+    "audio": "phrase_772.wav"
+  },
+  {
+    "theme": "Poterie",
+    "dii": "Wakȩȩ́ ́yoò̧ ̧̀gbág kan hád.",
+    "francais": "La femme fabrique une marmite en terre.",
+    "audio": "phrase_773.wav"
+  },
+  {
+    "theme": "Tissage",
+    "dii": "Wakȩȩ́ ́tȩȩ̀ ̀saà̧m̧̀ kan sùgud.",
+    "francais": "La femme tisse un pagne en coton.",
+    "audio": "phrase_774.wav"
+  },
+  {
+    "theme": "Vannerie",
+    "dii": "Vʉ tȩȩ̀ ̀ɓàà kan hoḑ́.",
+    "francais": "Ils tressent des paniers avec de l'herbe.",
+    "audio": "phrase_775.wav"
+  },
+  {
+    "theme": "Couture",
+    "dii": "Wakȩȩ́ ́sà saà̧m̧̀ kan baʼtàà.",
+    "francais": "La femme coud un habit avec une aiguille.",
+    "audio": "phrase_776.wav"
+  },
+  {
+    "theme": "Corderie",
+    "dii": "Vʉ kì zaŋ kan hoḑ́.",
+    "francais": "Ils tressent une corde avec de l'herbe.",
+    "audio": "phrase_777.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Vʉ yoò̧ ̧̀lig kan hád.",
+    "francais": "Ils construisent une maison en terre.",
+    "audio": "phrase_778.wav"
+  },
+  {
+    "theme": "Eau",
+    "dii": "Mam dəə.",
+    "francais": "L'eau du puits.",
+    "audio": "phrase_779.wav"
+  },
+  {
+    "theme": "Feu",
+    "dii": "Vee túg.",
+    "francais": "Le feu de la forge.",
+    "audio": "phrase_780.wav"
+  },
+  {
+    "theme": "Vent",
+    "dii": "Sápéém kpà wiʼ.",
+    "francais": "Le vent a renversé les légumes.",
+    "audio": "phrase_781.wav"
+  },
+  {
+    "theme": "Pluie",
+    "dii": "Mam hɛd́dʉ́.",
+    "francais": "Il bruine.",
+    "audio": "phrase_782.wav"
+  },
+  {
+    "theme": "Soleil",
+    "dii": "Záģa ̧dɔ ́.",
+    "francais": "Le soleil se couche.",
+    "audio": "phrase_783.wav"
+  },
+  {
+    "theme": "Lune",
+    "dii": "Sȩȩ kɛ ̀ɗug.",
+    "francais": "Le mois passe vite.",
+    "audio": "phrase_784.wav"
+  },
+  {
+    "theme": "Étoiles",
+    "dii": "Zoo waa gáá.",
+    "francais": "Les étoiles brillent.",
+    "audio": "phrase_785.wav"
+  },
+  {
+    "theme": "Ciel",
+    "dii": "Beʼ tú kəĺəŋ́.",
+    "francais": "Le ciel est clair.",
+    "audio": "phrase_786.wav"
+  },
+  {
+    "theme": "Montagne",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_787.wav"
+  },
+  {
+    "theme": "Rivière",
+    "dii": "Zìŋ ̀zʉʉ.",
+    "francais": "La rivière déborde.",
+    "audio": "phrase_788.wav"
+  },
+  {
+    "theme": "Forêt",
+    "dii": "Kɔd̀ saá̧.",
+    "francais": "La forêt dense.",
+    "audio": "phrase_789.wav"
+  },
+  {
+    "theme": "Brousse",
+    "dii": "Hoḑ́ vàd.",
+    "francais": "La brousse est épaisse.",
+    "audio": "phrase_790.wav"
+  },
+  {
+    "theme": "Insectes",
+    "dii": "Nɔǹɔb́ vʉ toó̧ņ́ dùù.",
+    "francais": "Les fourmis marchent en file indienne.",
+    "audio": "phrase_791.wav"
+  },
+  {
+    "theme": "Insectes",
+    "dii": "Vam vʉ ɓʉ̀ʉ ̀.",
+    "francais": "Les mouches sont nombreuses.",
+    "audio": "phrase_792.wav"
+  },
+  {
+    "theme": "Oiseaux",
+    "dii": "Nɔǵ vʉ doy.",
+    "francais": "Les oiseaux se dispersent.",
+    "audio": "phrase_793.wav"
+  },
+  {
+    "theme": "Oiseaux",
+    "dii": "Nààg hiý̧ ndòẁwɨ́.",
+    "francais": "La pintade est prise au piège.",
+    "audio": "phrase_794.wav"
+  },
+  {
+    "theme": "Poissons",
+    "dii": "Zèʼ dȩȩ̀ ̀mam.",
+    "francais": "Le poisson nage.",
+    "audio": "phrase_795.wav"
+  },
+  {
+    "theme": "Arbres",
+    "dii": "Laʼ líid yo ̧́.",
+    "francais": "Le fruit de l'arbre est mûr.",
+    "audio": "phrase_796.wav"
+  },
+  {
+    "theme": "Plantes cultivées",
+    "dii": "Dʉb tíib.",
+    "francais": "Igname de première récolte.",
+    "audio": "phrase_797.wav"
+  },
+  {
+    "theme": "Cueillette",
+    "dii": "Hà haʼad.",
+    "francais": "Il cueille des feuilles.",
+    "audio": "phrase_798.wav"
+  },
+  {
+    "theme": "Champignons",
+    "dii": "Koņ́́ bɛ ̀.",
+    "francais": "Le champignon pousse.",
+    "audio": "phrase_799.wav"
+  },
+  {
+    "theme": "Calebasses",
+    "dii": "ɗàg gaag.",
+    "francais": "Calebasse de saison sèche.",
+    "audio": "phrase_800.wav"
+  },
+  
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Yaģ kaʼ̧̀am̧, mɔ ́lan sáʼáa?",
+    "francais": "Bonjour, as-tu bien passé la nuit ?",
+    "audio": "phrase_801.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Úsókò, gbanàà.",
+    "francais": "Merci, chef.",
+    "audio": "phrase_802.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Paa̧ ̧míí yaa.",
+    "francais": "Mon oncle (frère de ma mère) est venu.",
+    "audio": "phrase_803.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Tɔg̀ɔ ̀faa̧ wòò dɨ ligí.",
+    "francais": "Sa tante paternelle est à la maison.",
+    "audio": "phrase_804.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Díŋ wòò túḿ.",
+    "francais": "Sa paillote s'est écroulée.",
+    "audio": "phrase_805.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Kísìǹ vóó gboò̧ ̧̀.",
+    "francais": "Notre cuisine est grande.",
+    "audio": "phrase_806.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Goo̧m̧ kpòò vʉ.",
+    "francais": "Ils ont faim.",
+    "audio": "phrase_807.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Kúḿ wòò pɛĺɨ́.",
+    "francais": "Il n'y a pas d'huile.",
+    "audio": "phrase_808.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Dòò vàg toò̧ ̧̀.",
+    "francais": "Le vin de palme est bon.",
+    "audio": "phrase_809.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Mgbaá̧ zɨg̀.",
+    "francais": "La bière de mil est douce.",
+    "audio": "phrase_810.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Saà̧m̧̀ wòò vɛd́.",
+    "francais": "Son habit est déchiré.",
+    "audio": "phrase_811.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Zaŋ wòò gəy.",
+    "francais": "Sa corde est cassée.",
+    "audio": "phrase_812.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Ndɔǵ wòò yʉd.",
+    "francais": "Sa plaie est guérie.",
+    "audio": "phrase_813.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Núʼ míí ndɔǵɔ.",
+    "francais": "J'ai mal aux dents.",
+    "audio": "phrase_814.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Vʉ bɛɛ́ĺ nàʼà.",
+    "francais": "Ils sont très heureux.",
+    "audio": "phrase_815.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Dʉ́ʉ ́kɔǵɔ mbàà náʼ.",
+    "francais": "Il a très peur.",
+    "audio": "phrase_816.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Baʼad wòò ʼwáa.",
+    "francais": "Son travail est fini.",
+    "audio": "phrase_817.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Waa vʉ fóó.",
+    "francais": "Les enfants jouent.",
+    "audio": "phrase_818.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ɓèè vʉ ɓʉ̀ʉ ̀.",
+    "francais": "Les chèvres sont nombreuses.",
+    "audio": "phrase_819.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Tʉd́ yo ̧́.",
+    "francais": "Le mil est mûr.",
+    "audio": "phrase_820.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Hoḑ́ dùg.",
+    "francais": "L'herbe pousse.",
+    "audio": "phrase_821.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_822.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Mbùù kaŋ̧́́ vìd.",
+    "francais": "L'hyène crie la nuit.",
+    "audio": "phrase_823.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Bɨɨg dɨ hiņààlɨ́.",
+    "francais": "Un serpent est sur le chemin.",
+    "audio": "phrase_824.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Mí làà kaalɨ́.",
+    "francais": "Je vais au village.",
+    "audio": "phrase_825.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Vʉ yaa̧̧ mam.",
+    "francais": "Ils traversent l'eau.",
+    "audio": "phrase_826.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Mí fȩȩ̀ ndàà.",
+    "francais": "J'achète un boeuf.",
+    "audio": "phrase_827.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Sɔǵ wòò təə̀ ̀.",
+    "francais": "Son prix est élevé.",
+    "audio": "phrase_828.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà kaḿ̧́.",
+    "francais": "Le chef est assis (en fonction).",
+    "audio": "phrase_829.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Nàà wòò ɓʉ̀ʉ ̀.",
+    "francais": "Ses richesses sont nombreuses.",
+    "audio": "phrase_830.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Tayɨɨ too̧ḑ ba ví.",
+    "francais": "Dieu nous aime.",
+    "audio": "phrase_831.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Vʉ pʉʼ́ gam.",
+    "francais": "Ils offrent un sacrifice.",
+    "audio": "phrase_832.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Doŋ̧̀ dɔǹné.",
+    "francais": "La circoncision a eu lieu.",
+    "audio": "phrase_833.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Tʉ̀g kɔńnɔ.",
+    "francais": "Il a payé la dot.",
+    "audio": "phrase_834.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Moo wòò dʉʉ.",
+    "francais": "Sa parole est bonne.",
+    "audio": "phrase_835.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Gɛŋ̀ zílí.",
+    "francais": "C'est un proverbe.",
+    "audio": "phrase_836.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Waa yȩ ̀zʉb.",
+    "francais": "Cet enfant est paresseux.",
+    "audio": "phrase_837.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Nán yȩ ̀kɛ ̀ʉ́.",
+    "francais": "Cet homme est rusé.",
+    "audio": "phrase_838.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Saà̧m̧̀ wòò hèè.",
+    "francais": "Son habit est blanc.",
+    "audio": "phrase_839.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Lig vòò kíginá.",
+    "francais": "Leur maison est ronde.",
+    "audio": "phrase_840.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Yɨǵ pɛ sʉʼ́ʉ́.",
+    "francais": "La saison des pluies est arrivée.",
+    "audio": "phrase_841.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Gaag pɛ sʉʼ́ʉ́.",
+    "francais": "La saison sèche est arrivée.",
+    "audio": "phrase_842.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Vʉ dɨ nɔńɔ́.",
+    "francais": "Ils sont cinq.",
+    "audio": "phrase_843.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Dálà gúú.",
+    "francais": "Trente francs.",
+    "audio": "phrase_844.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Nɛńná mɔ ́kɔ ́?",
+    "francais": "Que fais-tu ?",
+    "audio": "phrase_845.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Bà mɔń làà tɛĺá?",
+    "francais": "Où étais-tu ?",
+    "audio": "phrase_846.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Au secours! Mí màʼ.",
+    "francais": "Au secours ! Attrape-moi.",
+    "audio": "phrase_847.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Vee aņ ligí.",
+    "francais": "Le feu brûle la maison.",
+    "audio": "phrase_848.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Dag gbòò bàà ví vʉ.",
+    "francais": "Ce sont nos amis.",
+    "audio": "phrase_849.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Mààg wòò pɛĺɨ́.",
+    "francais": "Il n'a pas d'ennemi.",
+    "audio": "phrase_850.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Dɛǹ̀ mòò.",
+    "francais": "Le tam-tam résonne.",
+    "audio": "phrase_851.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Vʉ nàà náb.",
+    "francais": "Ils dansent.",
+    "audio": "phrase_852.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Waa vʉ kúgu zaŋdè.",
+    "francais": "Les enfants apprennent à l'école.",
+    "audio": "phrase_853.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Wasaŋ̧́ ́vʉ fóó sààlɨ́.",
+    "francais": "Les enfants jouent sur la place.",
+    "audio": "phrase_854.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nán gboò̧ ̧̀ dɨ ligí.",
+    "francais": "Le vieil homme est à la maison.",
+    "audio": "phrase_855.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nɔm wòò sʉʼ́ʉ́.",
+    "francais": "Il est mort.",
+    "audio": "phrase_856.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Kɛ ̀ɗug!",
+    "francais": "Cours !",
+    "audio": "phrase_857.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Ùd sʉʼ́ʉ́.",
+    "francais": "Il est couché.",
+    "audio": "phrase_858.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Naŋ tùù toŋ̧.",
+    "francais": "Le forgeron forge une houe.",
+    "audio": "phrase_859.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Tàʼ kpàà làà hoģ́.",
+    "francais": "Le chasseur va en brousse.",
+    "audio": "phrase_860.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Pag míí hàg.",
+    "francais": "Mon couteau est tranchant.",
+    "audio": "phrase_861.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Bə́g wòò gəy.",
+    "francais": "Sa hache est cassée.",
+    "audio": "phrase_862.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "ɗàg wòò hiʼ̧̀.",
+    "francais": "Sa calebasse est pleine.",
+    "audio": "phrase_863.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "Gbág ʼwoy.",
+    "francais": "La marmite est cassée.",
+    "audio": "phrase_864.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Nan yo ̧́.",
+    "francais": "Le couscous est cuit.",
+    "audio": "phrase_865.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Dəə̀ ̀dʉb.",
+    "francais": "Elle cuit des ignames.",
+    "audio": "phrase_866.wav"
+  },
+  {
+    "theme": "Coutumes",
+    "dii": "Sìg wayée dɨ taa̧ņɔ́.",
+    "francais": "Le chiffre tabou des hommes est trois.",
+    "audio": "phrase_867.wav"
+  },
+  {
+    "theme": "Proverbes",
+    "dii": "Bàl yóʼ vàg.",
+    "francais": "L'éléphant avale le palmier (proverbe).",
+    "audio": "phrase_868.wav"
+  },
+  {
+    "theme": "Contes",
+    "dii": "Mbùù səŋ́ ́nɛŋ́́.",
+    "francais": "L'hyène croque les os (dans le conte).",
+    "audio": "phrase_869.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Tàʼ kpàà kɨ kìì la\"ɨ́.",
+    "francais": "Le chasseur se cache derrière l'arbre.",
+    "audio": "phrase_870.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Vʉ kɔd̀ zèʼ.",
+    "francais": "Ils pêchent.",
+    "audio": "phrase_871.wav"
+  },
+  {
+    "theme": "Forge",
+    "dii": "Naŋ tùù sɨɨ́.",
+    "francais": "Le forgeron forge une flèche.",
+    "audio": "phrase_872.wav"
+  },
+  {
+    "theme": "Poterie",
+    "dii": "Wakȩȩ́ ́yoò̧ ̧̀gbág kan hád.",
+    "francais": "La femme fabrique une marmite en terre.",
+    "audio": "phrase_873.wav"
+  },
+  {
+    "theme": "Tissage",
+    "dii": "Wakȩȩ́ ́tȩȩ̀ ̀saà̧m̧̀ kan sùgud.",
+    "francais": "La femme tisse un pagne en coton.",
+    "audio": "phrase_874.wav"
+  },
+  {
+    "theme": "Vannerie",
+    "dii": "Vʉ tȩȩ̀ ̀ɓàà kan hoḑ́.",
+    "francais": "Ils tressent des paniers avec de l'herbe.",
+    "audio": "phrase_875.wav"
+  },
+  {
+    "theme": "Couture",
+    "dii": "Wakȩȩ́ ́sà saà̧m̧̀ kan baʼtàà.",
+    "francais": "La femme coud un habit avec une aiguille.",
+    "audio": "phrase_876.wav"
+  },
+  {
+    "theme": "Corderie",
+    "dii": "Vʉ kì zaŋ kan hoḑ́.",
+    "francais": "Ils tressent une corde avec de l'herbe.",
+    "audio": "phrase_877.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Vʉ yoò̧ ̧̀lig kan hád.",
+    "francais": "Ils construisent une maison en terre.",
+    "audio": "phrase_878.wav"
+  },
+  {
+    "theme": "Eau",
+    "dii": "Mam dəə.",
+    "francais": "L'eau du puits.",
+    "audio": "phrase_879.wav"
+  },
+  {
+    "theme": "Feu",
+    "dii": "Vee túg.",
+    "francais": "Le feu de la forge.",
+    "audio": "phrase_880.wav"
+  },
+  {
+    "theme": "Vent",
+    "dii": "Sápéém kpà wiʼ.",
+    "francais": "Le vent a renversé les légumes.",
+    "audio": "phrase_881.wav"
+  },
+  {
+    "theme": "Pluie",
+    "dii": "Mam hɛd́dʉ́.",
+    "francais": "Il bruine.",
+    "audio": "phrase_882.wav"
+  },
+  {
+    "theme": "Soleil",
+    "dii": "Záģa ̧dɔ ́.",
+    "francais": "Le soleil se couche.",
+    "audio": "phrase_883.wav"
+  },
+  {
+    "theme": "Lune",
+    "dii": "Sȩȩ kɛ ̀ɗug.",
+    "francais": "Le mois passe vite.",
+    "audio": "phrase_884.wav"
+  },
+  {
+    "theme": "Étoiles",
+    "dii": "Zoo waa gáá.",
+    "francais": "Les étoiles brillent.",
+    "audio": "phrase_885.wav"
+  },
+  {
+    "theme": "Ciel",
+    "dii": "Beʼ tú kəĺəŋ́.",
+    "francais": "Le ciel est clair.",
+    "audio": "phrase_886.wav"
+  },
+  {
+    "theme": "Montagne",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_887.wav"
+  },
+  {
+    "theme": "Rivière",
+    "dii": "Zìŋ ̀zʉʉ.",
+    "francais": "La rivière déborde.",
+    "audio": "phrase_888.wav"
+  },
+  {
+    "theme": "Forêt",
+    "dii": "Kɔd̀ saá̧.",
+    "francais": "La forêt dense.",
+    "audio": "phrase_889.wav"
+  },
+  {
+    "theme": "Brousse",
+    "dii": "Hoḑ́ vàd.",
+    "francais": "La brousse est épaisse.",
+    "audio": "phrase_890.wav"
+  },
+  {
+    "theme": "Insectes",
+    "dii": "Nɔǹɔb́ vʉ toó̧ņ́ dùù.",
+    "francais": "Les fourmis marchent en file indienne.",
+    "audio": "phrase_891.wav"
+  },
+  {
+    "theme": "Oiseaux",
+    "dii": "Nɔǵ vʉ doy.",
+    "francais": "Les oiseaux se dispersent.",
+    "audio": "phrase_892.wav"
+  },
+  {
+    "theme": "Poissons",
+    "dii": "Zèʼ dȩȩ̀ ̀mam.",
+    "francais": "Le poisson nage.",
+    "audio": "phrase_893.wav"
+  },
+  {
+    "theme": "Arbres",
+    "dii": "Laʼ líid yo ̧́.",
+    "francais": "Le fruit de l'arbre est mûr.",
+    "audio": "phrase_894.wav"
+  },
+  {
+    "theme": "Plantes cultivées",
+    "dii": "Dʉb tíib.",
+    "francais": "Igname de première récolte.",
+    "audio": "phrase_895.wav"
+  },
+  {
+    "theme": "Cueillette",
+    "dii": "Hà haʼad.",
+    "francais": "Il cueille des feuilles.",
+    "audio": "phrase_896.wav"
+  },
+  {
+    "theme": "Champignons",
+    "dii": "Koņ́́ bɛ ̀.",
+    "francais": "Le champignon pousse.",
+    "audio": "phrase_897.wav"
+  },
+  {
+    "theme": "Calebasses",
+    "dii": "ɗàg gaag.",
+    "francais": "Calebasse de saison sèche.",
+    "audio": "phrase_898.wav"
+  },
+  {
+    "theme": "Danse",
+    "dii": "Náb mbée.",
+    "francais": "Danse de circoncision.",
+    "audio": "phrase_899.wav"
+  },
+  {
+    "theme": "Fétiche",
+    "dii": "Gam wòò sɨɨ̀ ̀.",
+    "francais": "Son fétiche est puissant.",
+    "audio": "phrase_900.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Yaģ kaʼ̧̀am̧, mɔ ́lan sáʼáa?",
+    "francais": "Bonjour, as-tu bien passé la nuit ?",
+    "audio": "phrase_901.wav"
+  },
+  {
+    "theme": "Salutations et formules de politesse",
+    "dii": "Úsókò, gbanàà.",
+    "francais": "Merci, chef.",
+    "audio": "phrase_902.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Àn yée gboò̧ ̧̀.",
+    "francais": "Mon arrière-grand-père.",
+    "audio": "phrase_903.wav"
+  },
+  {
+    "theme": "Famille et relations",
+    "dii": "Àʼá wòò nɔ.",
+    "francais": "C'est sa grand-mère.",
+    "audio": "phrase_904.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Yaģníim tʉʼ́ sʉʼ́ʉ́.",
+    "francais": "La porte est fermée.",
+    "audio": "phrase_905.wav"
+  },
+  {
+    "theme": "Maison et habitat",
+    "dii": "Kísìǹ vóó gboò̧ ̧̀.",
+    "francais": "Notre cuisine est grande.",
+    "audio": "phrase_906.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Goo̧m̧ kpòò vʉ.",
+    "francais": "Ils ont faim.",
+    "audio": "phrase_907.wav"
+  },
+  {
+    "theme": "Nourriture et cuisine",
+    "dii": "Kúḿ wòò pɛĺɨ́.",
+    "francais": "Il n'y a pas d'huile.",
+    "audio": "phrase_908.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Dòò vàg toò̧ ̧̀.",
+    "francais": "Le vin de palme est bon.",
+    "audio": "phrase_909.wav"
+  },
+  {
+    "theme": "Boissons traditionnelles",
+    "dii": "Mgbaá̧ zɨg̀.",
+    "francais": "La bière de mil est douce.",
+    "audio": "phrase_910.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Saà̧m̧̀ wòò vɛd́.",
+    "francais": "Son habit est déchiré.",
+    "audio": "phrase_911.wav"
+  },
+  {
+    "theme": "Vêtements et parures",
+    "dii": "Zaŋ wòò gəy.",
+    "francais": "Sa corde est cassée.",
+    "audio": "phrase_912.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Ndɔǵ wòò yʉd.",
+    "francais": "Sa plaie est guérie.",
+    "audio": "phrase_913.wav"
+  },
+  {
+    "theme": "Santé et corps",
+    "dii": "Núʼ míí ndɔǵɔ.",
+    "francais": "J'ai mal aux dents.",
+    "audio": "phrase_914.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Vʉ bɛɛ́ĺ nàʼà.",
+    "francais": "Ils sont très heureux.",
+    "audio": "phrase_915.wav"
+  },
+  {
+    "theme": "Émotions et sentiments",
+    "dii": "Dʉ́ʉ ́kɔǵɔ mbàà náʼ.",
+    "francais": "Il a très peur.",
+    "audio": "phrase_916.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Baʼad wòò ʼwáa.",
+    "francais": "Son travail est fini.",
+    "audio": "phrase_917.wav"
+  },
+  {
+    "theme": "Travail et activités quotidiennes",
+    "dii": "Waa vʉ fóó.",
+    "francais": "Les enfants jouent.",
+    "audio": "phrase_918.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Ɓèè vʉ ɓʉ̀ʉ ̀.",
+    "francais": "Les chèvres sont nombreuses.",
+    "audio": "phrase_919.wav"
+  },
+  {
+    "theme": "Agriculture et élevage",
+    "dii": "Tʉd́ yo ̧́.",
+    "francais": "Le mil est mûr.",
+    "audio": "phrase_920.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Hoḑ́ dùg.",
+    "francais": "L'herbe pousse.",
+    "audio": "phrase_921.wav"
+  },
+  {
+    "theme": "Nature et environnement",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_922.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Mbùù kaŋ̧́́ vìd.",
+    "francais": "L'hyène crie la nuit.",
+    "audio": "phrase_923.wav"
+  },
+  {
+    "theme": "Animaux sauvages",
+    "dii": "Bɨɨg dɨ hiņààlɨ́.",
+    "francais": "Un serpent est sur le chemin.",
+    "audio": "phrase_924.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Mí làà kaalɨ́.",
+    "francais": "Je vais au village.",
+    "audio": "phrase_925.wav"
+  },
+  {
+    "theme": "Déplacements et voyages",
+    "dii": "Vʉ yaa̧̧ mam.",
+    "francais": "Ils traversent l'eau.",
+    "audio": "phrase_926.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Mí fȩȩ̀ ndàà.",
+    "francais": "J'achète un boeuf.",
+    "audio": "phrase_927.wav"
+  },
+  {
+    "theme": "Commerce et échanges",
+    "dii": "Sɔǵ wòò təə̀ ̀.",
+    "francais": "Son prix est élevé.",
+    "audio": "phrase_928.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Gbanàà kaḿ̧́.",
+    "francais": "Le chef est assis (en fonction).",
+    "audio": "phrase_929.wav"
+  },
+  {
+    "theme": "Chefferie et organisation sociale",
+    "dii": "Nàà wòò ɓʉ̀ʉ ̀.",
+    "francais": "Ses richesses sont nombreuses.",
+    "audio": "phrase_930.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Tayɨɨ too̧ḑ ba ví.",
+    "francais": "Dieu nous aime.",
+    "audio": "phrase_931.wav"
+  },
+  {
+    "theme": "Croyances et spiritualité",
+    "dii": "Vʉ pʉʼ́ gam.",
+    "francais": "Ils offrent un sacrifice.",
+    "audio": "phrase_932.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Doŋ̧̀ dɔǹné.",
+    "francais": "La circoncision a eu lieu.",
+    "audio": "phrase_933.wav"
+  },
+  {
+    "theme": "Rites et cérémonies",
+    "dii": "Tʉ̀g kɔńnɔ.",
+    "francais": "Il a payé la dot.",
+    "audio": "phrase_934.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Moo wòò dʉʉ.",
+    "francais": "Sa parole est bonne.",
+    "audio": "phrase_935.wav"
+  },
+  {
+    "theme": "Paroles et communication",
+    "dii": "Gɛŋ̀ zílí.",
+    "francais": "C'est un proverbe.",
+    "audio": "phrase_936.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Waa yȩ ̀zʉb.",
+    "francais": "Cet enfant est paresseux.",
+    "audio": "phrase_937.wav"
+  },
+  {
+    "theme": "Qualités et défauts",
+    "dii": "Nán yȩ ̀kɛ ̀ʉ́.",
+    "francais": "Cet homme est rusé.",
+    "audio": "phrase_938.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Saà̧m̧̀ wòò hèè.",
+    "francais": "Son habit est blanc.",
+    "audio": "phrase_939.wav"
+  },
+  {
+    "theme": "Couleurs et formes",
+    "dii": "Lig vòò kíginá.",
+    "francais": "Leur maison est ronde.",
+    "audio": "phrase_940.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Yɨǵ pɛ sʉʼ́ʉ́.",
+    "francais": "La saison des pluies est arrivée.",
+    "audio": "phrase_941.wav"
+  },
+  {
+    "theme": "Temps et saisons",
+    "dii": "Gaag pɛ sʉʼ́ʉ́.",
+    "francais": "La saison sèche est arrivée.",
+    "audio": "phrase_942.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Vʉ dɨ nɔńɔ́.",
+    "francais": "Ils sont cinq.",
+    "audio": "phrase_943.wav"
+  },
+  {
+    "theme": "Nombres et quantités",
+    "dii": "Dálà gúú.",
+    "francais": "Trente francs.",
+    "audio": "phrase_944.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Nɛńná mɔ ́kɔ ́?",
+    "francais": "Que fais-tu ?",
+    "audio": "phrase_945.wav"
+  },
+  {
+    "theme": "Questions",
+    "dii": "Bà mɔń làà tɛĺá?",
+    "francais": "Où étais-tu ?",
+    "audio": "phrase_946.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Au secours! Mí màʼ.",
+    "francais": "Au secours ! Attrape-moi.",
+    "audio": "phrase_947.wav"
+  },
+  {
+    "theme": "Urgences et dangers",
+    "dii": "Vee aņ ligí.",
+    "francais": "Le feu brûle la maison.",
+    "audio": "phrase_948.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Dag gbòò bàà ví vʉ.",
+    "francais": "Ce sont nos amis.",
+    "audio": "phrase_949.wav"
+  },
+  {
+    "theme": "Relations humaines",
+    "dii": "Mààg wòò pɛĺɨ́.",
+    "francais": "Il n'a pas d'ennemi.",
+    "audio": "phrase_950.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Dɛǹ̀ mòò.",
+    "francais": "Le tam-tam résonne.",
+    "audio": "phrase_951.wav"
+  },
+  {
+    "theme": "Musique et danse",
+    "dii": "Vʉ nàà náb.",
+    "francais": "Ils dansent.",
+    "audio": "phrase_952.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Waa vʉ kúgu zaŋdè.",
+    "francais": "Les enfants apprennent à l'école.",
+    "audio": "phrase_953.wav"
+  },
+  {
+    "theme": "Enfance et éducation",
+    "dii": "Wasaŋ̧́ ́vʉ fóó sààlɨ́.",
+    "francais": "Les enfants jouent sur la place.",
+    "audio": "phrase_954.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nán gboò̧ ̧̀ dɨ ligí.",
+    "francais": "Le vieil homme est à la maison.",
+    "audio": "phrase_955.wav"
+  },
+  {
+    "theme": "Vieillesse et mort",
+    "dii": "Nɔm wòò sʉʼ́ʉ́.",
+    "francais": "Il est mort.",
+    "audio": "phrase_956.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Kɛ ̀ɗug!",
+    "francais": "Cours !",
+    "audio": "phrase_957.wav"
+  },
+  {
+    "theme": "Actions courantes",
+    "dii": "Ùd sʉʼ́ʉ́.",
+    "francais": "Il est couché.",
+    "audio": "phrase_958.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Naŋ tùù toŋ̧.",
+    "francais": "Le forgeron forge une houe.",
+    "audio": "phrase_959.wav"
+  },
+  {
+    "theme": "Métiers",
+    "dii": "Tàʼ kpàà làà hoģ́.",
+    "francais": "Le chasseur va en brousse.",
+    "audio": "phrase_960.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Pag míí hàg.",
+    "francais": "Mon couteau est tranchant.",
+    "audio": "phrase_961.wav"
+  },
+  {
+    "theme": "Objets",
+    "dii": "Bə́g wòò gəy.",
+    "francais": "Sa hache est cassée.",
+    "audio": "phrase_962.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "ɗàg wòò hiʼ̧̀.",
+    "francais": "Sa calebasse est pleine.",
+    "audio": "phrase_963.wav"
+  },
+  {
+    "theme": "Ustensiles",
+    "dii": "Gbág ʼwoy.",
+    "francais": "La marmite est cassée.",
+    "audio": "phrase_964.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Nan yo ̧́.",
+    "francais": "Le couscous est cuit.",
+    "audio": "phrase_965.wav"
+  },
+  {
+    "theme": "Cuisine",
+    "dii": "Dəə̀ ̀dʉb.",
+    "francais": "Elle cuit des ignames.",
+    "audio": "phrase_966.wav"
+  },
+  {
+    "theme": "Coutumes",
+    "dii": "Sìg wayée dɨ taa̧ņɔ́.",
+    "francais": "Le chiffre tabou des hommes est trois.",
+    "audio": "phrase_967.wav"
+  },
+  {
+    "theme": "Proverbes",
+    "dii": "Bàl yóʼ vàg.",
+    "francais": "L'éléphant avale le palmier (proverbe).",
+    "audio": "phrase_968.wav"
+  },
+  {
+    "theme": "Contes",
+    "dii": "Mbùù səŋ́ ́nɛŋ́́.",
+    "francais": "L'hyène croque les os (dans le conte).",
+    "audio": "phrase_969.wav"
+  },
+  {
+    "theme": "Chasse",
+    "dii": "Tàʼ kpàà kɨ kìì la\"ɨ́.",
+    "francais": "Le chasseur se cache derrière l'arbre.",
+    "audio": "phrase_970.wav"
+  },
+  {
+    "theme": "Pêche",
+    "dii": "Vʉ kɔd̀ zèʼ.",
+    "francais": "Ils pêchent.",
+    "audio": "phrase_971.wav"
+  },
+  {
+    "theme": "Forge",
+    "dii": "Naŋ tùù sɨɨ́.",
+    "francais": "Le forgeron forge une flèche.",
+    "audio": "phrase_972.wav"
+  },
+  {
+    "theme": "Poterie",
+    "dii": "Wakȩȩ́ ́yoò̧ ̧̀gbág kan hád.",
+    "francais": "La femme fabrique une marmite en terre.",
+    "audio": "phrase_973.wav"
+  },
+  {
+    "theme": "Tissage",
+    "dii": "Wakȩȩ́ ́tȩȩ̀ ̀saà̧m̧̀ kan sùgud.",
+    "francais": "La femme tisse un pagne en coton.",
+    "audio": "phrase_974.wav"
+  },
+  {
+    "theme": "Vannerie",
+    "dii": "Vʉ tȩȩ̀ ̀ɓàà kan hoḑ́.",
+    "francais": "Ils tressent des paniers avec de l'herbe.",
+    "audio": "phrase_975.wav"
+  },
+  {
+    "theme": "Couture",
+    "dii": "Wakȩȩ́ ́sà saà̧m̧̀ kan baʼtàà.",
+    "francais": "La femme coud un habit avec une aiguille.",
+    "audio": "phrase_976.wav"
+  },
+  {
+    "theme": "Corderie",
+    "dii": "Vʉ kì zaŋ kan hoḑ́.",
+    "francais": "Ils tressent une corde avec de l'herbe.",
+    "audio": "phrase_977.wav"
+  },
+  {
+    "theme": "Construction",
+    "dii": "Vʉ yoò̧ ̧̀lig kan hád.",
+    "francais": "Ils construisent une maison en terre.",
+    "audio": "phrase_978.wav"
+  },
+  {
+    "theme": "Eau",
+    "dii": "Mam dəə.",
+    "francais": "L'eau du puits.",
+    "audio": "phrase_979.wav"
+  },
+  {
+    "theme": "Feu",
+    "dii": "Vee túg.",
+    "francais": "Le feu de la forge.",
+    "audio": "phrase_980.wav"
+  },
+  {
+    "theme": "Vent",
+    "dii": "Sápéém kpà wiʼ.",
+    "francais": "Le vent a renversé les légumes.",
+    "audio": "phrase_981.wav"
+  },
+  {
+    "theme": "Pluie",
+    "dii": "Mam hɛd́dʉ́.",
+    "francais": "Il bruine.",
+    "audio": "phrase_982.wav"
+  },
+  {
+    "theme": "Soleil",
+    "dii": "Záģa ̧dɔ ́.",
+    "francais": "Le soleil se couche.",
+    "audio": "phrase_983.wav"
+  },
+  {
+    "theme": "Lune",
+    "dii": "Sȩȩ kɛ ̀ɗug.",
+    "francais": "Le mois passe vite.",
+    "audio": "phrase_984.wav"
+  },
+  {
+    "theme": "Étoiles",
+    "dii": "Zoo waa gáá.",
+    "francais": "Les étoiles brillent.",
+    "audio": "phrase_985.wav"
+  },
+  {
+    "theme": "Ciel",
+    "dii": "Beʼ tú kəĺəŋ́.",
+    "francais": "Le ciel est clair.",
+    "audio": "phrase_986.wav"
+  },
+  {
+    "theme": "Montagne",
+    "dii": "Gʉʉ zʉ̀ʉ ̀.",
+    "francais": "La montagne est haute.",
+    "audio": "phrase_987.wav"
+  },
+  {
+    "theme": "Rivière",
+    "dii": "Zìŋ ̀zʉʉ.",
+    "francais": "La rivière déborde.",
+    "audio": "phrase_988.wav"
+  },
+  {
+    "theme": "Forêt",
+    "dii": "Kɔd̀ saá̧.",
+    "francais": "La forêt dense.",
+    "audio": "phrase_989.wav"
+  },
+  {
+    "theme": "Brousse",
+    "dii": "Hoḑ́ vàd.",
+    "francais": "La brousse est épaisse.",
+    "audio": "phrase_990.wav"
+  },
+  {
+    "theme": "Insectes",
+    "dii": "Nɔǹɔb́ vʉ toó̧ņ́ dùù.",
+    "francais": "Les fourmis marchent en file indienne.",
+    "audio": "phrase_991.wav"
+  },
+  {
+    "theme": "Oiseaux",
+    "dii": "Nɔǵ vʉ doy.",
+    "francais": "Les oiseaux se dispersent.",
+    "audio": "phrase_992.wav"
+  },
+  {
+    "theme": "Poissons",
+    "dii": "Zèʼ dȩȩ̀ ̀mam.",
+    "francais": "Le poisson nage.",
+    "audio": "phrase_993.wav"
+  },
+  {
+    "theme": "Arbres",
+    "dii": "Laʼ líid yo ̧́.",
+    "francais": "Le fruit de l'arbre est mûr.",
+    "audio": "phrase_994.wav"
+  },
+  {
+    "theme": "Plantes cultivées",
+    "dii": "Dʉb tíib.",
+    "francais": "Igname de première récolte.",
+    "audio": "phrase_995.wav"
+  },
+  {
+    "theme": "Cueillette",
+    "dii": "Hà haʼad.",
+    "francais": "Il cueille des feuilles.",
+    "audio": "phrase_996.wav"
+  },
+  {
+    "theme": "Champignons",
+    "dii": "Koņ́́ bɛ ̀.",
+    "francais": "Le champignon pousse.",
+    "audio": "phrase_997.wav"
+  },
+  {
+    "theme": "Calebasses",
+    "dii": "ɗàg gaag.",
+    "francais": "Calebasse de saison sèche.",
+    "audio": "phrase_998.wav"
+  },
+  {
+    "theme": "Danse",
+    "dii": "Náb mbée.",
+    "francais": "Danse de circoncision.",
+    "audio": "phrase_999.wav"
+  },
+  {
+    "theme": "Fétiche",
+    "dii": "Gam wòò sɨɨ̀ ̀.",
+    "francais": "Son fétiche est puissant.",
+    "audio": "phrase_1000.wav"
+  }
+]

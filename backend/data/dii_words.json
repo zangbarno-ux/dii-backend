@@ -1,0 +1,5852 @@
+[
+  {
+    "francais": "je",
+    "dii": "mí",
+    "phonetique": "mi",
+    "audio": "001_mi.wav"
+  },
+  {
+    "francais": "tu",
+    "dii": "mɔ́",
+    "phonetique": "mɔ",
+    "audio": "002_mo.wav"
+  },
+  {
+    "francais": "il",
+    "dii": "à",
+    "phonetique": "a",
+    "audio": "003_a.wav"
+  },
+  {
+    "francais": "elle",
+    "dii": "à",
+    "phonetique": "a",
+    "audio": "004_a.wav"
+  },
+  {
+    "francais": "nous (inclusif)",
+    "dii": "àa...ví",
+    "phonetique": "aa vi",
+    "audio": "005_aa_vi.wav"
+  },
+  {
+    "francais": "nous (exclusif)",
+    "dii": "òo",
+    "phonetique": "oo",
+    "audio": "006_oo.wav"
+  },
+  {
+    "francais": "vous",
+    "dii": "ì",
+    "phonetique": "i",
+    "audio": "007_i.wav"
+  },
+  {
+    "francais": "ils",
+    "dii": "vʉ",
+    "phonetique": "vʉ",
+    "audio": "008_vu.wav"
+  },
+  {
+    "francais": "elles",
+    "dii": "vʉ",
+    "phonetique": "vʉ",
+    "audio": "009_vu.wav"
+  },
+  {
+    "francais": "moi",
+    "dii": "à míi",
+    "phonetique": "a mii",
+    "audio": "010_a_mii.wav"
+  },
+  {
+    "francais": "toi",
+    "dii": "à mɔɔ́",
+    "phonetique": "a mɔɔ",
+    "audio": "011_a_moo.wav"
+  },
+  {
+    "francais": "lui",
+    "dii": "à wʉ",
+    "phonetique": "a wʉ",
+    "audio": "012_a_wu.wav"
+  },
+  {
+    "francais": "elle (emphatique)",
+    "dii": "à wʉ",
+    "phonetique": "a wʉ",
+    "audio": "013_a_wu.wav"
+  },
+  {
+    "francais": "nous deux (toi et moi)",
+    "dii": "à baà",
+    "phonetique": "a baa",
+    "audio": "014_a_baa.wav"
+  },
+  {
+    "francais": "vous (emphatique)",
+    "dii": "à víi",
+    "phonetique": "a vii",
+    "audio": "015_a_vii.wav"
+  },
+  {
+    "francais": "eux",
+    "dii": "à vʉʉ̀",
+    "phonetique": "a vʉʉ",
+    "audio": "016_a_vuu.wav"
+  },
+  {
+    "francais": "mon",
+    "dii": "míí",
+    "phonetique": "mii",
+    "audio": "017_mii.wav"
+  },
+  {
+    "francais": "ton",
+    "dii": "móó",
+    "phonetique": "moo",
+    "audio": "018_moo.wav"
+  },
+  {
+    "francais": "son",
+    "dii": "wòò",
+    "phonetique": "woo",
+    "audio": "019_woo.wav"
+  },
+  {
+    "francais": "notre (inclusif)",
+    "dii": "bàà ví",
+    "phonetique": "baa vi",
+    "audio": "020_baa_vi.wav"
+  },
+  {
+    "francais": "notre (exclusif)",
+    "dii": "vóó",
+    "phonetique": "voo",
+    "audio": "021_voo.wav"
+  },
+  {
+    "francais": "votre",
+    "dii": "víí",
+    "phonetique": "vii",
+    "audio": "022_vii.wav"
+  },
+  {
+    "francais": "leur",
+    "dii": "vòò",
+    "phonetique": "voo",
+    "audio": "023_voo.wav"
+  },
+  {
+    "francais": "le",
+    "dii": "-wʉ",
+    "phonetique": "wu",
+    "audio": "024_wu.wav"
+  },
+  {
+    "francais": "la",
+    "dii": "-wʉ",
+    "phonetique": "wu",
+    "audio": "025_wu.wav"
+  },
+  {
+    "francais": "les",
+    "dii": "vʉ",
+    "phonetique": "vʉ",
+    "audio": "026_vu.wav"
+  },
+  {
+    "francais": "un",
+    "dii": "dágá",
+    "phonetique": "daga",
+    "audio": "027_daga.wav"
+  },
+  {
+    "francais": "une",
+    "dii": "dágá",
+    "phonetique": "daga",
+    "audio": "028_daga.wav"
+  },
+  {
+    "francais": "des",
+    "dii": "(pluriel implicite ou vʉ)",
+    "phonetique": "",
+    "audio": "029_.wav"
+  },
+  {
+    "francais": "ce",
+    "dii": "yɛ̀",
+    "phonetique": "yɛ",
+    "audio": "030_ye.wav"
+  },
+  {
+    "francais": "cet",
+    "dii": "yɛ̀",
+    "phonetique": "yɛ",
+    "audio": "031_ye.wav"
+  },
+  {
+    "francais": "cette",
+    "dii": "yɛ̀",
+    "phonetique": "yɛ",
+    "audio": "032_ye.wav"
+  },
+  {
+    "francais": "ces",
+    "dii": "vʉ yɛ̀",
+    "phonetique": "vʉ yɛ",
+    "audio": "033_vu_ye.wav"
+  },
+  {
+    "francais": "ici",
+    "dii": "yɛl̀ɨ́",
+    "phonetique": "yɛlɨ",
+    "audio": "034_yeli.wav"
+  },
+  {
+    "francais": "là",
+    "dii": "wʉlɨ́",
+    "phonetique": "wulɨ",
+    "audio": "035_wuli.wav"
+  },
+  {
+    "francais": "là-bas",
+    "dii": "zùlí",
+    "phonetique": "zuli",
+    "audio": "036_zuli.wav"
+  },
+  {
+    "francais": "qui",
+    "dii": "nóo",
+    "phonetique": "noo",
+    "audio": "037_noo.wav"
+  },
+  {
+    "francais": "que",
+    "dii": "hȩn",
+    "phonetique": "hen",
+    "audio": "038_hen.wav"
+  },
+  {
+    "francais": "quoi",
+    "dii": "ȩǹá",
+    "phonetique": "ena",
+    "audio": "039_ena.wav"
+  },
+  {
+    "francais": "où",
+    "dii": "téé",
+    "phonetique": "tee",
+    "audio": "040_tee.wav"
+  },
+  {
+    "francais": "quand",
+    "dii": "sèỳ",
+    "phonetique": "sey",
+    "audio": "041_sey.wav"
+  },
+  {
+    "francais": "comment",
+    "dii": "kɔ ́née pȩń́",
+    "phonetique": "kɔ nee pen",
+    "audio": "042_ko_nee_pen.wav"
+  },
+  {
+    "francais": "pourquoi",
+    "dii": "moo ȩǹ̀ pȩń́",
+    "phonetique": "moo en pen",
+    "audio": "043_moo_en_pen.wav"
+  },
+  {
+    "francais": "combien",
+    "dii": "nɛńná",
+    "phonetique": "nena",
+    "audio": "044_nena.wav"
+  },
+  {
+    "francais": "et",
+    "dii": "kan",
+    "phonetique": "kan",
+    "audio": "045_kan.wav"
+  },
+  {
+    "francais": "ou",
+    "dii": "kóó",
+    "phonetique": "koo",
+    "audio": "046_koo.wav"
+  },
+  {
+    "francais": "mais",
+    "dii": "am̧áa",
+    "phonetique": "amaa",
+    "audio": "047_amaa.wav"
+  },
+  {
+    "francais": "donc",
+    "dii": "sɨńná",
+    "phonetique": "sinna",
+    "audio": "048_sinna.wav"
+  },
+  {
+    "francais": "parce que",
+    "dii": "moo wòò nɔ",
+    "phonetique": "moo wo nɔ",
+    "audio": "049_moo_wo_no.wav"
+  },
+  {
+    "francais": "si (condition)",
+    "dii": "tò",
+    "phonetique": "to",
+    "audio": "050_to.wav"
+  },
+  {
+    "francais": "très",
+    "dii": "nàʼà",
+    "phonetique": "na'a",
+    "audio": "051_na_a.wav"
+  },
+  {
+    "francais": "beaucoup",
+    "dii": "waà̧ņ̀íì",
+    "phonetique": "waanii",
+    "audio": "052_waanii.wav"
+  },
+  {
+    "francais": "peu",
+    "dii": "waanáʼ",
+    "phonetique": "waana'",
+    "audio": "053_waana_.wav"
+  },
+  {
+    "francais": "oui",
+    "dii": "èè",
+    "phonetique": "ee",
+    "audio": "054_ee.wav"
+  },
+  {
+    "francais": "non",
+    "dii": "ááʼà",
+    "phonetique": "aa'a",
+    "audio": "055_aa_a.wav"
+  },
+  {
+    "francais": "merci",
+    "dii": "úsókò",
+    "phonetique": "usoko",
+    "audio": "056_usoko.wav"
+  },
+  {
+    "francais": "s'il te plaît",
+    "dii": "(inclus dans le verbe)",
+    "phonetique": "",
+    "audio": "057_.wav"
+  },
+  {
+    "francais": "pardon",
+    "dii": "kéé",
+    "phonetique": "kee",
+    "audio": "058_kee.wav"
+  },
+  {
+    "francais": "bonjour (le matin)",
+    "dii": "yaģ kaʼ̧̀am̧",
+    "phonetique": "yag ka'am",
+    "audio": "059_yag_ka_am.wav"
+  },
+  {
+    "francais": "bonsoir",
+    "dii": "mɛǹ̀",
+    "phonetique": "men",
+    "audio": "060_men.wav"
+  },
+  {
+    "francais": "au revoir",
+    "dii": "ba làà kaalɨ!",
+    "phonetique": "ba laa kali",
+    "audio": "061_ba_laa_kali.wav"
+  },
+  {
+    "francais": "ami",
+    "dii": "dag gbòò",
+    "phonetique": "dag gboo",
+    "audio": "062_dag_gboo.wav"
+  },
+  {
+    "francais": "homme",
+    "dii": "wayée",
+    "phonetique": "wayee",
+    "audio": "063_wayee.wav"
+  },
+  {
+    "francais": "femme",
+    "dii": "wakȩȩ́",
+    "phonetique": "wakɛɛ",
+    "audio": "064_wakee.wav"
+  },
+  {
+    "francais": "enfant",
+    "dii": "waa",
+    "phonetique": "waa",
+    "audio": "065_waa.wav"
+  },
+  {
+    "francais": "père",
+    "dii": "bàʼà",
+    "phonetique": "ba-a'",
+    "audio": "066_ba_a.wav"
+  },
+  {
+    "francais": "mère",
+    "dii": "nàʼà",
+    "phonetique": "naa'",
+    "audio": "067_na_a.wav"
+  },
+  {
+    "francais": "frère (aîné)",
+    "dii": "àa nii",
+    "phonetique": "aa nii",
+    "audio": "068_aa_nii.wav"
+  },
+  {
+    "francais": "frère (cadet)",
+    "dii": "dag saŋ̧́́",
+    "phonetique": "dag saŋ",
+    "audio": "069_dag_sang.wav"
+  },
+  {
+    "francais": "soeur (d'un homme)",
+    "dii": "Dàn kȩ́ȩ́",
+    "phonetique": "dan kɛɛ",
+    "audio": "070_dan_kee.wav"
+  },
+  {
+    "francais": "maison",
+    "dii": "lig",
+    "phonetique": "lig",
+    "audio": "071_lig.wav"
+  },
+  {
+    "francais": "chef",
+    "dii": "gbanàà",
+    "phonetique": "gbanaa",
+    "audio": "072_gbanaa.wav"
+  },
+  {
+    "francais": "village",
+    "dii": "kaa",
+    "phonetique": "kaa",
+    "audio": "073_kaa.wav"
+  },
+  {
+    "francais": "champ",
+    "dii": "bab",
+    "phonetique": "bab",
+    "audio": "074_bab.wav"
+  },
+  {
+    "francais": "eau",
+    "dii": "mam",
+    "phonetique": "mam",
+    "audio": "075_mam.wav"
+  },
+  {
+    "francais": "feu",
+    "dii": "vee",
+    "phonetique": "vee",
+    "audio": "076_vee.wav"
+  },
+  {
+    "francais": "soleil",
+    "dii": "záģa",
+    "phonetique": "zaga",
+    "audio": "077_zaga.wav"
+  },
+  {
+    "francais": "lune",
+    "dii": "sȩȩ",
+    "phonetique": "sɛɛ",
+    "audio": "078_see.wav"
+  },
+  {
+    "francais": "ciel",
+    "dii": "beʼ",
+    "phonetique": "be'",
+    "audio": "079_be_.wav"
+  },
+  {
+    "francais": "terre",
+    "dii": "hág",
+    "phonetique": "hag",
+    "audio": "080_hag.wav"
+  },
+  {
+    "francais": "pierre",
+    "dii": "ʼyɛg̀ɛ̀",
+    "phonetique": "yɛgɛ",
+    "audio": "081_yege.wav"
+  },
+  {
+    "francais": "arbre",
+    "dii": "laʼ",
+    "phonetique": "la'",
+    "audio": "082_la_.wav"
+  },
+  {
+    "francais": "herbe",
+    "dii": "hoḑ́",
+    "phonetique": "hod",
+    "audio": "083_hod.wav"
+  },
+  {
+    "francais": "animal",
+    "dii": "pʉ́g",
+    "phonetique": "pug",
+    "audio": "084_pug.wav"
+  },
+  {
+    "francais": "oiseau",
+    "dii": "nɔǵ",
+    "phonetique": "nɔg",
+    "audio": "085_nog.wav"
+  },
+  {
+    "francais": "poisson",
+    "dii": "zèʼ",
+    "phonetique": "ze'",
+    "audio": "086_ze_.wav"
+  },
+  {
+    "francais": "chien",
+    "dii": "yaʼ̧̀aḑ̀",
+    "phonetique": "ya'ad",
+    "audio": "087_ya_ad.wav"
+  },
+  {
+    "francais": "chat",
+    "dii": "bààtú",
+    "phonetique": "baatu",
+    "audio": "088_baatu.wav"
+  },
+  {
+    "francais": "vache",
+    "dii": "ndàà",
+    "phonetique": "ndaa",
+    "audio": "089_ndaa.wav"
+  },
+  {
+    "francais": "chèvre",
+    "dii": "ɓèè",
+    "phonetique": "ɓɛɛ",
+    "audio": "090_bee.wav"
+  },
+  {
+    "francais": "mouton",
+    "dii": "mbèè",
+    "phonetique": "mbɛɛ",
+    "audio": "091_mbee.wav"
+  },
+  {
+    "francais": "cheval",
+    "dii": "gòʼòy",
+    "phonetique": "go'oy",
+    "audio": "092_go_oy.wav"
+  },
+  {
+    "francais": "poule",
+    "dii": "nɔǵ fii",
+    "phonetique": "nɔg fii",
+    "audio": "093_nog_fii.wav"
+  },
+  {
+    "francais": "coq",
+    "dii": "nɔǵ vaà̧",
+    "phonetique": "nɔg vaa",
+    "audio": "094_nog_vaa.wav"
+  },
+  {
+    "francais": "oeuf",
+    "dii": "baʼ̧",
+    "phonetique": "ba'",
+    "audio": "095_ba_.wav"
+  },
+  {
+    "francais": "viande",
+    "dii": "kəm",
+    "phonetique": "kəm",
+    "audio": "096_kem.wav"
+  },
+  {
+    "francais": "mil",
+    "dii": "tʉd́",
+    "phonetique": "tud",
+    "audio": "097_tud.wav"
+  },
+  {
+    "francais": "igname",
+    "dii": "dʉb",
+    "phonetique": "dʉb",
+    "audio": "098_dub.wav"
+  },
+  {
+    "francais": "arachide",
+    "dii": "aà̧m̧̀",
+    "phonetique": "aam",
+    "audio": "099_aam.wav"
+  },
+  {
+    "francais": "maïs",
+    "dii": "nàm̀bàm̀",
+    "phonetique": "nambam",
+    "audio": "100_nambam.wav"
+  },
+  {
+    "francais": "manioc",
+    "dii": "mbàỳ",
+    "phonetique": "mbay",
+    "audio": "101_mbay.wav"
+  },
+  {
+    "francais": "haricot",
+    "dii": "hʉʼ",
+    "phonetique": "hʉ'",
+    "audio": "102_hu_.wav"
+  },
+  {
+    "francais": "banane",
+    "dii": "koņ̀̀",
+    "phonetique": "kon",
+    "audio": "103_kon.wav"
+  },
+  {
+    "francais": "mangue",
+    "dii": "máŋ́gɔl̀ɔŋ̀",
+    "phonetique": "mangɔlɔŋ",
+    "audio": "104_mangolong.wav"
+  },
+  {
+    "francais": "sel",
+    "dii": "tam̧",
+    "phonetique": "tam",
+    "audio": "105_tam.wav"
+  },
+  {
+    "francais": "eau de boisson",
+    "dii": "mam",
+    "phonetique": "mam",
+    "audio": "106_mam.wav"
+  },
+  {
+    "francais": "bière de mil",
+    "dii": "mgbaá̧",
+    "phonetique": "mgbaa",
+    "audio": "107_mgbaa.wav"
+  },
+  {
+    "francais": "vin de palme",
+    "dii": "dòò vàg",
+    "phonetique": "doo vag",
+    "audio": "108_doo_vag.wav"
+  },
+  {
+    "francais": "calebasse",
+    "dii": "ɗàg",
+    "phonetique": "ɗag",
+    "audio": "109_dag.wav"
+  },
+  {
+    "francais": "marmite",
+    "dii": "gbág",
+    "phonetique": "gbag",
+    "audio": "110_gbag.wav"
+  },
+  {
+    "francais": "couteau",
+    "dii": "pag",
+    "phonetique": "pag",
+    "audio": "111_pag.wav"
+  },
+  {
+    "francais": "hache",
+    "dii": "bə́g",
+    "phonetique": "bəg",
+    "audio": "112_beg.wav"
+  },
+  {
+    "francais": "lance",
+    "dii": "táa",
+    "phonetique": "taa",
+    "audio": "113_taa.wav"
+  },
+  {
+    "francais": "flèche",
+    "dii": "sɨɨ́",
+    "phonetique": "sɨɨ",
+    "audio": "114_sii.wav"
+  },
+  {
+    "francais": "arc",
+    "dii": "kpàà",
+    "phonetique": "kpaa",
+    "audio": "115_kpaa.wav"
+  },
+  {
+    "francais": "piège",
+    "dii": "zaŋ",
+    "phonetique": "zaŋ",
+    "audio": "116_zang.wav"
+  },
+  {
+    "francais": "chemin",
+    "dii": "hiņàà",
+    "phonetique": "hinaa",
+    "audio": "117_hinaa.wav"
+  },
+  {
+    "francais": "marché",
+    "dii": "lum",
+    "phonetique": "lum",
+    "audio": "118_lum.wav"
+  },
+  {
+    "francais": "argent",
+    "dii": "sɨɨdè",
+    "phonetique": "sɨɨde",
+    "audio": "119_siide.wav"
+  },
+  {
+    "francais": "travail",
+    "dii": "baʼad",
+    "phonetique": "ba'ad",
+    "audio": "120_ba_ad.wav"
+  },
+  {
+    "francais": "repos",
+    "dii": "nəə",
+    "phonetique": "nəə",
+    "audio": "121_neee.wav"
+  },
+  {
+    "francais": "danse",
+    "dii": "náb",
+    "phonetique": "nab",
+    "audio": "122_nab.wav"
+  },
+  {
+    "francais": "chanson",
+    "dii": "yéé",
+    "phonetique": "yee",
+    "audio": "123_yee.wav"
+  },
+  {
+    "francais": "parole",
+    "dii": "moo",
+    "phonetique": "moo",
+    "audio": "124_moo.wav"
+  },
+  {
+    "francais": "histoire",
+    "dii": "moo pàʼané",
+    "phonetique": "moo pa'ane",
+    "audio": "125_moo_pa_ane.wav"
+  },
+  {
+    "francais": "nom",
+    "dii": "yéé",
+    "phonetique": "yee",
+    "audio": "126_yee.wav"
+  },
+  {
+    "francais": "prénom (nom ajouté)",
+    "dii": "yéé ha\"ɨ́",
+    "phonetique": "yee haɨ",
+    "audio": "127_yee_hai.wav"
+  },
+  {
+    "francais": "Dieu",
+    "dii": "Tayɨɨ",
+    "phonetique": "Tayɨɨ",
+    "audio": "128_tayii.wav"
+  },
+  {
+    "francais": "esprit",
+    "dii": "yigid",
+    "phonetique": "yigid",
+    "audio": "129_yigid.wav"
+  },
+  {
+    "francais": "ancêtre",
+    "dii": "à yée",
+    "phonetique": "a yee",
+    "audio": "130_a_yee.wav"
+  },
+  {
+    "francais": "sorcellerie",
+    "dii": "mbʉǵʉ",
+    "phonetique": "mbugʉ",
+    "audio": "131_mbugu.wav"
+  },
+  {
+    "francais": "médicament",
+    "dii": "gam",
+    "phonetique": "gam",
+    "audio": "132_gam.wav"
+  },
+  {
+    "francais": "maladie",
+    "dii": "hoo̧",
+    "phonetique": "hoo",
+    "audio": "133_hoo.wav"
+  },
+  {
+    "francais": "mort",
+    "dii": "nɔm",
+    "phonetique": "nɔm",
+    "audio": "134_nom.wav"
+  },
+  {
+    "francais": "vie",
+    "dii": "vágád",
+    "phonetique": "vagad",
+    "audio": "135_vagad.wav"
+  },
+  {
+    "francais": "jour",
+    "dii": "báʼ",
+    "phonetique": "ba'",
+    "audio": "136_ba_.wav"
+  },
+  {
+    "francais": "nuit",
+    "dii": "vìd",
+    "phonetique": "vid",
+    "audio": "137_vid.wav"
+  },
+  {
+    "francais": "matin",
+    "dii": "yaģ kaʼ̧̀am̧",
+    "phonetique": "yag ka'am",
+    "audio": "138_yag_ka_am.wav"
+  },
+  {
+    "francais": "soir",
+    "dii": "mɛǹ̀",
+    "phonetique": "men",
+    "audio": "139_men.wav"
+  },
+  {
+    "francais": "aujourd'hui",
+    "dii": "ɓəə̀̀",
+    "phonetique": "ɓəə",
+    "audio": "140_beee.wav"
+  },
+  {
+    "francais": "hier",
+    "dii": "bán",
+    "phonetique": "ban",
+    "audio": "141_ban.wav"
+  },
+  {
+    "francais": "demain",
+    "dii": "yɔǵɔ́",
+    "phonetique": "yɔgɔ",
+    "audio": "142_yogo.wav"
+  },
+  {
+    "francais": "lundi",
+    "dii": "àltìnì",
+    "phonetique": "altini",
+    "audio": "143_altini.wav"
+  },
+  {
+    "francais": "mardi",
+    "dii": "sàlààsà",
+    "phonetique": "salaasa",
+    "audio": "144_salaasa.wav"
+  },
+  {
+    "francais": "mercredi",
+    "dii": "àlàrb̀à",
+    "phonetique": "alarba",
+    "audio": "145_alarba.wav"
+  },
+  {
+    "francais": "jeudi",
+    "dii": "àlàmììsà",
+    "phonetique": "alamiisa",
+    "audio": "146_alamiisa.wav"
+  },
+  {
+    "francais": "vendredi",
+    "dii": "zʉ̀m̀ɓààrè",
+    "phonetique": "zʉmɓaare",
+    "audio": "147_zumbaare.wav"
+  },
+  {
+    "francais": "samedi",
+    "dii": "àsàwə̀",
+    "phonetique": "asawə",
+    "audio": "148_asaw.wav"
+  },
+  {
+    "francais": "dimanche",
+    "dii": "àlàd",
+    "phonetique": "alad",
+    "audio": "149_alad.wav"
+  },
+  {
+    "francais": "mois",
+    "dii": "sȩȩ",
+    "phonetique": "sɛɛ",
+    "audio": "150_see.wav"
+  },
+  {
+    "francais": "année",
+    "dii": "veʼ",
+    "phonetique": "ve'",
+    "audio": "151_ve_.wav"
+  },
+  {
+    "francais": "saison des pluies",
+    "dii": "yɨǵ",
+    "phonetique": "yɨg",
+    "audio": "152_yig.wav"
+  },
+  {
+    "francais": "saison sèche",
+    "dii": "gaag",
+    "phonetique": "gaag",
+    "audio": "153_gaag.wav"
+  },
+  {
+    "francais": "froid",
+    "dii": "hoò̧m̧̀",
+    "phonetique": "hoom",
+    "audio": "154_hoom.wav"
+  },
+  {
+    "francais": "chaleur",
+    "dii": "foó̧̧́ píím",
+    "phonetique": "foo piim",
+    "audio": "155_foo_piim.wav"
+  },
+  {
+    "francais": "vent",
+    "dii": "sápéém",
+    "phonetique": "sapeem",
+    "audio": "156_sapeem.wav"
+  },
+  {
+    "francais": "pluie",
+    "dii": "mam",
+    "phonetique": "mam",
+    "audio": "157_mam.wav"
+  },
+  {
+    "francais": "tonnerre",
+    "dii": "boó̧̧́",
+    "phonetique": "boo",
+    "audio": "158_boo.wav"
+  },
+  {
+    "francais": "éclair",
+    "dii": "mam nìmní",
+    "phonetique": "mam nimni",
+    "audio": "159_mam_nimni.wav"
+  },
+  {
+    "francais": "arc-en-ciel",
+    "dii": "mam vȩŋ",
+    "phonetique": "mam veŋ",
+    "audio": "160_mam_veng.wav"
+  },
+  {
+    "francais": "montagne",
+    "dii": "gʉʉ",
+    "phonetique": "gʉʉ",
+    "audio": "161_guu.wav"
+  },
+  {
+    "francais": "rivière",
+    "dii": "zìŋ̀",
+    "phonetique": "ziŋ",
+    "audio": "162_zing.wav"
+  },
+  {
+    "francais": "forêt",
+    "dii": "kɔd̀",
+    "phonetique": "kɔd",
+    "audio": "163_kod.wav"
+  },
+  {
+    "francais": "brousse",
+    "dii": "hoḑ́",
+    "phonetique": "hod",
+    "audio": "164_hod.wav"
+  },
+  {
+    "francais": "grand",
+    "dii": "gboò̧̧̀",
+    "phonetique": "gboo",
+    "audio": "165_gboo.wav"
+  },
+  {
+    "francais": "petit",
+    "dii": "waa",
+    "phonetique": "waa",
+    "audio": "166_waa.wav"
+  },
+  {
+    "francais": "long",
+    "dii": "lʉǵʉd́",
+    "phonetique": "lugud",
+    "audio": "167_lugud.wav"
+  },
+  {
+    "francais": "court",
+    "dii": "duʼ̧u̧",
+    "phonetique": "du'u",
+    "audio": "168_du_u.wav"
+  },
+  {
+    "francais": "gros",
+    "dii": "kin",
+    "phonetique": "kin",
+    "audio": "169_kin.wav"
+  },
+  {
+    "francais": "mince",
+    "dii": "foó̧̧́ saŋ̧́́",
+    "phonetique": "foo saŋ",
+    "audio": "170_foo_sang.wav"
+  },
+  {
+    "francais": "haut",
+    "dii": "zʉ̀ʉ̀",
+    "phonetique": "zʉʉ",
+    "audio": "171_zuu.wav"
+  },
+  {
+    "francais": "bas",
+    "dii": "hágá",
+    "phonetique": "haga",
+    "audio": "172_haga.wav"
+  },
+  {
+    "francais": "profond",
+    "dii": "sú",
+    "phonetique": "su",
+    "audio": "173_su.wav"
+  },
+  {
+    "francais": "large",
+    "dii": "nèè",
+    "phonetique": "nee",
+    "audio": "174_nee.wav"
+  },
+  {
+    "francais": "étroit",
+    "dii": "ɓəə́",
+    "phonetique": "ɓəə",
+    "audio": "175_beee.wav"
+  },
+  {
+    "francais": "plein",
+    "dii": "hiʼ̧̀",
+    "phonetique": "hi'",
+    "audio": "176_hi_.wav"
+  },
+  {
+    "francais": "vide",
+    "dii": "leená",
+    "phonetique": "leena",
+    "audio": "177_leena.wav"
+  },
+  {
+    "francais": "bon",
+    "dii": "dʉʉ",
+    "phonetique": "dʉʉ",
+    "audio": "178_duu.wav"
+  },
+  {
+    "francais": "mauvais",
+    "dii": "ɓɨd́",
+    "phonetique": "ɓɨd",
+    "audio": "179_bid.wav"
+  },
+  {
+    "francais": "beau",
+    "dii": "dʉʉ",
+    "phonetique": "dʉʉ",
+    "audio": "180_duu.wav"
+  },
+  {
+    "francais": "joli",
+    "dii": "dʉʉ",
+    "phonetique": "dʉʉ",
+    "audio": "181_duu.wav"
+  },
+  {
+    "francais": "laid",
+    "dii": "ɓɨd́",
+    "phonetique": "ɓɨd",
+    "audio": "182_bid.wav"
+  },
+  {
+    "francais": "vieux (chose)",
+    "dii": "fə̀g",
+    "phonetique": "fəg",
+    "audio": "183_feg.wav"
+  },
+  {
+    "francais": "vieux (personne)",
+    "dii": "gboò̧ņ̀àà",
+    "phonetique": "gboonaa",
+    "audio": "184_gboonaa.wav"
+  },
+  {
+    "francais": "jeune (personne)",
+    "dii": "náásaa",
+    "phonetique": "naasaa",
+    "audio": "185_naasaa.wav"
+  },
+  {
+    "francais": "nouveau",
+    "dii": "ʼmàŋ̀",
+    "phonetique": "maŋ",
+    "audio": "186_mang.wav"
+  },
+  {
+    "francais": "chaud",
+    "dii": "píím",
+    "phonetique": "piim",
+    "audio": "187_piim.wav"
+  },
+  {
+    "francais": "froid (objet)",
+    "dii": "kaʼ̧́aḑ",
+    "phonetique": "ka'ad",
+    "audio": "188_ka_ad.wav"
+  },
+  {
+    "francais": "sec",
+    "dii": "ʼwɔǵ",
+    "phonetique": "wɔg",
+    "audio": "189_wog.wav"
+  },
+  {
+    "francais": "mouillé",
+    "dii": "haá̧ḑ",
+    "phonetique": "haad",
+    "audio": "190_haad.wav"
+  },
+  {
+    "francais": "propre",
+    "dii": "dȩʼ",
+    "phonetique": "de'",
+    "audio": "191_de_.wav"
+  },
+  {
+    "francais": "sale",
+    "dii": "lúgúd",
+    "phonetique": "lugud",
+    "audio": "192_lugud.wav"
+  },
+  {
+    "francais": "blanc",
+    "dii": "hèè",
+    "phonetique": "hɛɛ",
+    "audio": "193_heee.wav"
+  },
+  {
+    "francais": "noir",
+    "dii": "dìì",
+    "phonetique": "dii",
+    "audio": "194_dii.wav"
+  },
+  {
+    "francais": "rouge",
+    "dii": "yȩȩ́",
+    "phonetique": "yɛɛ",
+    "audio": "195_yeee.wav"
+  },
+  {
+    "francais": "vert",
+    "dii": "vȩʼ́ȩd",
+    "phonetique": "ve'ed",
+    "audio": "196_ve_ed.wav"
+  },
+  {
+    "francais": "jaune",
+    "dii": "kèʼèd pùʼ",
+    "phonetique": "ke'ed pu'",
+    "audio": "197_ke_ed_pu_.wav"
+  },
+  {
+    "francais": "bleu (foncé)",
+    "dii": "dìì",
+    "phonetique": "dii",
+    "audio": "198_dii.wav"
+  },
+  {
+    "francais": "clair",
+    "dii": "tú",
+    "phonetique": "tu",
+    "audio": "199_tu.wav"
+  },
+  {
+    "francais": "foncé",
+    "dii": "dìì",
+    "phonetique": "dii",
+    "audio": "200_dii.wav"
+  },
+  {
+    "francais": "frotter",
+    "dii": "kpòò",
+    "phonetique": "kpoo",
+    "audio": "201_kpoo.wav"
+  },
+  {
+    "francais": "laver (linge)",
+    "dii": "fʉ̀g",
+    "phonetique": "fʉg",
+    "audio": "202_fug.wav"
+  },
+  {
+    "francais": "sécher",
+    "dii": "ʼwɔ́",
+    "phonetique": "wɔ",
+    "audio": "203_wo.wav"
+  },
+  {
+    "francais": "allumer",
+    "dii": "kàb",
+    "phonetique": "kab",
+    "audio": "204_kab.wav"
+  },
+  {
+    "francais": "éteindre",
+    "dii": "nìm",
+    "phonetique": "nim",
+    "audio": "205_nim.wav"
+  },
+  {
+    "francais": "brûler",
+    "dii": "aņ",
+    "phonetique": "an",
+    "audio": "206_an.wav"
+  },
+  {
+    "francais": "coudre",
+    "dii": "sà",
+    "phonetique": "sa",
+    "audio": "207_sa.wav"
+  },
+  {
+    "francais": "tisser",
+    "dii": "tȩȩ̀̀",
+    "phonetique": "tɛɛ",
+    "audio": "208_teee.wav"
+  },
+  {
+    "francais": "tresser",
+    "dii": "kì",
+    "phonetique": "ki",
+    "audio": "209_ki.wav"
+  },
+  {
+    "francais": "nouer",
+    "dii": "ta",
+    "phonetique": "ta",
+    "audio": "210_ta.wav"
+  },
+  {
+    "francais": "dénouer",
+    "dii": "bùu",
+    "phonetique": "buu",
+    "audio": "211_buu.wav"
+  },
+  {
+    "francais": "creuser",
+    "dii": "kɛ̀",
+    "phonetique": "kɛ",
+    "audio": "212_ke.wav"
+  },
+  {
+    "francais": "enterrer",
+    "dii": "dɔd̀",
+    "phonetique": "dɔd",
+    "audio": "213_dod.wav"
+  },
+  {
+    "francais": "cacher",
+    "dii": "yʉ̀g",
+    "phonetique": "yʉg",
+    "audio": "214_yug.wav"
+  },
+  {
+    "francais": "trouver",
+    "dii": "nùŋ̀",
+    "phonetique": "nuŋ",
+    "audio": "215_nung.wav"
+  },
+  {
+    "francais": "chercher",
+    "dii": "sòò",
+    "phonetique": "soo",
+    "audio": "216_soo.wav"
+  },
+  {
+    "francais": "compter",
+    "dii": "wáʼ",
+    "phonetique": "wa'",
+    "audio": "217_wa_.wav"
+  },
+  {
+    "francais": "montrer",
+    "dii": "túʼ",
+    "phonetique": "tu'",
+    "audio": "218_tu_.wav"
+  },
+  {
+    "francais": "enseigner",
+    "dii": "túʼ",
+    "phonetique": "tu'",
+    "audio": "219_tu_.wav"
+  },
+  {
+    "francais": "apprendre",
+    "dii": "kúgu",
+    "phonetique": "kugu",
+    "audio": "220_kugu.wav"
+  },
+  {
+    "francais": "lire",
+    "dii": "záŋ́gà",
+    "phonetique": "zaŋga",
+    "audio": "221_zanga.wav"
+  },
+  {
+    "francais": "écrire",
+    "dii": "bíńda",
+    "phonetique": "bińda",
+    "audio": "222_binda.wav"
+  },
+  {
+    "francais": "dessiner",
+    "dii": "dȩȩ̀̀",
+    "phonetique": "dɛɛ",
+    "audio": "223_deee.wav"
+  },
+  {
+    "francais": "jouer",
+    "dii": "fóó",
+    "phonetique": "foo",
+    "audio": "224_foo.wav"
+  },
+  {
+    "francais": "danser",
+    "dii": "nàà",
+    "phonetique": "naa",
+    "audio": "225_naa.wav"
+  },
+  {
+    "francais": "se battre",
+    "dii": "gbɔń́",
+    "phonetique": "gbɔn",
+    "audio": "226_gbon.wav"
+  },
+  {
+    "francais": "tuer",
+    "dii": "nɔɔ̀",
+    "phonetique": "nɔɔ",
+    "audio": "227_nooo.wav"
+  },
+  {
+    "francais": "mourir",
+    "dii": "nɔɔ",
+    "phonetique": "nɔɔ",
+    "audio": "228_nooo.wav"
+  },
+  {
+    "francais": "vivre",
+    "dii": "zaà̧̧̀",
+    "phonetique": "zaa",
+    "audio": "229_zaa.wav"
+  },
+  {
+    "francais": "naître",
+    "dii": "haa̧̧",
+    "phonetique": "haa",
+    "audio": "230_haa.wav"
+  },
+  {
+    "francais": "grandir",
+    "dii": "naʼ",
+    "phonetique": "na'",
+    "audio": "231_na_.wav"
+  },
+  {
+    "francais": "vieillir",
+    "dii": "gboò̧̧̀",
+    "phonetique": "gboo",
+    "audio": "232_gboo.wav"
+  },
+  {
+    "francais": "se marier (homme)",
+    "dii": "éé",
+    "phonetique": "ee",
+    "audio": "233_ee.wav"
+  },
+  {
+    "francais": "se marier (femme)",
+    "dii": "làà wəə̧̧",
+    "phonetique": "laa wəə",
+    "audio": "234_laa_weee.wav"
+  },
+  {
+    "francais": "divorcer",
+    "dii": "(contexte)",
+    "phonetique": "",
+    "audio": "235_.wav"
+  },
+  {
+    "francais": "accoucher",
+    "dii": "síd",
+    "phonetique": "sid",
+    "audio": "236_sid.wav"
+  },
+  {
+    "francais": "soigner",
+    "dii": "zaà̧̧",
+    "phonetique": "zaa",
+    "audio": "237_zaa.wav"
+  },
+  {
+    "francais": "guérir",
+    "dii": "yʉd",
+    "phonetique": "yʉd",
+    "audio": "238_yud.wav"
+  },
+  {
+    "francais": "être malade",
+    "dii": "hoo̧̧ kɔǵɔ",
+    "phonetique": "hoo kɔgɔ",
+    "audio": "239_hoo_kogo.wav"
+  },
+  {
+    "francais": "avoir faim",
+    "dii": "gom̧ yà̧",
+    "phonetique": "gom ya",
+    "audio": "240_gom_ya.wav"
+  },
+  {
+    "francais": "avoir soif",
+    "dii": "mam ʼwɔǹnɔ́",
+    "phonetique": "mam wɔnnɔ",
+    "audio": "241_mam_wonno.wav"
+  },
+  {
+    "francais": "dormir",
+    "dii": "nə",
+    "phonetique": "nə",
+    "audio": "242_ne.wav"
+  },
+  {
+    "francais": "se reposer",
+    "dii": "nəə",
+    "phonetique": "nəə",
+    "audio": "243_neee.wav"
+  },
+  {
+    "francais": "rêver",
+    "dii": "nəd́ nəə̀g̀",
+    "phonetique": "nəd nəəg",
+    "audio": "244_ned_neeg.wav"
+  },
+  {
+    "francais": "s'habiller",
+    "dii": "dɔd́ saà̧m̧̀",
+    "phonetique": "dɔd saam",
+    "audio": "245_dod_saam.wav"
+  },
+  {
+    "francais": "se déshabiller",
+    "dii": "taà̧̧̀ saà̧m̧̀",
+    "phonetique": "taa saam",
+    "audio": "246_taa_saam.wav"
+  },
+  {
+    "francais": "se laver",
+    "dii": "woo",
+    "phonetique": "woo",
+    "audio": "247_woo.wav"
+  },
+  {
+    "francais": "se peigner",
+    "dii": "wɔd̀ yúú huʼ̧́",
+    "phonetique": "wɔd yuu hu'",
+    "audio": "248_wod_yuu_hu_.wav"
+  },
+  {
+    "francais": "se raser",
+    "dii": "yʉ̀",
+    "phonetique": "yʉ",
+    "audio": "249_yu.wav"
+  },
+  {
+    "francais": "se regarder",
+    "dii": "hò̧ foó̧̧́ wòò",
+    "phonetique": "ho foo woo",
+    "audio": "250_ho_foo_woo.wav"
+  },
+  {
+    "francais": "se souvenir",
+    "dii": "dȩʼ́",
+    "phonetique": "de'",
+    "audio": "251_de_.wav"
+  },
+  {
+    "francais": "oublier",
+    "dii": "záń",
+    "phonetique": "zan",
+    "audio": "252_zan.wav"
+  },
+  {
+    "francais": "espérer",
+    "dii": "(contexte)",
+    "phonetique": "",
+    "audio": "253_.wav"
+  },
+  {
+    "francais": "craindre",
+    "dii": "ndɔg̀",
+    "phonetique": "ndɔg",
+    "audio": "254_ndog.wav"
+  },
+  {
+    "francais": "aimer",
+    "dii": "hií̧̧́",
+    "phonetique": "hii",
+    "audio": "255_hii.wav"
+  },
+  {
+    "francais": "détester",
+    "dii": "máń",
+    "phonetique": "man",
+    "audio": "256_man.wav"
+  },
+  {
+    "francais": "se fâcher",
+    "dii": "kɔ́ zoó̧̧́ yȩȩ́",
+    "phonetique": "kɔ zoo yɛɛ",
+    "audio": "257_ko_zoo_yeee.wav"
+  },
+  {
+    "francais": "se calmer",
+    "dii": "kaʼ̧̀ zoó̧̧́",
+    "phonetique": "ka' zoo",
+    "audio": "258_ka__zoo.wav"
+  },
+  {
+    "francais": "s'inquiéter",
+    "dii": "nàm zoó̧̧́",
+    "phonetique": "nam zoo",
+    "audio": "259_nam_zoo.wav"
+  },
+  {
+    "francais": "se réjouir",
+    "dii": "fóo",
+    "phonetique": "foo",
+    "audio": "260_foo.wav"
+  },
+  {
+    "francais": "pleurer",
+    "dii": "kaŋ̧́́",
+    "phonetique": "kaŋ",
+    "audio": "261_kang.wav"
+  },
+  {
+    "francais": "rire",
+    "dii": "tʉ̀ʉ̀ vɨd́",
+    "phonetique": "tʉʉ vid",
+    "audio": "262_tuu_vid.wav"
+  },
+  {
+    "francais": "saluer",
+    "dii": "váʼ",
+    "phonetique": "va'",
+    "audio": "263_va_.wav"
+  },
+  {
+    "francais": "remercier",
+    "dii": "páʼá moo",
+    "phonetique": "pa'a moo",
+    "audio": "264_pa_a_moo.wav"
+  },
+  {
+    "francais": "demander pardon",
+    "dii": "kéé",
+    "phonetique": "kee",
+    "audio": "265_kee.wav"
+  },
+  {
+    "francais": "aider",
+    "dii": "màà",
+    "phonetique": "maa",
+    "audio": "266_maa.wav"
+  },
+  {
+    "francais": "donner",
+    "dii": "pʉ́",
+    "phonetique": "pʉ",
+    "audio": "267_pu.wav"
+  },
+  {
+    "francais": "recevoir",
+    "dii": "nùŋ̀",
+    "phonetique": "nuŋ",
+    "audio": "268_nung.wav"
+  },
+  {
+    "francais": "acheter",
+    "dii": "fȩȩ̀",
+    "phonetique": "fɛɛ",
+    "audio": "269_feee.wav"
+  },
+  {
+    "francais": "vendre",
+    "dii": "gí",
+    "phonetique": "gi",
+    "audio": "270_gi.wav"
+  },
+  {
+    "francais": "payer",
+    "dii": "sʉʉ́",
+    "phonetique": "sʉʉ",
+    "audio": "271_suu.wav"
+  },
+  {
+    "francais": "emprunter",
+    "dii": "lá",
+    "phonetique": "la",
+    "audio": "272_la.wav"
+  },
+  {
+    "francais": "prêter",
+    "dii": "(contexte)",
+    "phonetique": "",
+    "audio": "273_.wav"
+  },
+  {
+    "francais": "voler (dérober)",
+    "dii": "sʉ̀",
+    "phonetique": "sʉ",
+    "audio": "274_su.wav"
+  },
+  {
+    "francais": "mentir",
+    "dii": "kɔ́ vbád",
+    "phonetique": "kɔ vbad",
+    "audio": "275_ko_vbad.wav"
+  },
+  {
+    "francais": "dire la vérité",
+    "dii": "mòò yȩń́",
+    "phonetique": "moo yɛn",
+    "audio": "276_moo_yen.wav"
+  },
+  {
+    "francais": "discuter",
+    "dii": "fàn moo",
+    "phonetique": "fan moo",
+    "audio": "277_fan_moo.wav"
+  },
+  {
+    "francais": "se disputer",
+    "dii": "faŋ̧́́ moo",
+    "phonetique": "faŋ moo",
+    "audio": "278_fang_moo.wav"
+  },
+  {
+    "francais": "se réconcilier",
+    "dii": "toņ̀",
+    "phonetique": "ton",
+    "audio": "279_ton.wav"
+  },
+  {
+    "francais": "promettre",
+    "dii": "ta yaģ",
+    "phonetique": "ta yag",
+    "audio": "280_ta_yag.wav"
+  },
+  {
+    "francais": "refuser",
+    "dii": "fàà",
+    "phonetique": "faa",
+    "audio": "281_faa.wav"
+  },
+  {
+    "francais": "accepter",
+    "dii": "fȩȩ̀",
+    "phonetique": "fɛɛ",
+    "audio": "282_feee.wav"
+  },
+  {
+    "francais": "essayer",
+    "dii": "gʉ̀g",
+    "phonetique": "gʉg",
+    "audio": "283_gug.wav"
+  },
+  {
+    "francais": "réussir",
+    "dii": "nùŋ̀ ègzàmɛŋ́",
+    "phonetique": "nuŋ egzamɛŋ",
+    "audio": "284_nung_egzameng.wav"
+  },
+  {
+    "francais": "échouer",
+    "dii": "waá̧̧́",
+    "phonetique": "waa",
+    "audio": "285_waa.wav"
+  },
+  {
+    "francais": "préparer",
+    "dii": "mbɔǵ",
+    "phonetique": "mbɔg",
+    "audio": "286_mbog.wav"
+  },
+  {
+    "francais": "commencer",
+    "dii": "béʼ",
+    "phonetique": "be'",
+    "audio": "287_be_.wav"
+  },
+  {
+    "francais": "finir",
+    "dii": "ʼwáa",
+    "phonetique": "waa",
+    "audio": "288_waa.wav"
+  },
+  {
+    "francais": "continuer",
+    "dii": "dùù",
+    "phonetique": "duu",
+    "audio": "289_duu.wav"
+  },
+  {
+    "francais": "arrêter",
+    "dii": "dii",
+    "phonetique": "dii",
+    "audio": "290_dii.wav"
+  },
+  {
+    "francais": "changer",
+    "dii": "tìi",
+    "phonetique": "tii",
+    "audio": "291_tii.wav"
+  },
+  {
+    "francais": "ressembler",
+    "dii": "màn",
+    "phonetique": "man",
+    "audio": "292_man.wav"
+  },
+  {
+    "francais": "différer",
+    "dii": "kəd́",
+    "phonetique": "kəd",
+    "audio": "293_ked.wav"
+  },
+  {
+    "francais": "s'appeler",
+    "dii": "bèè yéé",
+    "phonetique": "bee yee",
+    "audio": "294_bee_yee.wav"
+  },
+  {
+    "francais": "habiter",
+    "dii": "mbàà",
+    "phonetique": "mbaa",
+    "audio": "295_mbaa.wav"
+  },
+  {
+    "francais": "voyager",
+    "dii": "ʼyȩḿ́",
+    "phonetique": "yɛm",
+    "audio": "296_yem.wav"
+  },
+  {
+    "francais": "arriver",
+    "dii": "yà̧",
+    "phonetique": "ya",
+    "audio": "297_ya.wav"
+  },
+  {
+    "francais": "quitter",
+    "dii": "lúú",
+    "phonetique": "luu",
+    "audio": "298_luu.wav"
+  },
+  {
+    "francais": "retourner",
+    "dii": "saà̧̧̀",
+    "phonetique": "saa",
+    "audio": "299_saa.wav"
+  },
+  {
+    "francais": "traverser",
+    "dii": "yaa̧̧",
+    "phonetique": "yaa",
+    "audio": "300_yaa.wav"
+  },
+  {
+    "francais": "le dos",
+    "dii": "kúsúgum",
+    "phonetique": "kusugum",
+    "audio": "301_kusugum.wav"
+  },
+  {
+    "francais": "le ventre",
+    "dii": "haģ",
+    "phonetique": "hag",
+    "audio": "302_hag.wav"
+  },
+  {
+    "francais": "le coeur",
+    "dii": "zoó̧̧́",
+    "phonetique": "zoo",
+    "audio": "303_zoo.wav"
+  },
+  {
+    "francais": "le sang",
+    "dii": "mɛm",
+    "phonetique": "mɛm",
+    "audio": "304_mem.wav"
+  },
+  {
+    "francais": "l'os",
+    "dii": "nɛŋ́́",
+    "phonetique": "nɛŋ",
+    "audio": "305_neng.wav"
+  },
+  {
+    "francais": "la peau",
+    "dii": "koó̧̧́",
+    "phonetique": "koo",
+    "audio": "306_koo.wav"
+  },
+  {
+    "francais": "le poil",
+    "dii": "gʉd",
+    "phonetique": "gud",
+    "audio": "307_gud.wav"
+  },
+  {
+    "francais": "la barbe",
+    "dii": "mbʉǵ",
+    "phonetique": "mbʉg",
+    "audio": "308_mbug.wav"
+  },
+  {
+    "francais": "la tête",
+    "dii": "yúú",
+    "phonetique": "yuu",
+    "audio": "309_yuu.wav"
+  },
+  {
+    "francais": "les cheveux",
+    "dii": "yúú huʼ̧́",
+    "phonetique": "yuu hu'",
+    "audio": "310_yuu_hu_.wav"
+  },
+  {
+    "francais": "le visage",
+    "dii": "tíí",
+    "phonetique": "tii",
+    "audio": "311_tii.wav"
+  },
+  {
+    "francais": "l'oeil",
+    "dii": "nɔɔ́́",
+    "phonetique": "nɔɔ",
+    "audio": "312_noo.wav"
+  },
+  {
+    "francais": "le nez",
+    "dii": "mìg",
+    "phonetique": "mig",
+    "audio": "313_mig.wav"
+  },
+  {
+    "francais": "la bouche",
+    "dii": "yaģ",
+    "phonetique": "yag",
+    "audio": "314_yag.wav"
+  },
+  {
+    "francais": "la langue (organe)",
+    "dii": "mɛɛ́́",
+    "phonetique": "mɛɛ",
+    "audio": "315_mee.wav"
+  },
+  {
+    "francais": "la dent",
+    "dii": "núʼ",
+    "phonetique": "nu'",
+    "audio": "316_nu_.wav"
+  },
+  {
+    "francais": "l'oreille",
+    "dii": "tɔǵ",
+    "phonetique": "tɔg",
+    "audio": "317_tog.wav"
+  },
+  {
+    "francais": "le cou",
+    "dii": "vəg",
+    "phonetique": "veg",
+    "audio": "318_veg.wav"
+  },
+  {
+    "francais": "l'épaule",
+    "dii": "bəgəm",
+    "phonetique": "begem",
+    "audio": "319_begem.wav"
+  },
+  {
+    "francais": "le bras",
+    "dii": "nag tág",
+    "phonetique": "nag tag",
+    "audio": "320_nag_tag.wav"
+  },
+  {
+    "francais": "la main",
+    "dii": "nag",
+    "phonetique": "nag",
+    "audio": "321_nag.wav"
+  },
+  {
+    "francais": "le doigt",
+    "dii": "nag vbaŋ",
+    "phonetique": "nag vbaŋ",
+    "audio": "322_nag_vbang.wav"
+  },
+  {
+    "francais": "l'ongle",
+    "dii": "nag fəŋ",
+    "phonetique": " nag fəŋ",
+    "audio": "323_nag_feng.wav"
+  },
+  {
+    "francais": "la poitrine",
+    "dii": "hàà",
+    "phonetique": "haa",
+    "audio": "324_haa.wav"
+  },
+  {
+    "francais": "le dos (partie)",
+    "dii": "pig",
+    "phonetique": "pig",
+    "audio": "325_pig.wav"
+  },
+  {
+    "francais": "le ventre (intérieur)",
+    "dii": "sii",
+    "phonetique": "sii",
+    "audio": "326_sii.wav"
+  },
+  {
+    "francais": "le nombril",
+    "dii": "kii",
+    "phonetique": "kii",
+    "audio": "327_kii.wav"
+  },
+  {
+    "francais": "la jambe",
+    "dii": "doo",
+    "phonetique": "doo",
+    "audio": "328_doo.wav"
+  },
+  {
+    "francais": "le pied",
+    "dii": "doo",
+    "phonetique": "doo",
+    "audio": "329_doo.wav"
+  },
+  {
+    "francais": "le genou",
+    "dii": "doo núug",
+    "phonetique": "doo nuug",
+    "audio": "330_doo_nuug.wav"
+  },
+  {
+    "francais": "la cuisse",
+    "dii": "gbʉʉg",
+    "phonetique": "gbʉʉg",
+    "audio": "331_gbuug.wav"
+  },
+  {
+    "francais": "le mollet",
+    "dii": "doo paʼ̧",
+    "phonetique": "doo pa'",
+    "audio": "332_doo_pa_.wav"
+  },
+  {
+    "francais": "le talon",
+    "dii": "doo ndʉǹdʉ̀ʉ̀",
+    "phonetique": "doo ndunduu",
+    "audio": "333_doo_ndunduu.wav"
+  },
+  {
+    "francais": "l'orteil",
+    "dii": "doo vbaŋ",
+    "phonetique": "doo vbaŋ",
+    "audio": "334_doo_vbang.wav"
+  },
+  {
+    "francais": "le corps",
+    "dii": "foó̧̧́",
+    "phonetique": "foo",
+    "audio": "335_foo.wav"
+  },
+  {
+    "francais": "la santé",
+    "dii": "daá̧m̧á",
+    "phonetique": "daama",
+    "audio": "336_daama.wav"
+  },
+  {
+    "francais": "la force",
+    "dii": "pɛḿ́",
+    "phonetique": "pɛm",
+    "audio": "337_pem.wav"
+  },
+  {
+    "francais": "la faiblesse",
+    "dii": "koģ̀om̧",
+    "phonetique": "kogom",
+    "audio": "338_kogom.wav"
+  },
+  {
+    "francais": "la peur",
+    "dii": "dʉ́ʉ́",
+    "phonetique": "dʉʉ",
+    "audio": "339_duu.wav"
+  },
+  {
+    "francais": "le courage",
+    "dii": "zoó̧̧́ ndaggɨ́",
+    "phonetique": "zoo ndaggi",
+    "audio": "340_zoo_ndaggi.wav"
+  },
+  {
+    "francais": "la honte",
+    "dii": "sȩḿ́",
+    "phonetique": "sɛm",
+    "audio": "341_sem.wav"
+  },
+  {
+    "francais": "la joie",
+    "dii": "zoó̧̧́ dȩ\"ȩ́",
+    "phonetique": "zoo de'e",
+    "audio": "342_zoo_de_e.wav"
+  },
+  {
+    "francais": "la tristesse",
+    "dii": "hò̧gom̧̀",
+    "phonetique": "hogom",
+    "audio": "343_hogom.wav"
+  },
+  {
+    "francais": "la colère",
+    "dii": "kɔɔ̀g̀",
+    "phonetique": "kɔɔg",
+    "audio": "344_koog.wav"
+  },
+  {
+    "francais": "l'amour",
+    "dii": "hií̧̧́",
+    "phonetique": "hii",
+    "audio": "345_hii.wav"
+  },
+  {
+    "francais": "l'amitié",
+    "dii": "dag gbòò",
+    "phonetique": "dag gboo",
+    "audio": "346_dag_gboo.wav"
+  },
+  {
+    "francais": "la haine",
+    "dii": "máń",
+    "phonetique": "man",
+    "audio": "347_man.wav"
+  },
+  {
+    "francais": "la guerre",
+    "dii": "sɨɨ",
+    "phonetique": "sii",
+    "audio": "348_sii.wav"
+  },
+  {
+    "francais": "la paix",
+    "dii": "kaʼ̧́aḑ",
+    "phonetique": "ka'ad",
+    "audio": "349_ka_ad.wav"
+  },
+  {
+    "francais": "le repos",
+    "dii": "nəə",
+    "phonetique": "nəə",
+    "audio": "351_nəə.wav"
+  },
+  {
+    "francais": "le sommeil",
+    "dii": "nəm",
+    "phonetique": "nem",
+    "audio": "352_nem.wav"
+  },
+  {
+    "francais": "le rêve",
+    "dii": "nəə̀g̀",
+    "phonetique": "nəəg",
+    "audio": "353_neeg.wav"
+  },
+  {
+    "francais": "la nourriture",
+    "dii": "hȩn lálɨ́",
+    "phonetique": "hen lali",
+    "audio": "354_hen_lali.wav"
+  },
+  {
+    "francais": "la boisson",
+    "dii": "hȩn zɔl̀ɨ́",
+    "phonetique": "hen zɔli",
+    "audio": "355_hen_zoli.wav"
+  },
+  {
+    "francais": "la cendre",
+    "dii": "huú̧m̧",
+    "phonetique": "huum",
+    "audio": "359_huum.wav"
+  },
+  {
+    "francais": "la poussière",
+    "dii": "kuug",
+    "phonetique": "kuug",
+    "audio": "360_kuug.wav"
+  },
+  {
+    "francais": "la boue",
+    "dii": "bəd",
+    "phonetique": "bed",
+    "audio": "361_bed.wav"
+  },
+  {
+    "francais": "le sable",
+    "dii": "sàgàd",
+    "phonetique": "sagad",
+    "audio": "363_sagad.wav"
+  },
+  {
+    "francais": "le prix",
+    "dii": "sɔǵ",
+    "phonetique": "sɔg",
+    "audio": "374_sog.wav"
+  },
+  {
+    "francais": "la dette",
+    "dii": "ɓòò",
+    "phonetique": "ɓoo",
+    "audio": "375_boo.wav"
+  },
+  {
+    "francais": "la richesse",
+    "dii": "nàà",
+    "phonetique": "naa",
+    "audio": "376_naa.wav"
+  },
+  {
+    "francais": "la pauvreté",
+    "dii": "gíḿ",
+    "phonetique": "gim",
+    "audio": "377_gim.wav"
+  },
+  {
+    "francais": "le garçon",
+    "dii": "wayée waa",
+    "phonetique": "wayee waa",
+    "audio": "382_wayee_waa.wav"
+  },
+  {
+    "francais": "la fille",
+    "dii": "wakȩȩ́ waa",
+    "phonetique": "wakɛɛ waa",
+    "audio": "383_wakee_waa.wav"
+  },
+  {
+    "francais": "le mari",
+    "dii": "wəə̧̧",
+    "phonetique": "wəə",
+    "audio": "384_weee.wav"
+  },
+  {
+    "francais": "la femme (épouse)",
+    "dii": "kȩȩ́",
+    "phonetique": "kɛɛ",
+    "audio": "385_kee.wav"
+  },
+  {
+    "francais": "l'ennemi",
+    "dii": "mààg",
+    "phonetique": "maag",
+    "audio": "390_maag.wav"
+  },
+  {
+    "francais": "l'étranger",
+    "dii": "gáá",
+    "phonetique": "gaa",
+    "audio": "391_gaa.wav"
+  },
+  {
+    "francais": "le voleur",
+    "dii": "líw",
+    "phonetique": "liw",
+    "audio": "392_liw.wav"
+  },
+  {
+    "francais": "le mensonge",
+    "dii": "vbád",
+    "phonetique": "vbad",
+    "audio": "393_vbad.wav"
+  },
+  {
+    "francais": "la vérité",
+    "dii": "góŋ́ga",
+    "phonetique": "goŋga",
+    "audio": "394_gonga.wav"
+  },
+  {
+    "francais": "la corde",
+    "dii": "zaŋ",
+    "phonetique": "zaŋ",
+    "audio": "395_zang.wav"
+  },
+  {
+    "francais": "le piège (collet)",
+    "dii": "ndòẁ",
+    "phonetique": "ndow",
+    "audio": "396_ndow.wav"
+  },
+  {
+    "francais": "le carquois",
+    "dii": "kəd",
+    "phonetique": "ked",
+    "audio": "397_ked.wav"
+  },
+  {
+    "francais": "le sac",
+    "dii": "kəə́",
+    "phonetique": "kəə",
+    "audio": "398_keee.wav"
+  },
+  {
+    "francais": "la natte",
+    "dii": "píg",
+    "phonetique": "pig",
+    "audio": "399_pig.wav"
+  },
+  {
+    "francais": "le lit",
+    "dii": "leesò",
+    "phonetique": "leeso",
+    "audio": "400_leso.wav"
+  },
+  {
+    "francais": "la porte",
+    "dii": "yaģníim",
+    "phonetique": "yagniim",
+    "audio": "401_yagniim.wav"
+  },
+  {
+    "francais": "le mur",
+    "dii": "gbɔm̀̀və̀g",
+    "phonetique": "gbomveg",
+    "audio": "402_gbomveg.wav"
+  },
+  {
+    "francais": "le toit",
+    "dii": "kuu",
+    "phonetique": "kuu",
+    "audio": "403_kuu.wav"
+  },
+  {
+    "francais": "la case",
+    "dii": "wàà",
+    "phonetique": "waa",
+    "audio": "404_waa.wav"
+  },
+  {
+    "francais": "la cour",
+    "dii": "nàʼàm",
+    "phonetique": "na'am",
+    "audio": "405_na_am.wav"
+  },
+  {
+    "francais": "le grenier",
+    "dii": "aa̧̧",
+    "phonetique": "aa",
+    "audio": "406_aa.wav"
+  },
+  {
+    "francais": "la cuisine",
+    "dii": "kísìǹ",
+    "phonetique": "kisin",
+    "audio": "407_kisin.wav"
+  },
+  {
+    "francais": "le village",
+    "dii": "kaa",
+    "phonetique": "kaa",
+    "audio": "408_kaa.wav"
+  },
+  {
+    "francais": "la chefferie",
+    "dii": "gbanàà",
+    "phonetique": "gbanaa",
+    "audio": "409_gbanaa.wav"
+  },
+  {
+    "francais": "la place publique",
+    "dii": "nànàà",
+    "phonetique": "nanaa",
+    "audio": "410_nanaa.wav"
+  },
+  {
+    "francais": "le marché",
+    "dii": "lum",
+    "phonetique": "lum",
+    "audio": "411_lum.wav"
+  },
+  {
+    "francais": "le chemin",
+    "dii": "hiņàà",
+    "phonetique": "hinaa",
+    "audio": "412_hinaa.wav"
+  },
+  {
+    "francais": "la route",
+    "dii": "nàgànágá",
+    "phonetique": "naganaga",
+    "audio": "413_naganaga.wav"
+  },
+  {
+    "francais": "le pont",
+    "dii": "dȩŋ",
+    "phonetique": "deŋ",
+    "audio": "414_deng.wav"
+  },
+  {
+    "francais": "le gué",
+    "dii": "dȩŋ",
+    "phonetique": "deŋ",
+    "audio": "415_deng.wav"
+  },
+  {
+    "francais": "l'eau",
+    "dii": "mam",
+    "phonetique": "mam",
+    "audio": "416_mam.wav"
+  },
+  {
+    "francais": "la source",
+    "dii": "dəə mam",
+    "phonetique": "dəə mam",
+    "audio": "417_deee_mam.wav"
+  },
+  {
+    "francais": "le puits",
+    "dii": "zɔg̀",
+    "phonetique": "zɔg",
+    "audio": "418_zog.wav"
+  },
+  {
+    "francais": "la rivière",
+    "dii": "zìŋ̀",
+    "phonetique": "ziŋ",
+    "audio": "419_zing.wav"
+  },
+  {
+    "francais": "la montagne",
+    "dii": "gʉʉ",
+    "phonetique": "gʉʉ",
+    "audio": "420_guu.wav"
+  },
+  {
+    "francais": "la forêt (dense)",
+    "dii": "hʉʉ",
+    "phonetique": "hʉʉ",
+    "audio": "421_huu.wav"
+  },
+  {
+    "francais": "la brousse",
+    "dii": "hó̧g",
+    "phonetique": "hog",
+    "audio": "422_hog.wav"
+  },
+  {
+    "francais": "le champ",
+    "dii": "bab",
+    "phonetique": "bab",
+    "audio": "423_bab.wav"
+  },
+  {
+    "francais": "le sillon",
+    "dii": "yaģ̀à̧",
+    "phonetique": "yaga",
+    "audio": "424_yaga.wav"
+  },
+  {
+    "francais": "l'igname",
+    "dii": "dʉb",
+    "phonetique": "dʉb",
+    "audio": "425_dub.wav"
+  },
+  {
+    "francais": "le mil",
+    "dii": "tʉd́",
+    "phonetique": "tʉd",
+    "audio": "426_tud.wav"
+  },
+  {
+    "francais": "le maïs",
+    "dii": "nàm̀bàm̀",
+    "phonetique": "nambam",
+    "audio": "427_nambam.wav"
+  },
+  {
+    "francais": "l'arachide",
+    "dii": "aà̧m̧̀",
+    "phonetique": "aam",
+    "audio": "428_aam.wav"
+  },
+  {
+    "francais": "le haricot",
+    "dii": "hʉʼ",
+    "phonetique": "hʉ'",
+    "audio": "429_hu_.wav"
+  },
+  {
+    "francais": "le manioc",
+    "dii": "mbàỳ",
+    "phonetique": "mbay",
+    "audio": "430_mbay.wav"
+  },
+  {
+    "francais": "la patate douce",
+    "dii": "dəmbəə̀̀",
+    "phonetique": "dəmbəə",
+    "audio": "431_dembeee.wav"
+  },
+  {
+    "francais": "la banane",
+    "dii": "koņ̀̀",
+    "phonetique": "kon",
+    "audio": "432_kon.wav"
+  },
+  {
+    "francais": "la mangue",
+    "dii": "máŋ́gɔl̀ɔŋ̀",
+    "phonetique": "mangɔlɔŋ",
+    "audio": "433_mangolong.wav"
+  },
+  {
+    "francais": "le goyavier",
+    "dii": "bèbè",
+    "phonetique": "bebe",
+    "audio": "434_bebe.wav"
+  },
+  {
+    "francais": "le citron",
+    "dii": "ləmɔ́",
+    "phonetique": "ləmɔ",
+    "audio": "435_lemo.wav"
+  },
+  {
+    "francais": "le sel",
+    "dii": "tam̧",
+    "phonetique": "tam",
+    "audio": "436_tam.wav"
+  },
+  {
+    "francais": "le sucre",
+    "dii": "tam̧ zɨǵɨd",
+    "phonetique": "tam zigid",
+    "audio": "437_tam_zigid.wav"
+  },
+  {
+    "francais": "l'huile",
+    "dii": "kúḿ",
+    "phonetique": "kum",
+    "audio": "438_kum.wav"
+  },
+  {
+    "francais": "la viande",
+    "dii": "kəm",
+    "phonetique": "kəm",
+    "audio": "439_kem.wav"
+  },
+  {
+    "francais": "le poisson",
+    "dii": "zèʼ",
+    "phonetique": "ze'",
+    "audio": "440_ze_.wav"
+  },
+  {
+    "francais": "l'oeuf",
+    "dii": "baʼ̧",
+    "phonetique": "ba'",
+    "audio": "441_ba_.wav"
+  },
+  {
+    "francais": "le lait",
+    "dii": "vaa̧̧",
+    "phonetique": "vaa",
+    "audio": "442_vaa.wav"
+  },
+  {
+    "francais": "le fromage",
+    "dii": "(concept non traditionnel)",
+    "phonetique": "",
+    "audio": "443_.wav"
+  },
+  {
+    "francais": "le couscous",
+    "dii": "nan",
+    "phonetique": "nan",
+    "audio": "444_nan.wav"
+  },
+  {
+    "francais": "la bouillie",
+    "dii": "daŋ",
+    "phonetique": "daŋ",
+    "audio": "445_dang.wav"
+  },
+  {
+    "francais": "la bière de mil",
+    "dii": "dòò",
+    "phonetique": "doo",
+    "audio": "446_doo.wav"
+  },
+  {
+    "francais": "le vin de palme",
+    "dii": "dòò vàg",
+    "phonetique": "doo vag",
+    "audio": "447_doo_vag.wav"
+  },
+  {
+    "francais": "l'eau (à boire)",
+    "dii": "mam",
+    "phonetique": "mam",
+    "audio": "448_mam.wav"
+  },
+  {
+    "francais": "le feu",
+    "dii": "vee",
+    "phonetique": "vee",
+    "audio": "449_vee.wav"
+  },
+  {
+    "francais": "le bois",
+    "dii": "laʼ",
+    "phonetique": "la'",
+    "audio": "450_la_.wav"
+  },
+  {
+    "francais": "la braise",
+    "dii": "yɨg",
+    "phonetique": "yig",
+    "audio": "451_yig.wav"
+  },
+  {
+    "francais": "la flamme",
+    "dii": "vee nɔɔ́́",
+    "phonetique": "vee nɔɔ",
+    "audio": "452_vee_noo.wav"
+  },
+  {
+    "francais": "la fumée",
+    "dii": "nim",
+    "phonetique": "nim",
+    "audio": "453_nim.wav"
+  },
+  {
+    "francais": "la cendre",
+    "dii": "huú̧m̧",
+    "phonetique": "huum",
+    "audio": "454_huum.wav"
+  },
+  {
+    "francais": "le fer",
+    "dii": "hɨɨ",
+    "phonetique": "hii",
+    "audio": "455_hii.wav"
+  },
+  {
+    "francais": "le couteau",
+    "dii": "pag",
+    "phonetique": "pag",
+    "audio": "456_pag.wav"
+  },
+  {
+    "francais": "la hache",
+    "dii": "bə́g",
+    "phonetique": "bəg",
+    "audio": "457_beg.wav"
+  },
+  {
+    "francais": "la machette",
+    "dii": "àddá",
+    "phonetique": "adda",
+    "audio": "458_adda.wav"
+  },
+  {
+    "francais": "la lance",
+    "dii": "táa",
+    "phonetique": "taa",
+    "audio": "459_taa.wav"
+  },
+  {
+    "francais": "la flèche",
+    "dii": "sɨɨ́",
+    "phonetique": "sii",
+    "audio": "460_sii.wav"
+  },
+  {
+    "francais": "l'arc",
+    "dii": "kpàà",
+    "phonetique": "kpaa",
+    "audio": "461_kpaa.wav"
+  },
+  {
+    "francais": "le fusil",
+    "dii": "bundukaa",
+    "phonetique": "bundukaa",
+    "audio": "462_bundukaa.wav"
+  },
+  {
+    "francais": "la poudre (à canon)",
+    "dii": "(contexte)",
+    "phonetique": "",
+    "audio": "463_.wav"
+  },
+  {
+    "francais": "le piège",
+    "dii": "zaŋ",
+    "phonetique": "zaŋ",
+    "audio": "464_zang.wav"
+  },
+  {
+    "francais": "le filet",
+    "dii": "kȩgȩ",
+    "phonetique": "kege",
+    "audio": "465_kege.wav"
+  },
+  {
+    "francais": "l'hameçon",
+    "dii": "kàɓʉ̀ỳ",
+    "phonetique": "kaɓʉy",
+    "audio": "466_kabuy.wav"
+  },
+  {
+    "francais": "le pagne",
+    "dii": "saà̧m̧̀",
+    "phonetique": "saam",
+    "audio": "467_saam.wav"
+  },
+  {
+    "francais": "le vêtement",
+    "dii": "saà̧m̧̀",
+    "phonetique": "saam",
+    "audio": "468_saam.wav"
+  },
+  {
+    "francais": "le chapeau",
+    "dii": "fȩmee",
+    "phonetique": "fɛmee",
+    "audio": "469_femee.wav"
+  },
+  {
+    "francais": "la sandale",
+    "dii": "tɛǵɛ́",
+    "phonetique": "tɛgɛ",
+    "audio": "470_tege.wav"
+  },
+  {
+    "francais": "la chaussure",
+    "dii": "tɛǵɛ́",
+    "phonetique": "tɛgɛ",
+    "audio": "471_tege.wav"
+  },
+  {
+    "francais": "le collier",
+    "dii": "zaŋ",
+    "phonetique": "zaŋ",
+    "audio": "472_zang.wav"
+  },
+  {
+    "francais": "le bracelet",
+    "dii": "vaģ̀à̧",
+    "phonetique": "vaga",
+    "audio": "473_vaga.wav"
+  },
+  {
+    "francais": "la bague",
+    "dii": "ka nag",
+    "phonetique": "ka nag",
+    "audio": "474_ka_nag.wav"
+  },
+  {
+    "francais": "le miroir",
+    "dii": "daadugèè",
+    "phonetique": "daadugee",
+    "audio": "475_daadugee.wav"
+  },
+  {
+    "francais": "le peigne",
+    "dii": "(contexte)",
+    "phonetique": "",
+    "audio": "476_.wav"
+  },
+  {
+    "francais": "le savon",
+    "dii": "tam̧ saà̧m̧̀",
+    "phonetique": "tam saam",
+    "audio": "477_tam_saam.wav"
+  },
+  {
+    "francais": "le parfum",
+    "dii": "zʉ̀gʉ̀",
+    "phonetique": "zʉgʉ",
+    "audio": "478_zugu.wav"
+  },
+  {
+    "francais": "la maladie",
+    "dii": "hoo̧̧",
+    "phonetique": "hoo",
+    "audio": "479_hoo.wav"
+  },
+  {
+    "francais": "la fièvre",
+    "dii": "foó̧̧́ píím",
+    "phonetique": "foo piim",
+    "audio": "480_foo_piim.wav"
+  },
+  {
+    "francais": "la toux",
+    "dii": "koʼ̧̀ò̧",
+    "phonetique": "ko'o",
+    "audio": "481_ko_o.wav"
+  },
+  {
+    "francais": "la plaie",
+    "dii": "ndɔǵ",
+    "phonetique": "ndɔg",
+    "audio": "482_ndog.wav"
+  },
+  {
+    "francais": "le médicament",
+    "dii": "gam",
+    "phonetique": "gam",
+    "audio": "483_gam.wav"
+  },
+  {
+    "francais": "le poison",
+    "dii": "nɔŋ",
+    "phonetique": "nɔŋ",
+    "audio": "484_nong.wav"
+  },
+  {
+    "francais": "le remède",
+    "dii": "gam",
+    "phonetique": "gam",
+    "audio": "485_gam.wav"
+  },
+  {
+    "francais": "le sorcier",
+    "dii": "mbʉǵʉ",
+    "phonetique": "mbʉgʉ",
+    "audio": "486_mbugu.wav"
+  },
+  {
+    "francais": "la sorcellerie",
+    "dii": "mbʉǵʉ",
+    "phonetique": "mbʉgʉ",
+    "audio": "487_mbugu.wav"
+  },
+  {
+    "francais": "le fétiche",
+    "dii": "gam",
+    "phonetique": "gam",
+    "audio": "488_gam.wav"
+  },
+  {
+    "francais": "l'incirconcis",
+    "dii": "zaga",
+    "phonetique": "zaga",
+    "audio": "489_zaga.wav"
+  },
+  {
+    "francais": "le circoncis",
+    "dii": "doŋ̧̀",
+    "phonetique": "doŋ",
+    "audio": "490_dong.wav"
+  },
+  {
+    "francais": "la circoncision",
+    "dii": "dò̧ŋ dɔǹné",
+    "phonetique": "doŋ dɔnne",
+    "audio": "491_dong_donne.wav"
+  },
+  {
+    "francais": "la danse",
+    "dii": "náb",
+    "phonetique": "nab",
+    "audio": "492_nab.wav"
+  },
+  {
+    "francais": "le tam-tam",
+    "dii": "dɛǹ̀",
+    "phonetique": "dɛn",
+    "audio": "493_den.wav"
+  },
+  {
+    "francais": "la cloche",
+    "dii": "kən",
+    "phonetique": "kən",
+    "audio": "494_ken.wav"
+  },
+  {
+    "francais": "la trompette",
+    "dii": "gaʼ̧̀",
+    "phonetique": "ga'",
+    "audio": "495_ga_.wav"
+  },
+  {
+    "francais": "le masque",
+    "dii": "faa̧̧",
+    "phonetique": "faa",
+    "audio": "496_faa.wav"
+  },
+  {
+    "francais": "le proverbe",
+    "dii": "gɛŋ̀",
+    "phonetique": "gɛŋ",
+    "audio": "497_geng.wav"
+  },
+  {
+    "francais": "l'énigme",
+    "dii": "hȩn saa̧ļȩ́",
+    "phonetique": "hen saale",
+    "audio": "498_hen_saale.wav"
+  },
+  {
+    "francais": "le conte",
+    "dii": "moo pàʼané",
+    "phonetique": "moo pa'ane",
+    "audio": "499_moo_pa_ane.wav"
+  },
+  {
+    "francais": "la nouvelle",
+    "dii": "moo too̧̧ 'màŋ̀",
+    "phonetique": "moo too maŋ",
+    "audio": "500_moo_too_mang.wav"
+  },
+  {
+    "francais": "la chefferie",
+    "dii": "gbanàà",
+    "phonetique": "gbanaa",
+    "audio": "501_gbanaa.wav"
+  },
+  {
+    "francais": "le villageois",
+    "dii": "nán kaa",
+    "phonetique": "nan kaa",
+    "audio": "502_nan_kaa.wav"
+  },
+  {
+    "francais": "la case de femme",
+    "dii": "libɔg̀",
+    "phonetique": "libɔg",
+    "audio": "503_libog.wav"
+  },
+  {
+    "francais": "la cuisine (pièce)",
+    "dii": "kísìǹ",
+    "phonetique": "kisin",
+    "audio": "504_kisin.wav"
+  },
+  {
+    "francais": "le foyer (pierres)",
+    "dii": "səgə",
+    "phonetique": "səgə",
+    "audio": "505_sege.wav"
+  },
+  {
+    "francais": "la natte de sol",
+    "dii": "píg",
+    "phonetique": "pig",
+    "audio": "506_pig.wav"
+  },
+  {
+    "francais": "l'oreiller",
+    "dii": "pílò",
+    "phonetique": "pilo",
+    "audio": "507_pilo.wav"
+  },
+  {
+    "francais": "la couverture",
+    "dii": "bʉrkʉ́",
+    "phonetique": "burku",
+    "audio": "508_burku.wav"
+  },
+  {
+    "francais": "le mortier (à piler)",
+    "dii": "súú",
+    "phonetique": "suu",
+    "audio": "509_suu.wav"
+  },
+  {
+    "francais": "le pilon",
+    "dii": "laʼ súú",
+    "phonetique": "la' suu",
+    "audio": "510_la__suu.wav"
+  },
+  {
+    "francais": "le tamis",
+    "dii": "kaà̧ņ̀",
+    "phonetique": "kaan",
+    "audio": "511_kaan.wav"
+  },
+  {
+    "francais": "la bouillie",
+    "dii": "daŋ",
+    "phonetique": "daŋ",
+    "audio": "512_dang.wav"
+  },
+  {
+    "francais": "le couscous",
+    "dii": "nan",
+    "phonetique": "nan",
+    "audio": "513_nan.wav"
+  },
+  {
+    "francais": "la sauce",
+    "dii": "wiʼ",
+    "phonetique": "wi'",
+    "audio": "514_wi_.wav"
+  },
+  {
+    "francais": "le gombo",
+    "dii": "hɔɔ̀g̀",
+    "phonetique": "hɔɔg",
+    "audio": "515_hoog.wav"
+  },
+  {
+    "francais": "la patate douce",
+    "dii": "dəmbəə̀̀",
+    "phonetique": "dəmbəə",
+    "audio": "516_dembeee.wav"
+  },
+  {
+    "francais": "le taro (macabo)",
+    "dii": "ɓád",
+    "phonetique": "ɓad",
+    "audio": "517_bad.wav"
+  },
+  {
+    "francais": "le piment",
+    "dii": "ndʉŋ́́",
+    "phonetique": "nduŋ",
+    "audio": "518_ndung.wav"
+  },
+  {
+    "francais": "l'huile",
+    "dii": "kúḿ",
+    "phonetique": "kum",
+    "audio": "519_kum.wav"
+  },
+  {
+    "francais": "le beurre de karité",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "520_.wav"
+  },
+  {
+    "francais": "le miel",
+    "dii": "nàam",
+    "phonetique": "naam",
+    "audio": "521_naam.wav"
+  },
+  {
+    "francais": "le sucre",
+    "dii": "tam̧ zɨǵɨd",
+    "phonetique": "tam zɨgɨd",
+    "audio": "522_tam_zigid.wav"
+  },
+  {
+    "francais": "la bière (de mil)",
+    "dii": "dòò",
+    "phonetique": "doo",
+    "audio": "523_doo.wav"
+  },
+  {
+    "francais": "l'eau de boisson",
+    "dii": "mam",
+    "phonetique": "mam",
+    "audio": "524_mam.wav"
+  },
+  {
+    "francais": "le feu",
+    "dii": "vee",
+    "phonetique": "vee",
+    "audio": "525_vee.wav"
+  },
+  {
+    "francais": "le bois de chauffage",
+    "dii": "laʼ háá",
+    "phonetique": "la' haa",
+    "audio": "526_la__haa.wav"
+  },
+  {
+    "francais": "la braise",
+    "dii": "yɨg",
+    "phonetique": "yɨg",
+    "audio": "527_yig.wav"
+  },
+  {
+    "francais": "la cendre",
+    "dii": "huú̧m̧",
+    "phonetique": "huum",
+    "audio": "528_huum.wav"
+  },
+  {
+    "francais": "la fumée",
+    "dii": "nim",
+    "phonetique": "nim",
+    "audio": "529_nim.wav"
+  },
+  {
+    "francais": "la flamme",
+    "dii": "vee nɔɔ́́",
+    "phonetique": "vee nɔɔ",
+    "audio": "530_vee_noo.wav"
+  },
+  {
+    "francais": "le trou",
+    "dii": "dəə",
+    "phonetique": "dəə",
+    "audio": "531_deee.wav"
+  },
+  {
+    "francais": "la fosse (piège)",
+    "dii": "ɓúy",
+    "phonetique": "ɓuy",
+    "audio": "532_buy.wav"
+  },
+  {
+    "francais": "la termitière",
+    "dii": "gìmsìì",
+    "phonetique": "gimsii",
+    "audio": "533_gimsii.wav"
+  },
+  {
+    "francais": "la fourmi",
+    "dii": "nɔǹɔb́",
+    "phonetique": "nɔnɔb",
+    "audio": "534_nonob.wav"
+  },
+  {
+    "francais": "la mouche",
+    "dii": "vam",
+    "phonetique": "vam",
+    "audio": "535_vam.wav"
+  },
+  {
+    "francais": "le moustique",
+    "dii": "vád",
+    "phonetique": "vad",
+    "audio": "536_vad.wav"
+  },
+  {
+    "francais": "la guêpe",
+    "dii": "tàlàŋ̀",
+    "phonetique": "talaŋ",
+    "audio": "537_talang.wav"
+  },
+  {
+    "francais": "l'abeille",
+    "dii": "nàam",
+    "phonetique": "naam",
+    "audio": "538_naam.wav"
+  },
+  {
+    "francais": "le scorpion",
+    "dii": "nɛɛg",
+    "phonetique": "nɛɛg",
+    "audio": "539_neeg.wav"
+  },
+  {
+    "francais": "l'araignée",
+    "dii": "sʉśʉʉ",
+    "phonetique": "susuu",
+    "audio": "540_susuu.wav"
+  },
+  {
+    "francais": "le mille-pattes",
+    "dii": "hȩh̀ȩȩgɨd",
+    "phonetique": "heheegid",
+    "audio": "541_heheegid.wav"
+  },
+  {
+    "francais": "le pou",
+    "dii": "go̧go̧",
+    "phonetique": "gogo",
+    "audio": "542_gogo.wav"
+  },
+  {
+    "francais": "la puce",
+    "dii": "tàʼ təŋ̀",
+    "phonetique": "ta' teŋ",
+    "audio": "543_ta__teng.wav"
+  },
+  {
+    "francais": "la tique",
+    "dii": "zȩʼ̀ȩǹ",
+    "phonetique": "ze'en",
+    "audio": "544_ze_en.wav"
+  },
+  {
+    "francais": "la chenille",
+    "dii": "gaʼad",
+    "phonetique": "ga'ad",
+    "audio": "545_ga_ad.wav"
+  },
+  {
+    "francais": "le ver de terre",
+    "dii": "gbɔm̀̀sɔɔ̀g̀",
+    "phonetique": "gbɔmsɔɔg",
+    "audio": "546_gbomsoog.wav"
+  },
+  {
+    "francais": "l'escargot",
+    "dii": "ʼwəʼ́wəə́́",
+    "phonetique": "we'wee",
+    "audio": "547_we__wee.wav"
+  },
+  {
+    "francais": "la grenouille",
+    "dii": "bùbùgum",
+    "phonetique": "bubugum",
+    "audio": "548_bubugum.wav"
+  },
+  {
+    "francais": "le crapaud",
+    "dii": "bùbùgum",
+    "phonetique": "bubugum",
+    "audio": "549_bubugum.wav"
+  },
+  {
+    "francais": "le lézard",
+    "dii": "zɨɨ̀g",
+    "phonetique": "zɨɨg",
+    "audio": "550_ziig.wav"
+  },
+  {
+    "francais": "le caméléon",
+    "dii": "yaỳ̧aģ̀am̧̀",
+    "phonetique": "yayagam",
+    "audio": "551_yayagam.wav"
+  },
+  {
+    "francais": "le serpent",
+    "dii": "bɨɨg",
+    "phonetique": "bɨɨg",
+    "audio": "552_biig.wav"
+  },
+  {
+    "francais": "le python",
+    "dii": "bɨɨg kaa",
+    "phonetique": "bɨɨg kaa",
+    "audio": "553_biig_kaa.wav"
+  },
+  {
+    "francais": "la vipère",
+    "dii": "kpùù",
+    "phonetique": "kpuu",
+    "audio": "554_kpuu.wav"
+  },
+  {
+    "francais": "le crocodile (caïman)",
+    "dii": "kəg̀ə̀",
+    "phonetique": "kəgə",
+    "audio": "555_kege.wav"
+  },
+  {
+    "francais": "la tortue",
+    "dii": "kpəəgəd́",
+    "phonetique": "kpəəged",
+    "audio": "556_kpeeeged.wav"
+  },
+  {
+    "francais": "le poisson",
+    "dii": "zèʼ",
+    "phonetique": "ze'",
+    "audio": "557_ze_.wav"
+  },
+  {
+    "francais": "le silure (poisson-chat)",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "558_.wav"
+  },
+  {
+    "francais": "la carpe",
+    "dii": "pee",
+    "phonetique": "pee",
+    "audio": "559_pee.wav"
+  },
+  {
+    "francais": "l'hippopotame",
+    "dii": "zòʼòm",
+    "phonetique": "zo'om",
+    "audio": "560_zo_om.wav"
+  },
+  {
+    "francais": "l'éléphant",
+    "dii": "bàl̀",
+    "phonetique": "bal",
+    "audio": "561_bal.wav"
+  },
+  {
+    "francais": "le lion",
+    "dii": "kəə",
+    "phonetique": "kəə",
+    "audio": "562_keee.wav"
+  },
+  {
+    "francais": "la panthère",
+    "dii": "zág",
+    "phonetique": "zag",
+    "audio": "563_zag.wav"
+  },
+  {
+    "francais": "l'hyène",
+    "dii": "mbùù",
+    "phonetique": "mbuu",
+    "audio": "564_mbuu.wav"
+  },
+  {
+    "francais": "le chacal",
+    "dii": "wɔɔ̀g̀",
+    "phonetique": "wɔɔg",
+    "audio": "565_woog.wav"
+  },
+  {
+    "francais": "le buffle",
+    "dii": "zèè",
+    "phonetique": "zee",
+    "audio": "566_zee.wav"
+  },
+  {
+    "francais": "l'antilope",
+    "dii": "bʉ̀ʉ̀g",
+    "phonetique": "bʉʉg",
+    "audio": "567_buug.wav"
+  },
+  {
+    "francais": "la gazelle",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "568_.wav"
+  },
+  {
+    "francais": "le phacochère (sanglier)",
+    "dii": "ndàgàd",
+    "phonetique": "ndagad",
+    "audio": "569_ndagad.wav"
+  },
+  {
+    "francais": "le porc-épic",
+    "dii": "kɛrbɛd",
+    "phonetique": "kɛrbɛd",
+    "audio": "570_kerbed.wav"
+  },
+  {
+    "francais": "le lièvre",
+    "dii": "bab̧̀aà̧m̧",
+    "phonetique": "babaam",
+    "audio": "571_babaam.wav"
+  },
+  {
+    "francais": "le rat",
+    "dii": "dii",
+    "phonetique": "dii",
+    "audio": "572_dii.wav"
+  },
+  {
+    "francais": "la souris",
+    "dii": "ɓùu",
+    "phonetique": "ɓuu",
+    "audio": "573_buu.wav"
+  },
+  {
+    "francais": "l'écureuil",
+    "dii": "gààg",
+    "phonetique": "gaag",
+    "audio": "574_gaag.wav"
+  },
+  {
+    "francais": "le singe",
+    "dii": "kpoo",
+    "phonetique": "kpoo",
+    "audio": "575_kpoo.wav"
+  },
+  {
+    "francais": "le babouin (cynocéphale)",
+    "dii": "kpoo",
+    "phonetique": "kpoo",
+    "audio": "576_kpoo.wav"
+  },
+  {
+    "francais": "le gorille (chimpanzé)",
+    "dii": "wàgkè",
+    "phonetique": "wagke",
+    "audio": "577_wagke.wav"
+  },
+  {
+    "francais": "l'oiseau",
+    "dii": "nɔǵ",
+    "phonetique": "nɔg",
+    "audio": "578_nog.wav"
+  },
+  {
+    "francais": "l'aigle",
+    "dii": "boò̧̧̀",
+    "phonetique": "boo",
+    "audio": "579_boo.wav"
+  },
+  {
+    "francais": "le vautour",
+    "dii": "gbʉ̀ʉ̀g",
+    "phonetique": "gbʉʉg",
+    "audio": "580_gbuug.wav"
+  },
+  {
+    "francais": "le hibou",
+    "dii": "him̧̀ nààg",
+    "phonetique": "him naag",
+    "audio": "581_him_naag.wav"
+  },
+  {
+    "francais": "le corbeau",
+    "dii": "kpaà̧ņààg",
+    "phonetique": "kpaanaag",
+    "audio": "582_kpaanaag.wav"
+  },
+  {
+    "francais": "la pintade",
+    "dii": "nààg",
+    "phonetique": "naag",
+    "audio": "583_naag.wav"
+  },
+  {
+    "francais": "la perdrix",
+    "dii": "kʉ̀ʉ̀",
+    "phonetique": "kʉʉ",
+    "audio": "584_kuu.wav"
+  },
+  {
+    "francais": "la caille",
+    "dii": "kʉ̀ʉ̀",
+    "phonetique": "kʉʉ",
+    "audio": "585_kuu.wav"
+  },
+  {
+    "francais": "le pigeon",
+    "dii": "gbɔkìì",
+    "phonetique": "gbokii",
+    "audio": "586_gbokii.wav"
+  },
+  {
+    "francais": "la tourterelle",
+    "dii": "gag pɛ mà",
+    "phonetique": "gag pɛ ma",
+    "audio": "587_gag_pe_ma.wav"
+  },
+  {
+    "francais": "le canard",
+    "dii": "gʉ̀ʉg̀ʉ́ʉ́",
+    "phonetique": "gʉʉgʉʉ",
+    "audio": "588_guuguu.wav"
+  },
+  {
+    "francais": "la poule",
+    "dii": "nɔǵ fii",
+    "phonetique": "nɔg fii",
+    "audio": "589_nog_fii.wav"
+  },
+  {
+    "francais": "le coq",
+    "dii": "nɔǵ vaà̧",
+    "phonetique": "nɔg vaa",
+    "audio": "590_nog_vaa.wav"
+  },
+  {
+    "francais": "le poussin",
+    "dii": "nɔǵgaa",
+    "phonetique": "nɔggaa",
+    "audio": "591_noggaa.wav"
+  },
+  {
+    "francais": "l'oeuf",
+    "dii": "baʼ̧",
+    "phonetique": "ba'",
+    "audio": "592_ba_.wav"
+  },
+  {
+    "francais": "la plume",
+    "dii": "bɛd",
+    "phonetique": "bɛd",
+    "audio": "593_bed.wav"
+  },
+  {
+    "francais": "le nid",
+    "dii": "wàà",
+    "phonetique": "waa",
+    "audio": "594_waa.wav"
+  },
+  {
+    "francais": "la chauve-souris",
+    "dii": "tʉt̀ʉg̀ʉ̀",
+    "phonetique": "tʉtʉgʉ",
+    "audio": "595_tutugu.wav"
+  },
+  {
+    "francais": "le caméléon",
+    "dii": "yaỳ̧aģ̀am̧̀",
+    "phonetique": "yayagam",
+    "audio": "596_yayagam.wav"
+  },
+  {
+    "francais": "la libellule",
+    "dii": "ndʉǹdʉd̀",
+    "phonetique": "ndundud",
+    "audio": "597_ndundud.wav"
+  },
+  {
+    "francais": "le grillon",
+    "dii": "dàdam",
+    "phonetique": "dadam",
+    "audio": "598_dadam.wav"
+  },
+  {
+    "francais": "la sauterelle",
+    "dii": "sig",
+    "phonetique": "sig",
+    "audio": "599_sig.wav"
+  },
+  {
+    "francais": "la mante religieuse",
+    "dii": "ɗàɗàŋ",
+    "phonetique": "ɗaɗaŋ",
+    "audio": "600_dadang.wav"
+  },
+  {
+    "francais": "la calebasse (petite)",
+    "dii": "tɔg̀",
+    "phonetique": "tɔg",
+    "audio": "601_tog.wav"
+  },
+  {
+    "francais": "le panier",
+    "dii": "ɓàà",
+    "phonetique": "ɓaa",
+    "audio": "602_baa.wav"
+  },
+  {
+    "francais": "le van",
+    "dii": "ndɨʼɨd",
+    "phonetique": "ndɨ'ɨd",
+    "audio": "603_ndi_id.wav"
+  },
+  {
+    "francais": "le fil (à coudre)",
+    "dii": "sùgud",
+    "phonetique": "sugud",
+    "audio": "604_sugud.wav"
+  },
+  {
+    "francais": "l'aiguille",
+    "dii": "baʼtàà",
+    "phonetique": "ba'taa",
+    "audio": "605_ba_taa.wav"
+  },
+  {
+    "francais": "le marteau",
+    "dii": "mbìgì",
+    "phonetique": "mbigi",
+    "audio": "606_mbigi.wav"
+  },
+  {
+    "francais": "l'enclume",
+    "dii": "zùǹ",
+    "phonetique": "zun",
+    "audio": "607_zun.wav"
+  },
+  {
+    "francais": "le soufflet",
+    "dii": "koó̧̧́ túg",
+    "phonetique": "koo tug",
+    "audio": "608_koo_tug.wav"
+  },
+  {
+    "francais": "la forge",
+    "dii": "túg",
+    "phonetique": "tug",
+    "audio": "609_tug.wav"
+  },
+  {
+    "francais": "le fer",
+    "dii": "hɨɨ",
+    "phonetique": "hɨɨ",
+    "audio": "610_hii.wav"
+  },
+  {
+    "francais": "le couteau (de jet)",
+    "dii": "pag nàà",
+    "phonetique": "pag naa",
+    "audio": "611_pag_naa.wav"
+  },
+  {
+    "francais": "la sagaie",
+    "dii": "táa",
+    "phonetique": "taa",
+    "audio": "612_taa.wav"
+  },
+  {
+    "francais": "la massue",
+    "dii": "yéʼen zɨd",
+    "phonetique": "ye'en zɨd",
+    "audio": "613_ye_en_zid.wav"
+  },
+  {
+    "francais": "le bouclier (en peau)",
+    "dii": "goŋ̧̀̀",
+    "phonetique": "goŋ",
+    "audio": "614_gong.wav"
+  },
+  {
+    "francais": "la case de circoncision",
+    "dii": "bùg",
+    "phonetique": "bug",
+    "audio": "615_bug.wav"
+  },
+  {
+    "francais": "le masque",
+    "dii": "gə́g",
+    "phonetique": "gəg",
+    "audio": "616_geg.wav"
+  },
+  {
+    "francais": "la danse (cérémonielle)",
+    "dii": "náb",
+    "phonetique": "nab",
+    "audio": "617_nab.wav"
+  },
+  {
+    "francais": "le tambour",
+    "dii": "dɛǹ̀",
+    "phonetique": "dɛn",
+    "audio": "618_den.wav"
+  },
+  {
+    "francais": "la flûte",
+    "dii": "lɨt̀ɨɨ̀d̀",
+    "phonetique": "lɨtɨɨd",
+    "audio": "619_litiid.wav"
+  },
+  {
+    "francais": "la trompette (corne)",
+    "dii": "gaʼ̧̀",
+    "phonetique": "ga'",
+    "audio": "620_ga_.wav"
+  },
+  {
+    "francais": "le hochet (calebasse)",
+    "dii": "tíg",
+    "phonetique": "tig",
+    "audio": "621_tig.wav"
+  },
+  {
+    "francais": "le grelot",
+    "dii": "gàm̀",
+    "phonetique": "gam",
+    "audio": "622_gam.wav"
+  },
+  {
+    "francais": "la cloche",
+    "dii": "kpoļ̀oŋ̧",
+    "phonetique": "kpoloŋ",
+    "audio": "623_kpolong.wav"
+  },
+  {
+    "francais": "le deuil",
+    "dii": "nɔm",
+    "phonetique": "nɔm",
+    "audio": "624_nom.wav"
+  },
+  {
+    "francais": "le tombeau",
+    "dii": "bɛɛ́ǵ",
+    "phonetique": "bɛɛg",
+    "audio": "625_beeg.wav"
+  },
+  {
+    "francais": "le cadavre",
+    "dii": "nɔm",
+    "phonetique": "nɔm",
+    "audio": "626_nom.wav"
+  },
+  {
+    "francais": "l'enterrement",
+    "dii": "dɔd̀",
+    "phonetique": "dɔd",
+    "audio": "627_dod.wav"
+  },
+  {
+    "francais": "la veillée funèbre",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "628_.wav"
+  },
+  {
+    "francais": "l'héritage",
+    "dii": "hȩn gàgà",
+    "phonetique": "hen gaga",
+    "audio": "629_hen_gaga.wav"
+  },
+  {
+    "francais": "le tabou (interdit)",
+    "dii": "sìg",
+    "phonetique": "sig",
+    "audio": "630_sig.wav"
+  },
+  {
+    "francais": "la malédiction",
+    "dii": "nag ga\"ɨ́",
+    "phonetique": "nag gaɨ",
+    "audio": "631_nag_gai.wav"
+  },
+  {
+    "francais": "la bénédiction",
+    "dii": "báŕkà",
+    "phonetique": "barka",
+    "audio": "632_barka.wav"
+  },
+  {
+    "francais": "le voeu",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "633_.wav"
+  },
+  {
+    "francais": "le pari",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "634_.wav"
+  },
+  {
+    "francais": "la promesse",
+    "dii": "ta yaģ",
+    "phonetique": "ta yag",
+    "audio": "635_ta_yag.wav"
+  },
+  {
+    "francais": "le serment",
+    "dii": "saà̧̧̀ hȩn",
+    "phonetique": "saa hen",
+    "audio": "636_saa_hen.wav"
+  },
+  {
+    "francais": "la justice",
+    "dii": "moo sə\"̧ȩ́",
+    "phonetique": "moo sə'e",
+    "audio": "637_moo_se_e.wav"
+  },
+  {
+    "francais": "le jugement",
+    "dii": "kiità",
+    "phonetique": "kiita",
+    "audio": "638_kiita.wav"
+  },
+  {
+    "francais": "la loi",
+    "dii": "dòòká",
+    "phonetique": "dooka",
+    "audio": "639_dooka.wav"
+  },
+  {
+    "francais": "l'amende",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "640_.wav"
+  },
+  {
+    "francais": "la dette",
+    "dii": "ɓòò",
+    "phonetique": "ɓoo",
+    "audio": "641_boo.wav"
+  },
+  {
+    "francais": "l'impôt",
+    "dii": "lámbà",
+    "phonetique": "lamba",
+    "audio": "642_lamba.wav"
+  },
+  {
+    "francais": "le marché (lieu)",
+    "dii": "lum",
+    "phonetique": "lum",
+    "audio": "643_lum.wav"
+  },
+  {
+    "francais": "le commerçant",
+    "dii": "nán fìì",
+    "phonetique": "nan fii",
+    "audio": "644_nan_fii.wav"
+  },
+  {
+    "francais": "le prix",
+    "dii": "sɔǵ",
+    "phonetique": "sɔg",
+    "audio": "645_sog.wav"
+  },
+  {
+    "francais": "la monnaie (argent)",
+    "dii": "sɨɨdè",
+    "phonetique": "sɨɨde",
+    "audio": "646_siide.wav"
+  },
+  {
+    "francais": "le franc CFA",
+    "dii": "dálà",
+    "phonetique": "dala",
+    "audio": "647_dala.wav"
+  },
+  {
+    "francais": "riche",
+    "dii": "nán nàà",
+    "phonetique": "nan naa",
+    "audio": "648_nan_naa.wav"
+  },
+  {
+    "francais": "pauvre",
+    "dii": "gíḿ",
+    "phonetique": "gim",
+    "audio": "649_gim.wav"
+  },
+  {
+    "francais": "le berger",
+    "dii": "waa tʉ̀ ndàà",
+    "phonetique": "waa tʉ ndaa",
+    "audio": "650_waa_tu_ndaa.wav"
+  },
+  {
+    "francais": "le chasseur",
+    "dii": "tàʼ kpàà",
+    "phonetique": "ta' kpaa",
+    "audio": "651_ta__kpaa.wav"
+  },
+  {
+    "francais": "le pêcheur",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "652_.wav"
+  },
+  {
+    "francais": "le forgeron",
+    "dii": "naŋ",
+    "phonetique": "naŋ",
+    "audio": "653_nang.wav"
+  },
+  {
+    "francais": "le potier",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "654_.wav"
+  },
+  {
+    "francais": "le tisserand",
+    "dii": "nán tȩȩ̀̀",
+    "phonetique": "nan tɛɛ",
+    "audio": "655_nan_teee.wav"
+  },
+  {
+    "francais": "le cordonnier",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "656_.wav"
+  },
+  {
+    "francais": "le sculpteur",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "657_.wav"
+  },
+  {
+    "francais": "le devin",
+    "dii": "gàǹ",
+    "phonetique": "gan",
+    "audio": "658_gan.wav"
+  },
+  {
+    "francais": "le guérisseur",
+    "dii": "gbaŋ gam",
+    "phonetique": "gbaŋ gam",
+    "audio": "659_gbang_gam.wav"
+  },
+  {
+    "francais": "la sage-femme",
+    "dii": "ɨ́ haģ kalɨ́",
+    "phonetique": "ɨ hag kali",
+    "audio": "660_i_hag_kali.wav"
+  },
+  {
+    "francais": "l'enseignant",
+    "dii": "nán túʼ",
+    "phonetique": "nan tu'",
+    "audio": "661_nan_tu_.wav"
+  },
+  {
+    "francais": "l'élève",
+    "dii": "waa kúgú",
+    "phonetique": "waa kugu",
+    "audio": "662_waa_kugu.wav"
+  },
+  {
+    "francais": "l'école",
+    "dii": "zaŋdè",
+    "phonetique": "zaŋde",
+    "audio": "663_zangde.wav"
+  },
+  {
+    "francais": "le livre",
+    "dii": "dèbtèrè",
+    "phonetique": "debtere",
+    "audio": "664_debtere.wav"
+  },
+  {
+    "francais": "le cahier",
+    "dii": "kààyée",
+    "phonetique": "kaayee",
+    "audio": "665_kaayee.wav"
+  },
+  {
+    "francais": "le stylo",
+    "dii": "bíg",
+    "phonetique": "big",
+    "audio": "666_big.wav"
+  },
+  {
+    "francais": "le tableau (noir)",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "667_.wav"
+  },
+  {
+    "francais": "la craie",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "668_.wav"
+  },
+  {
+    "francais": "le chiffre",
+    "dii": "lámbà",
+    "phonetique": "lamba",
+    "audio": "669_lamba.wav"
+  },
+  {
+    "francais": "compter",
+    "dii": "wáʼ",
+    "phonetique": "wa'",
+    "audio": "670_wa_.wav"
+  },
+  {
+    "francais": "lire",
+    "dii": "záŋ́gà",
+    "phonetique": "zaŋga",
+    "audio": "671_zanga.wav"
+  },
+  {
+    "francais": "écrire",
+    "dii": "bíńda",
+    "phonetique": "bińda",
+    "audio": "672_binda.wav"
+  },
+  {
+    "francais": "dessiner",
+    "dii": "dȩȩ̀̀",
+    "phonetique": "dɛɛ",
+    "audio": "673_deee.wav"
+  },
+  {
+    "francais": "chanter",
+    "dii": "bèè yéé",
+    "phonetique": "bee yee",
+    "audio": "674_bee_yee.wav"
+  },
+  {
+    "francais": "danser",
+    "dii": "nàà",
+    "phonetique": "naa",
+    "audio": "675_naa.wav"
+  },
+  {
+    "francais": "jouer (s'amuser)",
+    "dii": "fóó",
+    "phonetique": "foo",
+    "audio": "676_foo.wav"
+  },
+  {
+    "francais": "se reposer",
+    "dii": "nəə",
+    "phonetique": "nəə",
+    "audio": "677_neee.wav"
+  },
+  {
+    "francais": "travailler",
+    "dii": "kɔ́ baʼad",
+    "phonetique": "kɔ ba'ad",
+    "audio": "678_ko_ba_ad.wav"
+  },
+  {
+    "francais": "fatiguer",
+    "dii": "taà̧̧̀",
+    "phonetique": "taa",
+    "audio": "679_taa.wav"
+  },
+  {
+    "francais": "se dépêcher",
+    "dii": "haņ́á",
+    "phonetique": "hana",
+    "audio": "680_hana.wav"
+  },
+  {
+    "francais": "être en retard",
+    "dii": "diʼ̧̀",
+    "phonetique": "di'",
+    "audio": "681_di_.wav"
+  },
+  {
+    "francais": "attendre",
+    "dii": "laa",
+    "phonetique": "laa",
+    "audio": "682_laa.wav"
+  },
+  {
+    "francais": "retrouver",
+    "dii": "nùŋ̀",
+    "phonetique": "nuŋ",
+    "audio": "683_nung.wav"
+  },
+  {
+    "francais": "oublier",
+    "dii": "záń",
+    "phonetique": "zan",
+    "audio": "684_zan.wav"
+  },
+  {
+    "francais": "se souvenir",
+    "dii": "dȩʼ́",
+    "phonetique": "de'",
+    "audio": "685_de_.wav"
+  },
+  {
+    "francais": "penser",
+    "dii": "tàà",
+    "phonetique": "taa",
+    "audio": "686_taa.wav"
+  },
+  {
+    "francais": "croire",
+    "dii": "fȩȩ̀",
+    "phonetique": "fɛɛ",
+    "audio": "687_feee.wav"
+  },
+  {
+    "francais": "savoir",
+    "dii": "gàà",
+    "phonetique": "gaa",
+    "audio": "688_gaa.wav"
+  },
+  {
+    "francais": "ignorer",
+    "dii": "gàà ... sá",
+    "phonetique": "gaa sa",
+    "audio": "689_gaa_sa.wav"
+  },
+  {
+    "francais": "comprendre",
+    "dii": "kì",
+    "phonetique": "ki",
+    "audio": "690_ki.wav"
+  },
+  {
+    "francais": "expliquer",
+    "dii": "sɔ̀",
+    "phonetique": "sɔ",
+    "audio": "691_so.wav"
+  },
+  {
+    "francais": "demander",
+    "dii": "vì",
+    "phonetique": "vi",
+    "audio": "692_vi.wav"
+  },
+  {
+    "francais": "répondre",
+    "dii": "hií̧̧́ yaģ",
+    "phonetique": "hii yag",
+    "audio": "693_hii_yag.wav"
+  },
+  {
+    "francais": "raconter",
+    "dii": "pàʼa",
+    "phonetique": "pa'a",
+    "audio": "694_pa_a.wav"
+  },
+  {
+    "francais": "parler",
+    "dii": "mòò",
+    "phonetique": "moo",
+    "audio": "695_moo.wav"
+  },
+  {
+    "francais": "crier",
+    "dii": "dɔb́ way̧aģ",
+    "phonetique": "dɔb wayag",
+    "audio": "696_dob_wayag.wav"
+  },
+  {
+    "francais": "chuchoter",
+    "dii": "lágá",
+    "phonetique": "laga",
+    "audio": "697_laga.wav"
+  },
+  {
+    "francais": "siffler",
+    "dii": "úú",
+    "phonetique": "uu",
+    "audio": "698_uu.wav"
+  },
+  {
+    "francais": "appeler",
+    "dii": "bèè",
+    "phonetique": "bee",
+    "audio": "699_bee.wav"
+  },
+  {
+    "francais": "nommer",
+    "dii": "bèè yéé",
+    "phonetique": "bee yee",
+    "audio": "700_bee_yee.wav"
+  },
+  {
+    "francais": "le sorcier (malfaiteur)",
+    "dii": "sɔɔ́g",
+    "phonetique": "sɔɔg",
+    "audio": "701_soog.wav"
+  },
+  {
+    "francais": "le meurtrier",
+    "dii": "ndʉǹ̀",
+    "phonetique": "ndun",
+    "audio": "702_ndun.wav"
+  },
+  {
+    "francais": "la sorcellerie (pouvoir)",
+    "dii": "mbʉǵʉ",
+    "phonetique": "mbugʉ",
+    "audio": "703_mbugu.wav"
+  },
+  {
+    "francais": "l'âme (esprit)",
+    "dii": "yigid",
+    "phonetique": "yigid",
+    "audio": "704_yigid.wav"
+  },
+  {
+    "francais": "le fantôme",
+    "dii": "yigid ɓɨd́",
+    "phonetique": "yigid ɓɨd",
+    "audio": "705_yigid_bid.wav"
+  },
+  {
+    "francais": "l'esprit de la brousse",
+    "dii": "mgbàà",
+    "phonetique": "mgbaa",
+    "audio": "706_mgbaa.wav"
+  },
+  {
+    "francais": "le génie (invisible)",
+    "dii": "nzùnzú",
+    "phonetique": "nzunzu",
+    "audio": "707_nzunzu.wav"
+  },
+  {
+    "francais": "le Dieu créateur",
+    "dii": "Tayɨɨ",
+    "phonetique": "tayɨɨ",
+    "audio": "708_tayii.wav"
+  },
+  {
+    "francais": "l'ange",
+    "dii": "maleekà",
+    "phonetique": "maleeka",
+    "audio": "709_maleeka.wav"
+  },
+  {
+    "francais": "le paradis",
+    "dii": "àzaņ̀à",
+    "phonetique": "azana",
+    "audio": "710_azana.wav"
+  },
+  {
+    "francais": "le péché",
+    "dii": "hȩn ɓɨd́",
+    "phonetique": "hen ɓɨd",
+    "audio": "711_hen_bid.wav"
+  },
+  {
+    "francais": "pardonner",
+    "dii": "kéé",
+    "phonetique": "kee",
+    "audio": "712_kee.wav"
+  },
+  {
+    "francais": "bénir",
+    "dii": "bàg",
+    "phonetique": "bag",
+    "audio": "713_bag.wav"
+  },
+  {
+    "francais": "maudire",
+    "dii": "gaʼ",
+    "phonetique": "ga'",
+    "audio": "714_ga_.wav"
+  },
+  {
+    "francais": "prier (demander)",
+    "dii": "ɓáʼ",
+    "phonetique": "ɓa'",
+    "audio": "715_ba_.wav"
+  },
+  {
+    "francais": "remercier",
+    "dii": "páʼá moo",
+    "phonetique": "pa'a moo",
+    "audio": "716_pa_a_moo.wav"
+  },
+  {
+    "francais": "louer (magnifier)",
+    "dii": "dəm̀",
+    "phonetique": "dɛm",
+    "audio": "717_dem.wav"
+  },
+  {
+    "francais": "offrir (sacrifier)",
+    "dii": "hàʼ",
+    "phonetique": "ha'",
+    "audio": "718_ha_.wav"
+  },
+  {
+    "francais": "le sacrifice",
+    "dii": "hàʼ",
+    "phonetique": "ha'",
+    "audio": "719_ha_.wav"
+  },
+  {
+    "francais": "l'autel",
+    "dii": "gbaa",
+    "phonetique": "gbaa",
+    "audio": "720_gbaa.wav"
+  },
+  {
+    "francais": "le fétiche (objet)",
+    "dii": "gam",
+    "phonetique": "gam",
+    "audio": "721_gam.wav"
+  },
+  {
+    "francais": "le gri-gri (amulette)",
+    "dii": "débdèè waa",
+    "phonetique": "debdɛɛ waa",
+    "audio": "722_debdee_waa.wav"
+  },
+  {
+    "francais": "le charme (magique)",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "723_.wav"
+  },
+  {
+    "francais": "l'envoûtement",
+    "dii": "kɔ́ sɨg",
+    "phonetique": "kɔ sig",
+    "audio": "724_ko_sig.wav"
+  },
+  {
+    "francais": "le poison",
+    "dii": "nɔŋ",
+    "phonetique": "nɔŋ",
+    "audio": "725_nong.wav"
+  },
+  {
+    "francais": "l'épreuve de poison",
+    "dii": "ziʼ̧",
+    "phonetique": "zi'",
+    "audio": "726_zi_.wav"
+  },
+  {
+    "francais": "l'autopsie (traditionnelle)",
+    "dii": "zí nɔm",
+    "phonetique": "zi nom",
+    "audio": "727_zi_nom.wav"
+  },
+  {
+    "francais": "la divination",
+    "dii": "saa̧̧",
+    "phonetique": "saa",
+    "audio": "728_saa.wav"
+  },
+  {
+    "francais": "le présage (mauvais)",
+    "dii": "hȩn pʉg̀ʉm̀",
+    "phonetique": "hen pʉgʉm",
+    "audio": "729_hen_pugum.wav"
+  },
+  {
+    "francais": "la chance",
+    "dii": "lʉg̀ʉd̀ nán",
+    "phonetique": "lʉgʉd nan",
+    "audio": "730_lugud_nan.wav"
+  },
+  {
+    "francais": "la malchance",
+    "dii": "lʉg̀ʉd̀ ɓɨd́",
+    "phonetique": "lʉgʉd ɓɨd",
+    "audio": "731_lugud_bid.wav"
+  },
+  {
+    "francais": "le destin",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "732_.wav"
+  },
+  {
+    "francais": "la mort",
+    "dii": "nɔm",
+    "phonetique": "nɔm",
+    "audio": "733_nom.wav"
+  },
+  {
+    "francais": "le deuil",
+    "dii": "nɔm",
+    "phonetique": "nɔm",
+    "audio": "734_nom.wav"
+  },
+  {
+    "francais": "le tombeau",
+    "dii": "bɛɛ́ǵ",
+    "phonetique": "bɛɛg",
+    "audio": "735_beeg.wav"
+  },
+  {
+    "francais": "le cercueil",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "736_.wav"
+  },
+  {
+    "francais": "le linceul",
+    "dii": "koó̧̧́ nɔm",
+    "phonetique": "koo nom",
+    "audio": "737_koo_nom.wav"
+  },
+  {
+    "francais": "enterrer",
+    "dii": "dɔd̀",
+    "phonetique": "dɔd",
+    "audio": "738_dod.wav"
+  },
+  {
+    "francais": "pleurer (un mort)",
+    "dii": "kaŋ̧́́ nɔm",
+    "phonetique": "kaŋ nom",
+    "audio": "739_kang_nom.wav"
+  },
+  {
+    "francais": "la naissance",
+    "dii": "haa̧̧",
+    "phonetique": "haa",
+    "audio": "740_haa.wav"
+  },
+  {
+    "francais": "la grossesse",
+    "dii": "haģ",
+    "phonetique": "hag",
+    "audio": "741_hag.wav"
+  },
+  {
+    "francais": "accoucher",
+    "dii": "síd",
+    "phonetique": "sid",
+    "audio": "742_sid.wav"
+  },
+  {
+    "francais": "le nouveau-né",
+    "dii": "mbɨɨ́́",
+    "phonetique": "mbɨɨ",
+    "audio": "743_mbii.wav"
+  },
+  {
+    "francais": "le jumeau",
+    "dii": "sam̧",
+    "phonetique": "sam",
+    "audio": "744_sam.wav"
+  },
+  {
+    "francais": "le prénom (nom de naissance)",
+    "dii": "yéé ha\"ɨ́",
+    "phonetique": "yee haɨ",
+    "audio": "745_yee_hai.wav"
+  },
+  {
+    "francais": "le nom de famille (clan)",
+    "dii": "zig",
+    "phonetique": "zig",
+    "audio": "746_zig.wav"
+  },
+  {
+    "francais": "l'enfance",
+    "dii": "náásaŋ̧́́",
+    "phonetique": "naasaŋ",
+    "audio": "747_naasang.wav"
+  },
+  {
+    "francais": "l'adolescence (fille)",
+    "dii": "náá gíb",
+    "phonetique": "naa gib",
+    "audio": "748_naa_gib.wav"
+  },
+  {
+    "francais": "l'adolescence (garçon)",
+    "dii": "náásaa",
+    "phonetique": "naasaa",
+    "audio": "749_naasaa.wav"
+  },
+  {
+    "francais": "la circoncision (rite)",
+    "dii": "doŋ̧̀",
+    "phonetique": "doŋ",
+    "audio": "750_dong.wav"
+  },
+  {
+    "francais": "l'initiation",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "751_.wav"
+  },
+  {
+    "francais": "le mariage",
+    "dii": "éé",
+    "phonetique": "ee",
+    "audio": "752_ee.wav"
+  },
+  {
+    "francais": "la dot",
+    "dii": "tʉ̀g",
+    "phonetique": "tʉg",
+    "audio": "753_tug.wav"
+  },
+  {
+    "francais": "les fiançailles",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "754_.wav"
+  },
+  {
+    "francais": "le divorce",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "755_.wav"
+  },
+  {
+    "francais": "la polygamie",
+    "dii": "kȩȩ́́ zòʼ",
+    "phonetique": "kɛɛ zo'",
+    "audio": "756_kee_zo_.wav"
+  },
+  {
+    "francais": "la co-épouse",
+    "dii": "sɨǵ faa̧̧",
+    "phonetique": "sig faa",
+    "audio": "757_sig_faa.wav"
+  },
+  {
+    "francais": "la belle-famille",
+    "dii": "ag",
+    "phonetique": "ag",
+    "audio": "758_ag.wav"
+  },
+  {
+    "francais": "le beau-père",
+    "dii": "ag",
+    "phonetique": "ag",
+    "audio": "759_ag.wav"
+  },
+  {
+    "francais": "la belle-mère",
+    "dii": "ag faa̧̧",
+    "phonetique": "ag faa",
+    "audio": "760_ag_faa.wav"
+  },
+  {
+    "francais": "le gendre",
+    "dii": "waa kȩȩ́́",
+    "phonetique": "waa kɛɛ",
+    "audio": "761_waa_kee.wav"
+  },
+  {
+    "francais": "la bru",
+    "dii": "waa kȩȩ́́",
+    "phonetique": "waa kɛɛ",
+    "audio": "762_waa_kee.wav"
+  },
+  {
+    "francais": "l'orphelin",
+    "dii": "waa sɛɛ́g",
+    "phonetique": "waa sɛɛg",
+    "audio": "763_waa_seeg.wav"
+  },
+  {
+    "francais": "le veuf",
+    "dii": "yɛd",
+    "phonetique": "yɛd",
+    "audio": "764_yed.wav"
+  },
+  {
+    "francais": "la veuve",
+    "dii": "wakȩȩ́́ yɛd",
+    "phonetique": "wakɛɛ yɛd",
+    "audio": "765_wakee_yed.wav"
+  },
+  {
+    "francais": "l'adulte",
+    "dii": "nán",
+    "phonetique": "nan",
+    "audio": "766_nan.wav"
+  },
+  {
+    "francais": "le vieillard",
+    "dii": "gboò̧ņ̀àà",
+    "phonetique": "gboonaa",
+    "audio": "767_gboonaa.wav"
+  },
+  {
+    "francais": "la vieille femme",
+    "dii": "nàa gboò̧ņ̀àà",
+    "phonetique": "naa gboonaa",
+    "audio": "768_naa_gboonaa.wav"
+  },
+  {
+    "francais": "l'ancêtre (masculin)",
+    "dii": "à yée",
+    "phonetique": "a yee",
+    "audio": "769_a_yee.wav"
+  },
+  {
+    "francais": "l'ancêtre (féminin)",
+    "dii": "àʼá",
+    "phonetique": "a'a",
+    "audio": "770_a_a.wav"
+  },
+  {
+    "francais": "le petit-fils",
+    "dii": "à yée",
+    "phonetique": "a yee",
+    "audio": "771_a_yee.wav"
+  },
+  {
+    "francais": "la petite-fille",
+    "dii": "àʼá",
+    "phonetique": "a'a",
+    "audio": "772_a_a.wav"
+  },
+  {
+    "francais": "la famille (proche)",
+    "dii": "som̧̀̀",
+    "phonetique": "som",
+    "audio": "773_som.wav"
+  },
+  {
+    "francais": "le clan (lignage)",
+    "dii": "zig",
+    "phonetique": "zig",
+    "audio": "774_zig.wav"
+  },
+  {
+    "francais": "la tribu",
+    "dii": "zig",
+    "phonetique": "zig",
+    "audio": "775_zig.wav"
+  },
+  {
+    "francais": "le voisin",
+    "dii": "dàgà",
+    "phonetique": "daga",
+    "audio": "776_daga.wav"
+  },
+  {
+    "francais": "l'étranger (visiteur)",
+    "dii": "gáá",
+    "phonetique": "gaa",
+    "audio": "777_gaa.wav"
+  },
+  {
+    "francais": "l'étranger (autre ethnie)",
+    "dii": "nán yaalɨ́",
+    "phonetique": "nan yaali",
+    "audio": "778_nan_yaali.wav"
+  },
+  {
+    "francais": "le blanc (européen)",
+    "dii": "nàsáálɨ́",
+    "phonetique": "nasaali",
+    "audio": "779_nasaali.wav"
+  },
+  {
+    "francais": "l'Africain",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "780_.wav"
+  },
+  {
+    "francais": "la langue (parler)",
+    "dii": "yaģ",
+    "phonetique": "yag",
+    "audio": "781_yag.wav"
+  },
+  {
+    "francais": "le dii (langue)",
+    "dii": "yaģ dìì",
+    "phonetique": "yag dii",
+    "audio": "782_yag_dii.wav"
+  },
+  {
+    "francais": "le français (langue)",
+    "dii": "yaģ fàráńsà",
+    "phonetique": "yag faransa",
+    "audio": "783_yag_faransa.wav"
+  },
+  {
+    "francais": "le fulfulde (peul)",
+    "dii": "yaģ zɔm̀áy",
+    "phonetique": "yag zɔmay",
+    "audio": "784_yag_zomay.wav"
+  },
+  {
+    "francais": "parler (verbe)",
+    "dii": "mòò",
+    "phonetique": "moo",
+    "audio": "785_moo.wav"
+  },
+  {
+    "francais": "dire",
+    "dii": "ò̧",
+    "phonetique": "o",
+    "audio": "786_o.wav"
+  },
+  {
+    "francais": "raconter",
+    "dii": "pàʼa",
+    "phonetique": "pa'a",
+    "audio": "787_pa_a.wav"
+  },
+  {
+    "francais": "demander",
+    "dii": "vì",
+    "phonetique": "vi",
+    "audio": "788_vi.wav"
+  },
+  {
+    "francais": "question",
+    "dii": "vììg",
+    "phonetique": "viig",
+    "audio": "789_viig.wav"
+  },
+  {
+    "francais": "réponse",
+    "dii": "hií̧̧́ yaģ",
+    "phonetique": "hii yag",
+    "audio": "790_hii_yag.wav"
+  },
+  {
+    "francais": "vérité",
+    "dii": "moo yȩń́",
+    "phonetique": "moo yɛn",
+    "audio": "791_moo_yen.wav"
+  },
+  {
+    "francais": "mensonge",
+    "dii": "vbád",
+    "phonetique": "vbad",
+    "audio": "792_vbad.wav"
+  },
+  {
+    "francais": "parole",
+    "dii": "moo",
+    "phonetique": "moo",
+    "audio": "793_moo.wav"
+  },
+  {
+    "francais": "histoire",
+    "dii": "moo pàʼané",
+    "phonetique": "moo pa'ane",
+    "audio": "794_moo_pa_ane.wav"
+  },
+  {
+    "francais": "conte",
+    "dii": "mùumúuní",
+    "phonetique": "muumuuni",
+    "audio": "795_muumuuni.wav"
+  },
+  {
+    "francais": "proverbe",
+    "dii": "gɛŋ̀ zílí",
+    "phonetique": "gɛŋ zili",
+    "audio": "796_geng_zili.wav"
+  },
+  {
+    "francais": "devinette",
+    "dii": "hȩn saa̧ļȩ́",
+    "phonetique": "hen saale",
+    "audio": "797_hen_saale.wav"
+  },
+  {
+    "francais": "nom",
+    "dii": "yéé",
+    "phonetique": "yee",
+    "audio": "798_yee.wav"
+  },
+  {
+    "francais": "surnom",
+    "dii": "yéé dɔḿ",
+    "phonetique": "yee dɔm",
+    "audio": "799_yee_dom.wav"
+  },
+  {
+    "francais": "appeler",
+    "dii": "bèè",
+    "phonetique": "bee",
+    "audio": "800_bee.wav"
+  },
+  {
+    "francais": "s'appeler",
+    "dii": "bèè yéé",
+    "phonetique": "bee yee",
+    "audio": "801_bee_yee.wav"
+  },
+  {
+    "francais": "se taire",
+    "dii": "gəd̀ moo",
+    "phonetique": "gɛd moo",
+    "audio": "802_ged_moo.wav"
+  },
+  {
+    "francais": "chuchoter",
+    "dii": "lágá",
+    "phonetique": "laga",
+    "audio": "803_laga.wav"
+  },
+  {
+    "francais": "murmurer",
+    "dii": "mòò mɔm̀̀",
+    "phonetique": "moo mɔm",
+    "audio": "804_moo_mom.wav"
+  },
+  {
+    "francais": "bégayer",
+    "dii": "yaģ bəə̀m̀",
+    "phonetique": "yag bəəm",
+    "audio": "805_yag_beem.wav"
+  },
+  {
+    "francais": "insulter",
+    "dii": "hàà dʉg̀",
+    "phonetique": "haa dʉg",
+    "audio": "806_haa_dug.wav"
+  },
+  {
+    "francais": "se moquer",
+    "dii": "hɨʼ́ɨ",
+    "phonetique": "hɨ'ɨ",
+    "audio": "807_hi_i.wav"
+  },
+  {
+    "francais": "flatter",
+    "dii": "kəʼ̧́",
+    "phonetique": "kə'",
+    "audio": "808_ke_.wav"
+  },
+  {
+    "francais": "menacer",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "809_.wav"
+  },
+  {
+    "francais": "obéir",
+    "dii": "kì tɔǵ",
+    "phonetique": "ki tɔg",
+    "audio": "810_ki_tog.wav"
+  },
+  {
+    "francais": "désobéir",
+    "dii": "kì tɔǵ sá",
+    "phonetique": "ki tog sa",
+    "audio": "811_ki_tog_sa.wav"
+  },
+  {
+    "francais": "permettre",
+    "dii": "kéé",
+    "phonetique": "kee",
+    "audio": "812_kee.wav"
+  },
+  {
+    "francais": "défendre (interdire)",
+    "dii": "tìŋ̀",
+    "phonetique": "tiŋ",
+    "audio": "813_ting.wav"
+  },
+  {
+    "francais": "accepter",
+    "dii": "fȩȩ̀",
+    "phonetique": "fɛɛ",
+    "audio": "814_feee.wav"
+  },
+  {
+    "francais": "refuser",
+    "dii": "fàà",
+    "phonetique": "faa",
+    "audio": "815_faa.wav"
+  },
+  {
+    "francais": "hésiter",
+    "dii": "mbʉmbʉʼ",
+    "phonetique": "mbʉmbʉ'",
+    "audio": "816_mbumbu_.wav"
+  },
+  {
+    "francais": "choisir",
+    "dii": "lùu",
+    "phonetique": "luu",
+    "audio": "817_luu.wav"
+  },
+  {
+    "francais": "préférer",
+    "dii": "(contexte)",
+    "phonetique": "",
+    "audio": "818_.wav"
+  },
+  {
+    "francais": "ressembler",
+    "dii": "màn",
+    "phonetique": "man",
+    "audio": "819_man.wav"
+  },
+  {
+    "francais": "différer",
+    "dii": "kəd́",
+    "phonetique": "kɛd",
+    "audio": "820_ked.wav"
+  },
+  {
+    "francais": "sembler",
+    "dii": "(contexte)",
+    "phonetique": "",
+    "audio": "821_.wav"
+  },
+  {
+    "francais": "paraître",
+    "dii": "vúd",
+    "phonetique": "vud",
+    "audio": "822_vud.wav"
+  },
+  {
+    "francais": "manquer (absence)",
+    "dii": "gèè",
+    "phonetique": "gɛɛ",
+    "audio": "823_geee.wav"
+  },
+  {
+    "francais": "exister",
+    "dii": "dɨ",
+    "phonetique": "dɨ",
+    "audio": "824_di.wav"
+  },
+  {
+    "francais": "disparaître",
+    "dii": "ti",
+    "phonetique": "ti",
+    "audio": "825_ti.wav"
+  },
+  {
+    "francais": "changer",
+    "dii": "tìi",
+    "phonetique": "tii",
+    "audio": "826_tii.wav"
+  },
+  {
+    "francais": "devenir",
+    "dii": "tii",
+    "phonetique": "tii",
+    "audio": "827_tii.wav"
+  },
+  {
+    "francais": "grandir",
+    "dii": "naʼ",
+    "phonetique": "na'",
+    "audio": "828_na_.wav"
+  },
+  {
+    "francais": "vieillir",
+    "dii": "gboò̧̧̀",
+    "phonetique": "gboo",
+    "audio": "829_gboo.wav"
+  },
+  {
+    "francais": "rajeunir",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "830_.wav"
+  },
+  {
+    "francais": "guérir",
+    "dii": "yʉd",
+    "phonetique": "yʉd",
+    "audio": "831_yud.wav"
+  },
+  {
+    "francais": "enfler",
+    "dii": "hʉʼ́",
+    "phonetique": "hʉ'",
+    "audio": "832_hu_.wav"
+  },
+  {
+    "francais": "saigner",
+    "dii": "mɛm lɨǵ",
+    "phonetique": "mɛm lɨg",
+    "audio": "833_mem_lig.wav"
+  },
+  {
+    "francais": "tousser",
+    "dii": "koʼ̧̀o̧",
+    "phonetique": "ko'o",
+    "audio": "834_ko_o.wav"
+  },
+  {
+    "francais": "éternuer",
+    "dii": "ziʼ̧́iḑ́",
+    "phonetique": "zi'id",
+    "audio": "835_zi_id.wav"
+  },
+  {
+    "francais": "ronfler",
+    "dii": "hì̧ hiģ",
+    "phonetique": "hi hig",
+    "audio": "836_hi_hig.wav"
+  },
+  {
+    "francais": "bailler",
+    "dii": "áá",
+    "phonetique": "aa",
+    "audio": "837_aa.wav"
+  },
+  {
+    "francais": "transpirer",
+    "dii": "haḑ̀ haà̧ģ̀",
+    "phonetique": "had haag",
+    "audio": "838_had_haag.wav"
+  },
+  {
+    "francais": "uriner",
+    "dii": "gù zíŋ́",
+    "phonetique": "gu ziŋ",
+    "audio": "839_gu_zing.wav"
+  },
+  {
+    "francais": "déféquer",
+    "dii": "zágá víd",
+    "phonetique": "zaga vid",
+    "audio": "840_zaga_vid.wav"
+  },
+  {
+    "francais": "accoucher",
+    "dii": "síd",
+    "phonetique": "sid",
+    "audio": "841_sid.wav"
+  },
+  {
+    "francais": "avorter",
+    "dii": "zʉ̀d",
+    "phonetique": "zʉd",
+    "audio": "842_zud.wav"
+  },
+  {
+    "francais": "allaiter",
+    "dii": "pʉ́ vaa̧̧",
+    "phonetique": "pʉ vaa",
+    "audio": "843_pu_vaa.wav"
+  },
+  {
+    "francais": "sevrer",
+    "dii": "to\"̧̀o̧ vaa̧̧",
+    "phonetique": "to'o vaa",
+    "audio": "844_to_o_vaa.wav"
+  },
+  {
+    "francais": "grandir (enfant)",
+    "dii": "naʼ",
+    "phonetique": "na'",
+    "audio": "845_na_.wav"
+  },
+  {
+    "francais": "éduquer",
+    "dii": "nèe",
+    "phonetique": "nɛɛ",
+    "audio": "846_neee.wav"
+  },
+  {
+    "francais": "enseigner",
+    "dii": "túʼ",
+    "phonetique": "tu'",
+    "audio": "847_tu_.wav"
+  },
+  {
+    "francais": "apprendre",
+    "dii": "kúgu",
+    "phonetique": "kugu",
+    "audio": "848_kugu.wav"
+  },
+  {
+    "francais": "étudier",
+    "dii": "kúgu",
+    "phonetique": "kugu",
+    "audio": "849_kugu.wav"
+  },
+  {
+    "francais": "comprendre",
+    "dii": "kì",
+    "phonetique": "ki",
+    "audio": "850_ki.wav"
+  },
+  {
+    "francais": "expliquer",
+    "dii": "kpàd yaģ",
+    "phonetique": "kpad yag",
+    "audio": "851_kpad_yag.wav"
+  },
+  {
+    "francais": "montrer",
+    "dii": "túʼ",
+    "phonetique": "tu'",
+    "audio": "852_tu_.wav"
+  },
+  {
+    "francais": "cacher",
+    "dii": "yʉ̀g",
+    "phonetique": "yʉg",
+    "audio": "853_yug.wav"
+  },
+  {
+    "francais": "trouver",
+    "dii": "nùŋ̀",
+    "phonetique": "nuŋ",
+    "audio": "854_nung.wav"
+  },
+  {
+    "francais": "chercher",
+    "dii": "sòò",
+    "phonetique": "soo",
+    "audio": "855_soo.wav"
+  },
+  {
+    "francais": "perdre",
+    "dii": "tìd",
+    "phonetique": "tid",
+    "audio": "856_tid.wav"
+  },
+  {
+    "francais": "oublier",
+    "dii": "záń",
+    "phonetique": "zan",
+    "audio": "857_zan.wav"
+  },
+  {
+    "francais": "se rappeler",
+    "dii": "dȩʼ́",
+    "phonetique": "de'",
+    "audio": "858_de_.wav"
+  },
+  {
+    "francais": "attendre",
+    "dii": "laa",
+    "phonetique": "laa",
+    "audio": "859_laa.wav"
+  },
+  {
+    "francais": "rencontrer",
+    "dii": "kàn",
+    "phonetique": "kan",
+    "audio": "860_kan.wav"
+  },
+  {
+    "francais": "accompagner",
+    "dii": "paŋ̧̀̀",
+    "phonetique": "paŋ",
+    "audio": "861_pang.wav"
+  },
+  {
+    "francais": "suivre",
+    "dii": "dùù",
+    "phonetique": "duu",
+    "audio": "862_duu.wav"
+  },
+  {
+    "francais": "précéder",
+    "dii": "ɓəə́d",
+    "phonetique": "ɓəəd",
+    "audio": "863_beed.wav"
+  },
+  {
+    "francais": "devancer",
+    "dii": "ɓəə́d",
+    "phonetique": "ɓəəd",
+    "audio": "864_beed.wav"
+  },
+  {
+    "francais": "dépasser",
+    "dii": "mba",
+    "phonetique": "mba",
+    "audio": "865_mba.wav"
+  },
+  {
+    "francais": "traverser",
+    "dii": "yaa̧̧",
+    "phonetique": "yaa",
+    "audio": "866_yaa.wav"
+  },
+  {
+    "francais": "tourner",
+    "dii": "tìi",
+    "phonetique": "tii",
+    "audio": "867_tii.wav"
+  },
+  {
+    "francais": "enrouler",
+    "dii": "kà",
+    "phonetique": "ka",
+    "audio": "868_ka.wav"
+  },
+  {
+    "francais": "dérouler",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "869_.wav"
+  },
+  {
+    "francais": "plier",
+    "dii": "kà",
+    "phonetique": "ka",
+    "audio": "870_ka.wav"
+  },
+  {
+    "francais": "dépiler",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "871_.wav"
+  },
+  {
+    "francais": "casser",
+    "dii": "gə̀",
+    "phonetique": "gə",
+    "audio": "872_ge.wav"
+  },
+  {
+    "francais": "briser",
+    "dii": "ʼwɔ̀",
+    "phonetique": "wɔ",
+    "audio": "873_wo.wav"
+  },
+  {
+    "francais": "déchirer",
+    "dii": "dɛ̀",
+    "phonetique": "dɛ",
+    "audio": "874_de.wav"
+  },
+  {
+    "francais": "réparer",
+    "dii": "mbɔǵ",
+    "phonetique": "mbɔg",
+    "audio": "875_mbog.wav"
+  },
+  {
+    "francais": "construire",
+    "dii": "yoò̧̧̀",
+    "phonetique": "yoo",
+    "audio": "876_yoo.wav"
+  },
+  {
+    "francais": "détruire",
+    "dii": "lɨd́",
+    "phonetique": "lɨd",
+    "audio": "877_lid.wav"
+  },
+  {
+    "francais": "abîmer",
+    "dii": "lɨd́",
+    "phonetique": "lɨd",
+    "audio": "878_lid.wav"
+  },
+  {
+    "francais": "nettoyer",
+    "dii": "kəə̀",
+    "phonetique": "kəə",
+    "audio": "879_keee.wav"
+  },
+  {
+    "francais": "balayer",
+    "dii": "kəə̀",
+    "phonetique": "kəə",
+    "audio": "880_keee.wav"
+  },
+  {
+    "francais": "laver",
+    "dii": "tɛ̀",
+    "phonetique": "tɛ",
+    "audio": "881_te.wav"
+  },
+  {
+    "francais": "essuyer",
+    "dii": "nàʼad",
+    "phonetique": "na'ad",
+    "audio": "882_na_ad.wav"
+  },
+  {
+    "francais": "frotter",
+    "dii": "kpòò",
+    "phonetique": "kpoo",
+    "audio": "883_kpoo.wav"
+  },
+  {
+    "francais": "gratter",
+    "dii": "kpaá̧̧́",
+    "phonetique": "kpaa",
+    "audio": "884_kpaa.wav"
+  },
+  {
+    "francais": "piquer",
+    "dii": "sà",
+    "phonetique": "sa",
+    "audio": "885_sa.wav"
+  },
+  {
+    "francais": "couper",
+    "dii": "səʼ̧̀",
+    "phonetique": "sə'",
+    "audio": "886_se_.wav"
+  },
+  {
+    "francais": "tailler",
+    "dii": "hèe",
+    "phonetique": "hɛɛ",
+    "audio": "887_heee.wav"
+  },
+  {
+    "francais": "fendre",
+    "dii": "yèʼ",
+    "phonetique": "ye'",
+    "audio": "888_ye_.wav"
+  },
+  {
+    "francais": "creuser",
+    "dii": "kɛ̀",
+    "phonetique": "kɛ",
+    "audio": "889_ke.wav"
+  },
+  {
+    "francais": "enterrer",
+    "dii": "dɔd̀",
+    "phonetique": "dɔd",
+    "audio": "890_dod.wav"
+  },
+  {
+    "francais": "couvrir",
+    "dii": "súʼ",
+    "phonetique": "su'",
+    "audio": "891_su_.wav"
+  },
+  {
+    "francais": "découvrir",
+    "dii": "kùu",
+    "phonetique": "kuu",
+    "audio": "892_kuu.wav"
+  },
+  {
+    "francais": "remplir",
+    "dii": "hiʼ̧̀",
+    "phonetique": "hi'",
+    "audio": "893_hi_.wav"
+  },
+  {
+    "francais": "vider",
+    "dii": "hʉʉ̀",
+    "phonetique": "hʉʉ",
+    "audio": "894_huu.wav"
+  },
+  {
+    "francais": "verser",
+    "dii": "bìi",
+    "phonetique": "bii",
+    "audio": "895_bii.wav"
+  },
+  {
+    "francais": "mélanger",
+    "dii": "dɔǹ",
+    "phonetique": "dɔn",
+    "audio": "896_don.wav"
+  },
+  {
+    "francais": "séparer",
+    "dii": "hɨʼ̀ɨn",
+    "phonetique": "hɨ'ɨn",
+    "audio": "897_hi_in.wav"
+  },
+  {
+    "francais": "réunir",
+    "dii": "sʉg̀",
+    "phonetique": "sʉg",
+    "audio": "898_sug.wav"
+  },
+  {
+    "francais": "attacher",
+    "dii": "ta",
+    "phonetique": "ta",
+    "audio": "899_ta.wav"
+  },
+  {
+    "francais": "détacher",
+    "dii": "bùu",
+    "phonetique": "buu",
+    "audio": "900_buu.wav"
+  },
+  {
+    "francais": "nouer",
+    "dii": "ta",
+    "phonetique": "ta",
+    "audio": "901_ta.wav"
+  },
+  {
+    "francais": "dénouer",
+    "dii": "bùu",
+    "phonetique": "buu",
+    "audio": "902_buu.wav"
+  },
+  {
+    "francais": "lier",
+    "dii": "gín",
+    "phonetique": "gin",
+    "audio": "903_gin.wav"
+  },
+  {
+    "francais": "délier",
+    "dii": "bùu",
+    "phonetique": "buu",
+    "audio": "904_buu.wav"
+  },
+  {
+    "francais": "emballer",
+    "dii": "goò̧̧̀",
+    "phonetique": "goo",
+    "audio": "905_goo.wav"
+  },
+  {
+    "francais": "déballer",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "906_.wav"
+  },
+  {
+    "francais": "ouvrir",
+    "dii": "kùu",
+    "phonetique": "kuu",
+    "audio": "907_kuu.wav"
+  },
+  {
+    "francais": "fermer",
+    "dii": "tʉʼ́",
+    "phonetique": "tʉ'",
+    "audio": "908_tu_.wav"
+  },
+  {
+    "francais": "pousser",
+    "dii": "kpàd",
+    "phonetique": "kpad",
+    "audio": "909_kpad.wav"
+  },
+  {
+    "francais": "tirer",
+    "dii": "wòò",
+    "phonetique": "woo",
+    "audio": "910_woo.wav"
+  },
+  {
+    "francais": "porter (sur la tête)",
+    "dii": "gàŋ̀",
+    "phonetique": "gaŋ",
+    "audio": "911_gang.wav"
+  },
+  {
+    "francais": "porter (dans les bras)",
+    "dii": "paŋ̧̀̀",
+    "phonetique": "paŋ",
+    "audio": "912_pang.wav"
+  },
+  {
+    "francais": "soulever",
+    "dii": "ɗʉʉ",
+    "phonetique": "ɗʉʉ",
+    "audio": "913_duu.wav"
+  },
+  {
+    "francais": "baisser",
+    "dii": "ɨg",
+    "phonetique": "ɨg",
+    "audio": "914_ig.wav"
+  },
+  {
+    "francais": "placer",
+    "dii": "ʼyɛ́",
+    "phonetique": "yɛ",
+    "audio": "915_ye.wav"
+  },
+  {
+    "francais": "déplacer",
+    "dii": "nàm",
+    "phonetique": "nam",
+    "audio": "916_nam.wav"
+  },
+  {
+    "francais": "aligner",
+    "dii": "taņ̀̀",
+    "phonetique": "tan",
+    "audio": "917_tan.wav"
+  },
+  {
+    "francais": "entasser",
+    "dii": "toŋ̧́",
+    "phonetique": "toŋ",
+    "audio": "918_tong.wav"
+  },
+  {
+    "francais": "disperser",
+    "dii": "doy",
+    "phonetique": "doy",
+    "audio": "919_doy.wav"
+  },
+  {
+    "francais": "ramasser",
+    "dii": "zȩȩ̀",
+    "phonetique": "zɛɛ",
+    "audio": "920_zeee.wav"
+  },
+  {
+    "francais": "glaner",
+    "dii": "púg",
+    "phonetique": "pug",
+    "audio": "921_pug.wav"
+  },
+  {
+    "francais": "conserver",
+    "dii": "kɛǹ",
+    "phonetique": "kɛn",
+    "audio": "922_ken.wav"
+  },
+  {
+    "francais": "gâcher",
+    "dii": "lɨd́",
+    "phonetique": "lɨd",
+    "audio": "923_lid.wav"
+  },
+  {
+    "francais": "abîmer",
+    "dii": "lɨd́",
+    "phonetique": "lɨd",
+    "audio": "924_lid.wav"
+  },
+  {
+    "francais": "salir",
+    "dii": "lùgud",
+    "phonetique": "lugud",
+    "audio": "925_lugud.wav"
+  },
+  {
+    "francais": "tacher",
+    "dii": "lùgud",
+    "phonetique": "lugud",
+    "audio": "926_lugud.wav"
+  },
+  {
+    "francais": "briller",
+    "dii": "gáá",
+    "phonetique": "gaa",
+    "audio": "927_gaa.wav"
+  },
+  {
+    "francais": "luire",
+    "dii": "tú",
+    "phonetique": "tu",
+    "audio": "928_tu.wav"
+  },
+  {
+    "francais": "éclairer",
+    "dii": "tùd nɔɔ́́",
+    "phonetique": "tud nɔɔ",
+    "audio": "929_tud_noo.wav"
+  },
+  {
+    "francais": "obscurcir",
+    "dii": "viì̧̧",
+    "phonetique": "vii",
+    "audio": "930_vii.wav"
+  },
+  {
+    "francais": "sonner",
+    "dii": "mòò",
+    "phonetique": "moo",
+    "audio": "931_moo.wav"
+  },
+  {
+    "francais": "résonner",
+    "dii": "kii",
+    "phonetique": "kii",
+    "audio": "932_kii.wav"
+  },
+  {
+    "francais": "sentir (odeur)",
+    "dii": "saʼ̧̀",
+    "phonetique": "sa'",
+    "audio": "933_sa_.wav"
+  },
+  {
+    "francais": "puer",
+    "dii": "òò",
+    "phonetique": "oo",
+    "audio": "934_oo.wav"
+  },
+  {
+    "francais": "parfumer",
+    "dii": "ùù zʉg̀ʉ̀",
+    "phonetique": "uu zʉgʉ",
+    "audio": "935_uu_zugu.wav"
+  },
+  {
+    "francais": "flairer",
+    "dii": "huù̧̧̀",
+    "phonetique": "huu",
+    "audio": "936_huu.wav"
+  },
+  {
+    "francais": "goûter",
+    "dii": "nɛʼ̀",
+    "phonetique": "nɛ'",
+    "audio": "937_ne_.wav"
+  },
+  {
+    "francais": "être amer",
+    "dii": "yom̧̀",
+    "phonetique": "yom",
+    "audio": "938_yom.wav"
+  },
+  {
+    "francais": "être sucré",
+    "dii": "zɨg̀",
+    "phonetique": "zɨg",
+    "audio": "939_zig.wav"
+  },
+  {
+    "francais": "être salé",
+    "dii": "làg",
+    "phonetique": "lag",
+    "audio": "940_lag.wav"
+  },
+  {
+    "francais": "être acide",
+    "dii": "voó̧̧́",
+    "phonetique": "voo",
+    "audio": "941_voo.wav"
+  },
+  {
+    "francais": "être chaud",
+    "dii": "pì",
+    "phonetique": "pi",
+    "audio": "942_pi.wav"
+  },
+  {
+    "francais": "être froid",
+    "dii": "kaʼ̧̀",
+    "phonetique": "ka'",
+    "audio": "943_ka_.wav"
+  },
+  {
+    "francais": "être lourd",
+    "dii": "ziì̧̧̀",
+    "phonetique": "zii",
+    "audio": "944_zii.wav"
+  },
+  {
+    "francais": "être léger",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "945_.wav"
+  },
+  {
+    "francais": "être dur",
+    "dii": "néé",
+    "phonetique": "nee",
+    "audio": "946_nee.wav"
+  },
+  {
+    "francais": "être mou",
+    "dii": "lɛg̀",
+    "phonetique": "lɛg",
+    "audio": "947_leg.wav"
+  },
+  {
+    "francais": "être sec",
+    "dii": "ʼwɔ́",
+    "phonetique": "wɔ",
+    "audio": "948_wo.wav"
+  },
+  {
+    "francais": "être mouillé",
+    "dii": "ʼyaḿ̧́",
+    "phonetique": "yam",
+    "audio": "949_yam.wav"
+  },
+  {
+    "francais": "être sale",
+    "dii": "lúgúd",
+    "phonetique": "lugud",
+    "audio": "950_lugud.wav"
+  },
+  {
+    "francais": "être propre",
+    "dii": "dȩʼ",
+    "phonetique": "de'",
+    "audio": "951_de_.wav"
+  },
+  {
+    "francais": "être vide",
+    "dii": "leená",
+    "phonetique": "leena",
+    "audio": "952_leena.wav"
+  },
+  {
+    "francais": "être plein",
+    "dii": "hiʼ̧̀",
+    "phonetique": "hi'",
+    "audio": "953_hi_.wav"
+  },
+  {
+    "francais": "être droit",
+    "dii": "líí",
+    "phonetique": "lii",
+    "audio": "954_lii.wav"
+  },
+  {
+    "francais": "être courbé",
+    "dii": "kəə̧̧̀",
+    "phonetique": "kəə",
+    "audio": "955_keee.wav"
+  },
+  {
+    "francais": "être large",
+    "dii": "nèè",
+    "phonetique": "nee",
+    "audio": "956_nee.wav"
+  },
+  {
+    "francais": "être étroit",
+    "dii": "ɓəə́",
+    "phonetique": "ɓəə",
+    "audio": "957_beee.wav"
+  },
+  {
+    "francais": "être profond",
+    "dii": "sú",
+    "phonetique": "su",
+    "audio": "958_su.wav"
+  },
+  {
+    "francais": "être haut",
+    "dii": "zʉ̀ʉ̀",
+    "phonetique": "zʉʉ",
+    "audio": "959_zuu.wav"
+  },
+  {
+    "francais": "être bas",
+    "dii": "hágá",
+    "phonetique": "haga",
+    "audio": "960_haga.wav"
+  },
+  {
+    "francais": "être loin",
+    "dii": "ɗìì",
+    "phonetique": "ɗii",
+    "audio": "961_dii.wav"
+  },
+  {
+    "francais": "être près",
+    "dii": "bəʼ́",
+    "phonetique": "bə'",
+    "audio": "962_be_.wav"
+  },
+  {
+    "francais": "être rapide",
+    "dii": "vaŋná",
+    "phonetique": "vaŋna",
+    "audio": "963_vangna.wav"
+  },
+  {
+    "francais": "être lent",
+    "dii": "kaʼ̧̀",
+    "phonetique": "ka'",
+    "audio": "964_ka_.wav"
+  },
+  {
+    "francais": "être facile",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "965_.wav"
+  },
+  {
+    "francais": "être difficile",
+    "dii": "təə̀̀",
+    "phonetique": "təə",
+    "audio": "966_teee.wav"
+  },
+  {
+    "francais": "être possible",
+    "dii": "màà",
+    "phonetique": "maa",
+    "audio": "967_maa.wav"
+  },
+  {
+    "francais": "être impossible",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "968_.wav"
+  },
+  {
+    "francais": "être nécessaire",
+    "dii": "màà",
+    "phonetique": "maa",
+    "audio": "969_maa.wav"
+  },
+  {
+    "francais": "être utile",
+    "dii": "náfà",
+    "phonetique": "nafa",
+    "audio": "970_nafa.wav"
+  },
+  {
+    "francais": "être inutile",
+    "dii": "(absent)",
+    "phonetique": "",
+    "audio": "971_.wav"
+  },
+  {
+    "francais": "être pareil",
+    "dii": "màn",
+    "phonetique": "man",
+    "audio": "972_man.wav"
+  },
+  {
+    "francais": "être différent",
+    "dii": "kəd́",
+    "phonetique": "kəd",
+    "audio": "973_ked.wav"
+  },
+  {
+    "francais": "être seul",
+    "dii": "dágá",
+    "phonetique": "daga",
+    "audio": "974_daga.wav"
+  },
+  {
+    "francais": "être ensemble",
+    "dii": "nɔńná",
+    "phonetique": "nɔnna",
+    "audio": "975_nonna.wav"
+  },
+  {
+    "francais": "être nombreux",
+    "dii": "ɓʉ̀ʉ̀",
+    "phonetique": "ɓʉʉ",
+    "audio": "976_buu.wav"
+  },
+  {
+    "francais": "être peu nombreux",
+    "dii": "waanáʼ",
+    "phonetique": "waana'",
+    "audio": "977_waana_.wav"
+  },
+  {
+    "francais": "zéro",
+    "dii": "pɛĺɨ́",
+    "phonetique": "pɛlɨ",
+    "audio": "978_peli.wav"
+  },
+  {
+    "francais": "un",
+    "dii": "dágá",
+    "phonetique": "daga",
+    "audio": "979_daga.wav"
+  },
+  {
+    "francais": "deux",
+    "dii": "idʉ́",
+    "phonetique": "idu",
+    "audio": "980_idu.wav"
+  },
+  {
+    "francais": "trois",
+    "dii": "taa̧ņɔ́",
+    "phonetique": "taano",
+    "audio": "981_taano.wav"
+  },
+  {
+    "francais": "quatre",
+    "dii": "ndadʉ́",
+    "phonetique": "ndadu",
+    "audio": "982_ndadu.wav"
+  },
+  {
+    "francais": "cinq",
+    "dii": "nɔńɔ́",
+    "phonetique": "nɔnɔ",
+    "audio": "983_nono.wav"
+  },
+  {
+    "francais": "six",
+    "dii": "gúú",
+    "phonetique": "guu",
+    "audio": "984_guu.wav"
+  },
+  {
+    "francais": "sept",
+    "dii": "gúndɛm",
+    "phonetique": "gundɛm",
+    "audio": "985_gundem.wav"
+  },
+  {
+    "francais": "huit",
+    "dii": "kaʼandaddʉ́",
+    "phonetique": "ka'andadu",
+    "audio": "986_ka_andadu.wav"
+  },
+  {
+    "francais": "neuf",
+    "dii": "kɛǵdágá",
+    "phonetique": "kɛgdaga",
+    "audio": "989_kegdaga.wav"
+  },
+  {
+    "francais": "dix",
+    "dii": "waņ̀̀ɓóʼ",
+    "phonetique": "wanɓo'",
+    "audio": "990_wanɓo_.wav"
+  },
+  {
+    "francais": "cent",
+    "dii": "tèmɛre",
+    "phonetique": "tɛmɛre",
+    "audio": "991_temere.wav"
+  },
+  {
+    "francais": "mille",
+    "dii": "ùzinɛɛre",
+    "phonetique": "uzinɛɛre",
+    "audio": "992_uzineere.wav"
+  },
+  {
+    "francais": "premier",
+    "dii": "bìg",
+    "phonetique": "big",
+    "audio": "993_big.wav"
+  },
+  {
+    "francais": "dernier",
+    "dii": "siʼ̧́iḑ́",
+    "phonetique": "si'id",
+    "audio": "994_si_id.wav"
+  },
+  {
+    "francais": "chaque",
+    "dii": "nɔńná",
+    "phonetique": "nɔnna",
+    "audio": "995_nonna.wav"
+  },
+  {
+    "francais": "quelque",
+    "dii": "tóó",
+    "phonetique": "too",
+    "audio": "996_too.wav"
+  },
+  {
+    "francais": "tout",
+    "dii": "ʼwààpád",
+    "phonetique": "waapad",
+    "audio": "997_waapad.wav"
+  },
+  {
+    "francais": "rien",
+    "dii": "leená téʼ",
+    "phonetique": "leena te'",
+    "audio": "998_leena_te_.wav"
+  },
+  {
+    "francais": "personne",
+    "dii": "nán pɛĺɨ́",
+    "phonetique": "nan pɛlɨ",
+    "audio": "999_nan_peli.wav"
+  },
+  {
+    "francais": "seulement",
+    "dii": "mɛń́",
+    "phonetique": "mɛn",
+    "audio": "1000_men.wav"
+  }
+]
